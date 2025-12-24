@@ -1,0 +1,152 @@
+[
+  {
+    "task_id": "wv_Google Search--1",
+    "website": "https://www.google.com/",
+    "task": "Find Kevin Durant's bio"
+  },
+  {
+    "task_id": "wv_Wolfram Alpha--0",
+    "website": "https://www.wolframalpha.com/",
+    "task": "derivative of x^2 when x=5.6"
+  },
+  {
+    "task_id": "wv_Google Map--7",
+    "website": "https://www.google.com/maps/",
+    "task": "Find bus stops in Alanson, MI"
+  },
+  {
+    "task_id": "wv_ArXiv--8",
+    "website": "https://arxiv.org/",
+    "task": "What is the latest news on ArXiv?"
+  },
+  {
+    "task_id": "wv_Google Search--17",
+    "website": "https://www.google.com/",
+    "task": "Tell me the names of Trump's kids"
+  },
+  {
+    "task_id": "wv_Wolfram Alpha--29",
+    "website": "https://www.wolframalpha.com/",
+    "task": "Create a plot of cat curve using wolfram alpha."
+  },
+  {
+    "task_id": "wv_Wolfram Alpha--20",
+    "website": "https://www.wolframalpha.com/",
+    "task": "Compute the integral of 3e^(2x) from x=0 to x=5."
+  },
+  {
+    "task_id": "wv_Booking--0",
+    "website": "https://www.booking.com/",
+    "task": "Find a Mexico hotel with deals for December 25-26."
+  },
+  {
+    "task_id": "wv_Apple--13",
+    "website": "https://www.apple.com/",
+    "task": "How many colors does the latest MacBook Air come in?"
+  },
+  {
+    "task_id": "wv_ArXiv--37",
+    "website": "https://arxiv.org/",
+    "task": "Find the names of people in ArXiv's Leadership Team."
+  },
+  {
+    "task_id": "wv_Apple--7",
+    "website": "https://www.apple.com/",
+    "task": "When and where the Apple Vision Pro will be released."
+  },
+  {
+    "task_id": "wv_ArXiv--13",
+    "website": "https://arxiv.org/",
+    "task": "How many articles on ArXiv with 'SimCSE' in the title?"
+  },
+  {
+    "task_id": "wv_Amazon--10",
+    "website": "https://www.amazon.com/",
+    "task": "Find the cost of a 2-year protection for PS4 on Amazon."
+  },
+  {
+    "task_id": "wv_BBC News--17",
+    "website": "https://www.bbc.com/news/",
+    "task": "How many War related sections are currently in BBC News."
+  },
+  {
+    "task_id": "wv_Apple--33",
+    "website": "https://www.apple.com/",
+    "task": "Look for the color options available for the newest iMac."
+  },
+  {
+    "task_id": "wv_BBC News--9",
+    "website": "https://www.bbc.com/news/",
+    "task": "Find out which musician made the headlines in Music News."
+  },
+  {
+    "task_id": "wv_ESPN--34",
+    "website": "https://www.espn.com/",
+    "task": "Visit ESPN to view the Philadelphia 76ers' latest injuries."
+  },
+  {
+    "task_id": "wv_ESPN--19",
+    "website": "https://www.espn.com/",
+    "task": "Who has the highest salary in Boston Celtics Roster 2023-24?"
+  },
+  {
+    "task_id": "wv_BBC News--15",
+    "website": "https://www.bbc.com/news/",
+    "task": "What does the current headline in Natural Wonders tell about."
+  },
+  {
+    "task_id": "wv_ESPN--15",
+    "website": "https://www.espn.com/",
+    "task": "Check the scores of the NBA games played on December 25, 2023."
+  },
+  {
+    "task_id": "wv_Google Search--28",
+    "website": "https://www.google.com/",
+    "task": "Check the IMDb and Metacritic scores of the movie \"Inception.\""
+  },
+  {
+    "task_id": "wv_Wolfram Alpha--12",
+    "website": "https://www.wolframalpha.com/",
+    "task": "Which character in unicode 8900 to 8920 looks like a snowflake"
+  },
+  {
+    "task_id": "wv_ArXiv--17",
+    "website": "https://arxiv.org/",
+    "task": "Find the paper 'GPT-4 Technical Report', when was v3 submitted?"
+  },
+  {
+    "task_id": "wv_Cambridge Dictionary--8",
+    "website": "https://dictionary.cambridge.org/",
+    "task": "Find three different meanings of \"dog\" in Cambridge Dictionary."
+  },
+  {
+    "task_id": "wv_GitHub--37",
+    "website": "https://github.com/",
+    "task": "List the 3 features mentioned in GitHub's Copilot product page."
+  },
+  {
+    "task_id": "wv_Google Search--9",
+    "website": "https://www.google.com/",
+    "task": "Show the rating of Prometheus movie on IMDb and Rotten Tomatoes."
+  },
+  {
+    "task_id": "wv_Apple--6",
+    "website": "https://www.apple.com/",
+    "task": "Find AirPods on Apple and how many types are currently available."
+  },
+  {
+    "task_id": "wv_Google Map--9",
+    "website": "https://www.google.com/maps/",
+    "task": "Find the art gallery that is nearest to Los Angeles Hindu Temple."
+  },
+  {
+    "task_id": "wv_Wolfram Alpha--21",
+    "website": "https://www.wolframalpha.com/",
+    "task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number."
+  },
+  {
+    "task_id": "wv_Apple--18",
+    "website": "https://www.apple.com/",
+    "task": "Check if there are trade-in offers for the latest model of iPhone."
+  }
+]

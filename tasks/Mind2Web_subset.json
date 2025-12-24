@@ -1,0 +1,152 @@
+[
+  {
+    "task_id": "2207bb4f21786690cfed20b37253fb8b",
+    "website": "https://www.theweathernetwork.com/",
+    "task": "Check the current wind speed in Calgary, Alberta."
+  },
+  {
+    "task_id": "4e3f6a538cc1f7321cfc50260db9545d",
+    "website": "https://www.theweathernetwork.com/",
+    "task": "Look up the current temperature for zip code 10019."
+  },
+  {
+    "task_id": "871e7771cecb989972f138ecc373107b",
+    "website": "https://www.theweathernetwork.com/",
+    "task": "Find the weather for Vancouver, British Columbia for the next seven days."
+  },
+  {
+    "task_id": "4e0f5561a76478da87995dee00b09572",
+    "website": "https://www.accuweather.com/",
+    "task": "Show me the monthly weather forecast for Florida City."
+  },
+  {
+    "task_id": "c521933dad9c0ef9f1dfa2f38b8e4405",
+    "website": "https://www.accuweather.com/",
+    "task": "See the monthly forecast for Atlanta, GA."
+  },
+  {
+    "task_id": "f00e7accfb4a5e09680bdb326e6274ad",
+    "website": "https://www.accuweather.com/",
+    "task": "Check the hourly forecast for Boston."
+  },
+  {
+    "task_id": "26810ed9c123a62992e3eed31db3c5ee",
+    "website": "https://www.accuweather.com/",
+    "task": "Show daily weather for New York City."
+  },
+  {
+    "task_id": "853afd530c72f4b00ffc32ae854efaf8",
+    "website": "https://www.accuweather.com/",
+    "task": "Show me the wind flow map for Belo Horizonte."
+  },
+  {
+    "task_id": "1fc28d91d25ccd1c6ba268101326a654",
+    "website": "https://www.google.com/finance/",
+    "task": "Find the 5-day price chart for Bitcoin."
+  },
+  {
+    "task_id": "e24662008c3be5d56f986f232fcec447",
+    "website": "https://www.google.com/finance/",
+    "task": "Find the stock price for WWE over the last month."
+  },
+  {
+    "task_id": "29b7372d5a3884a2ba831af2d117af3c",
+    "website": "https://www.google.com/finance/",
+    "task": "Browse the first top news of Microsoft stock on Google Finance."
+  },
+  {
+    "task_id": "6b5be1764692d1dc8f17dc4375b2daa8",
+    "website": "https://finance.yahoo.com/",
+    "task": "Show me historical data for EUR/USD."
+  },
+  {
+    "task_id": "a6f0434ce6aff5f9b03681241b03ad82",
+    "website": "https://finance.yahoo.com/",
+    "task": "Find the closing stock price for Tesla on March 17, 2023."
+  },
+  {
+    "task_id": "82eb3bfedd78456a0230b389f4e7a938",
+    "website": "https://coinmarketcap.com/",
+    "task": "Open the XRP yearly chart."
+  },
+  {
+    "task_id": "95cad96f2e43f3c0d8efad1331c77c8c",
+    "website": "https://www.rottentomatoes.com/",
+    "task": "View the list of the Most Popular TV on rotten tomatoes."
+  },
+  {
+    "task_id": "d71be72aa25c3eab8eea47a0e60382e2",
+    "website": "https://www.apple.com/",
+    "task": "Find technical specs for the latest Macbook Air on Apple."
+  },
+  {
+    "task_id": "bf3b311cc8dce16d3de844f4b5875dfd",
+    "website": "https://www.apple.com/",
+    "task": "Compare Apple watches and  learn more about the ultra version on apple."
+  },
+  {
+    "task_id": "c698ff3fc0f6cbce39947c597ab5749b",
+    "website": "https://www.eventbrite.com/",
+    "task": "Browse the page with event planning tips on Eventbrite."
+  },
+  {
+    "task_id": "5e1b8254c123c80178cc28e0afdb14f0_110325",
+    "website": "https://ticketmaster.com/",
+    "task": "Find a help page about “how presale works” on ticketmaster."
+  },
+  {
+    "task_id": "828c2d98616a9478d5864d847d5a1b28",
+    "website": "https://www.justice.gov/",
+    "task": "Browse the list of Civil Division forms."
+  },
+  {
+    "task_id": "046138801a05ddf56ad94e8672942496",
+    "website": "https://www.flightaware.com/",
+    "task": "Find discussions of the community and open one with the most replies on Flightaware."
+  },
+  {
+    "task_id": "323bd85e3559655d89e5496b951a25e8",
+    "website": "https://www.amtrak.com/",
+    "task": "Tell me information about what identification I need to bring on my trip on Amtrak."
+  },
+  {
+    "task_id": "38203be65401943aea2179c4c680059a",
+    "website": "https://new.mta.info/",
+    "task": "Check the status of bus S92 for any disruptions on new.mta.info."
+  },
+  {
+    "task_id": "56f8890a837c49f7df766b9c981646f3",
+    "website": "https://www.imdb.com/",
+    "task": "Show crazy credits for the movie \" Prometheus\" on IMDb."
+  },
+  {
+    "task_id": "b320c68bffc1f3c7f2a8dc9d5478fb27",
+    "website": "https://www.ign.com/",
+    "task": "Find a walkthrough for the game \"The Legend of Zelda: Breath of the Wild\" on ign."
+  },
+  {
+    "task_id": "fb7b4f784cfde003e2548fdf4e8d6b4f",
+    "website": "https://www.discogs.com/",
+    "task": "Open the page with an overview of the submission of releases on Discogs."
+  },
+  {
+    "task_id": "6b2cfae0ef25c73d1224b6ab74cb8b63",
+    "website": "https://www.nba.com/",
+    "task": "Find Devin Booker's highest-scoring points per game playoff run."
+  },
+  {
+    "task_id": "ba2a469af584f16da93ce6a7430cf7e5",
+    "website": "https://www.coursera.org/",
+    "task": "Search for a beginner’s course in computer science that includes advertisement skills."
+  },
+  {
+    "task_id": "aa4b5cb7114fcc138ade82b4b9716d24",
+    "website": "https://www.ign.com/",
+    "task": "Find an editor's choice review with a score of 10 in the boardgame category on ign."
+  },
+  {
+    "task_id": "d9a8689393effeed75ea0866e44e1def",
+    "website": "https://www.justice.gov/",
+    "task": "Find the address and phone of the Office of the Inspector General (OIG)."
+  }
+]
