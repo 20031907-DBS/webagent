@@ -1,0 +1,48 @@
+{
+  "task_id": "wtb_restaurants_tail--theplacearizona_1",
+  "task": "What are some specialty cocktails featured at The Place Restaurant in Arizona.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://theplacearizona.com/menu/#drinks",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 13,
+  "wall_clock_ms": 1006592,
+  "action_history": [
+    "Step 1: type text=\"The Place Restaurant Arizona cocktail menu\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=517 y=694",
+    "Step 3: click x=903 y=267",
+    "Step 4: click x=405 y=91",
+    "Step 5: scroll deltaY=-846",
+    "Step 6: scroll deltaY=846",
+    "Step 7: scroll deltaY=-846",
+    "Step 8: click x=459 y=354",
+    "Step 9: scroll deltaY=-846",
+    "Step 10: click label=9",
+    "Step 11: scroll deltaY=-846",
+    "Step 12: scroll deltaY=-846",
+    "Step 13: click label=9"
+  ],
+  "run": {
+    "run_id": "1766076515396-36e1ec24c84ea",
+    "started_at": "2025-12-18T16:48:35.396Z",
+    "finished_at": "2025-12-18T17:05:21.988Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_restaurants_tail--theplacearizona_1",
+          "group": null
+        }
+      }
+    }
+  }
+}

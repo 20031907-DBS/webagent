@@ -1,0 +1,39 @@
+{
+  "task_id": "wv_Apple--33",
+  "task": "Look for the color options available for the newest iMac.",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 402474,
+  "action_history": [
+    "Step 1: click x=1073 y=92",
+    "Step 2: click x=1073 y=92",
+    "Step 3: type text=\"iMac\" press_enter=true delete_existing_text=false",
+    "Step 4: click label=-1"
+  ],
+  "run": {
+    "run_id": "1765968311147-d318a6e170658",
+    "started_at": "2025-12-17T10:45:11.147Z",
+    "finished_at": "2025-12-17T10:51:53.621Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Apple--33",
+          "group": null
+        }
+      }
+    }
+  }
+}

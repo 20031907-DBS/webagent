@@ -1,0 +1,175 @@
+{
+  "runId": "1765998372040-628ac4cce480b",
+  "task": "Find a pair of mens running shoes in black, size 7, 4+ stars and under $50 on Amazon.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 11,
+  "metrics": {
+    "steps": 10,
+    "successfulSteps": 10,
+    "failedSteps": 1,
+    "totalDurationMs": 1216228
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/s?k=mens+running+shoes+size+7+black&crid=1NQ1EE9T2ZPIB&sprefix=mens+running+shoes+size+7+bla%2Caps%2C86&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=mens+running+shoes+size+7+black&crid=1NQ1EE9T2ZPIB&sprefix=mens+running+shoes+size+7+bla%2Caps%2C86&ref=nb_sb_noss",
+    "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+    "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+    "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+    "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+    "https://www.amazon.ie/b/ref=dp_bc_4?ie=UTF8&node=95014674031",
+    "https://www.amazon.ie/s?k=men%27s+running+shoes+black+size+7&rh=n%3A95014674031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=men%27s+running+shoes+black+size+7&rh=n%3A95014674031&ref=nb_sb_noss"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.amazon.ie/",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept cookies to close the notice and enable further interactions",
+        "x": 98,
+        "y": 673
+      },
+      "result": "success",
+      "durationMs": 106063
+    },
+    {
+      "step": 2,
+      "url": "https://www.amazon.ie/",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "mens running shoes size 7 black",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 104519
+    },
+    {
+      "step": 3,
+      "url": "https://www.amazon.ie/s?k=mens+running+shoes+size+7+black&crid=1NQ1EE9T2ZPIB&sprefix=mens+running+shoes+size+7+bla%2Caps%2C86&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 158226
+    },
+    {
+      "step": 4,
+      "url": "https://www.amazon.ie/s?k=mens+running+shoes+size+7+black&crid=1NQ1EE9T2ZPIB&sprefix=mens+running+shoes+size+7+bla%2Caps%2C86&ref=nb_sb_noss",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "x": 392,
+        "y": 54
+      },
+      "result": "success",
+      "durationMs": 110223
+    },
+    {
+      "step": 5,
+      "url": "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 194397
+    },
+    {
+      "step": 6,
+      "url": "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 49863
+    },
+    {
+      "step": 7,
+      "url": "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55443
+    },
+    {
+      "step": 8,
+      "url": "https://www.amazon.ie/FitVille-Running-Lightweight-Trekking-Comfortable/dp/B0CM92N6C1/ref=sr_1_1_sspa?crid=1NQ1EE9T2ZPIB&dib=eyJ2IjoiMSJ9.T__Lmy_cxCKGN4ctaQA9NsyoM2wAW2t_nK_et_D3nCCVuMbwyjWPIqTaJnTQg_hTPCmeED4dt0rcMdiRA15wIeuyMRVaYDarfRTqVPBpGRTny8_anjgEsqedBJNh9qJ_fmV8wdFvW1USfMGKjeFsi6CMx9UUo2VgjnlBEey4GjWuPxM4Jc9QjYPNqESboarOcRRjKanE6KuZ7IL2z5kM_HvrC_GtmrvYZc23XM6ebZIZ0yGlOWBaRBjIf5JG2AMV_Roxg7bqQbAqKZkMLg3Uf83eZrhfjwympCN7ERG2REg.rhAItWuGQmQD1Qh-0qaEPMaGnEaTN3I1jaJUi5JG4bs&dib_tag=se&keywords=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bblack&qid=1765998584&sprefix=mens%2Brunning%2Bshoes%2Bsize%2B7%2Bbla%2Caps%2C86&sr=8-1-spons&aref=uTYhMrvJDB&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+      "action": "left_click",
+      "arguments": {
+        "label": 34,
+        "x": 214,
+        "y": 170
+      },
+      "result": "success",
+      "durationMs": 56464
+    },
+    {
+      "step": 9,
+      "url": "https://www.amazon.ie/b/ref=dp_bc_4?ie=UTF8&node=95014674031",
+      "action": "type",
+      "arguments": {
+        "label": 6,
+        "text": "men's running shoes black size 7",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 163519
+    },
+    {
+      "step": 10,
+      "url": "https://www.amazon.ie/s?k=men%27s+running+shoes+black+size+7&rh=n%3A95014674031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 151132
+    },
+    {
+      "step": 11,
+      "url": "https://www.amazon.ie/s?k=men%27s+running+shoes+black+size+7&rh=n%3A95014674031&ref=nb_sb_noss",
+      "action": "left_click",
+      "arguments": {
+        "label": 268
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 63885
+    }
+  ],
+  "startedAt": "2025-12-17T19:06:12.040Z",
+  "finishedAt": "2025-12-17T19:26:28.268Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--15",
+        "group": null
+      }
+    }
+  }
+}

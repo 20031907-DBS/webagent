@@ -1,0 +1,44 @@
+{
+  "task_id": "e24662008c3be5d56f986f232fcec447",
+  "task": "Find the stock price for WWE over the last month.",
+  "start_url": "https://www.google.com/finance/",
+  "final_url": "https://www.google.com/finance/",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 9,
+  "wall_clock_ms": 609664,
+  "action_history": [
+    "Step 1: click x=542 y=503",
+    "Step 2: type text=\"WWE\" press_enter=true delete_existing_text=false",
+    "Step 3: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 4: type text=\"WWE\" press_enter=true delete_existing_text=false",
+    "Step 5: type text=\"WWE\" press_enter=false delete_existing_text=true",
+    "Step 6: type text=\"WWE\" press_enter=false delete_existing_text=true",
+    "Step 7: type text=\"WWE\" press_enter=false delete_existing_text=true",
+    "Step 8: click x=667 y=212",
+    "Step 9: done status="
+  ],
+  "run": {
+    "run_id": "1765930162445-afc4acb392a6d",
+    "started_at": "2025-12-17T00:09:22.445Z",
+    "finished_at": "2025-12-17T00:19:32.109Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "e24662008c3be5d56f986f232fcec447",
+          "group": null
+        }
+      }
+    }
+  }
+}

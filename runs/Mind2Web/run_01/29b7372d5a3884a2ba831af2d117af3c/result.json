@@ -1,0 +1,43 @@
+{
+  "task_id": "29b7372d5a3884a2ba831af2d117af3c",
+  "task": "Browse the first top news of Microsoft stock on Google Finance.",
+  "start_url": "https://www.google.com/finance/",
+  "final_url": "https://www.google.com/finance/quote/MSFT:NASDAQ",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 8,
+  "wall_clock_ms": 737543,
+  "action_history": [
+    "Step 1: click x=542 y=503",
+    "Step 2: type text=\"Microsoft\" press_enter=true delete_existing_text=true",
+    "Step 3: type text=\"Microsoft\" press_enter=true delete_existing_text=true",
+    "Step 4: goto url=https://www.bing.com/",
+    "Step 5: goto url=https://www.google.com/finance",
+    "Step 6: click x=667 y=212",
+    "Step 7: type text=\"Microsoft\" press_enter=true delete_existing_text=true",
+    "Step 8: click label=105"
+  ],
+  "run": {
+    "run_id": "1765930772480-bb9baadee7597",
+    "started_at": "2025-12-17T00:19:32.480Z",
+    "finished_at": "2025-12-17T00:31:50.023Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "29b7372d5a3884a2ba831af2d117af3c",
+          "group": null
+        }
+      }
+    }
+  }
+}

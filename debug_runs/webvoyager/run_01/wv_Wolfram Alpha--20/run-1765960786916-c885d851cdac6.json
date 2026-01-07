@@ -1,0 +1,101 @@
+{
+  "runId": "1765960786916-c885d851cdac6",
+  "task": "Compute the integral of 3e^(2x) from x=0 to x=5.",
+  "startUrl": "https://www.wolframalpha.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 5,
+  "metrics": {
+    "steps": 4,
+    "successfulSteps": 4,
+    "failedSteps": 1,
+    "totalDurationMs": 465430
+  },
+  "urlHistory": [
+    "https://www.wolframalpha.com/",
+    "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+    "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+    "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+    "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.wolframalpha.com/",
+      "action": "type",
+      "arguments": {
+        "label": 12,
+        "text": "integrate 3e^(2x) from x=0 to x=5",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 115110
+    },
+    {
+      "step": 2,
+      "url": "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+      "action": "click",
+      "arguments": {
+        "label": 12,
+        "reason": "Trigger computation for the entered integral expression",
+        "x": 1012,
+        "y": 391
+      },
+      "result": "success",
+      "durationMs": 96029
+    },
+    {
+      "step": 3,
+      "url": "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+      "action": "left_click",
+      "arguments": {
+        "label": 18,
+        "x": 927,
+        "y": 492
+      },
+      "result": "success",
+      "durationMs": 90388
+    },
+    {
+      "step": 4,
+      "url": "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 89530
+    },
+    {
+      "step": 5,
+      "url": "https://www.wolframalpha.com/input?i=integrate+3e%5E%282x%29+from+x%3D0+to+x%3D5",
+      "action": "left_click",
+      "arguments": {
+        "label": 1012,
+        "reason": "Trigger computation for the entered integral expression"
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 72714
+    }
+  ],
+  "startedAt": "2025-12-17T08:39:46.916Z",
+  "finishedAt": "2025-12-17T08:47:32.346Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Wolfram Alpha--20",
+        "group": null
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "runId": "1766013668010-5432e2c7e05d4",
+  "task": "Explore a selection of women's athletic shoes from the renowned Nike brand, ensuring each option boasts at least a 4-star rating and is priced at a maximum of $100, specifically available in size 8, with a stylish and versatile black color that complements various outfits.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 6,
+  "metrics": {
+    "steps": 5,
+    "successfulSteps": 5,
+    "failedSteps": 1,
+    "totalDurationMs": 661902
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&crid=2XGAEHQ2DQU7B&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&crid=2XGAEHQ2DQU7B&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&rh=p_n_free_shipping_eligible%3A94791370031&dc&crid=2XGAEHQ2DQU7B&qid=1766013889&rnid=94791345031&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AHcWRimgBrmVu3ktA3dQVLUNkzr%2FepJ1rlQcAgZ%2B6UsE",
+    "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&rh=p_n_free_shipping_eligible%3A94791370031&dc&crid=2XGAEHQ2DQU7B&qid=1766013889&rnid=94791345031&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AHcWRimgBrmVu3ktA3dQVLUNkzr%2FepJ1rlQcAgZ%2B6UsE"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.amazon.ie/",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept cookies to remove the notice and continue shopping",
+        "x": 98,
+        "y": 673
+      },
+      "result": "success",
+      "durationMs": 110888
+    },
+    {
+      "step": 2,
+      "url": "https://www.amazon.ie/",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "Nike women's athletic shoes size 8 black 4 stars",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 109381
+    },
+    {
+      "step": 3,
+      "url": "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&crid=2XGAEHQ2DQU7B&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 155098
+    },
+    {
+      "step": 4,
+      "url": "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&crid=2XGAEHQ2DQU7B&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=nb_sb_noss",
+      "action": "click",
+      "arguments": {
+        "label": 22,
+        "reason": "Apply the free delivery filter to ensure items are within budget",
+        "x": 135,
+        "y": 224
+      },
+      "result": "success",
+      "durationMs": 60709
+    },
+    {
+      "step": 5,
+      "url": "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&rh=p_n_free_shipping_eligible%3A94791370031&dc&crid=2XGAEHQ2DQU7B&qid=1766013889&rnid=94791345031&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AHcWRimgBrmVu3ktA3dQVLUNkzr%2FepJ1rlQcAgZ%2B6UsE",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 173739
+    },
+    {
+      "step": 6,
+      "url": "https://www.amazon.ie/s?k=Nike+women%27s+athletic+shoes+size+8+black+4+stars&rh=p_n_free_shipping_eligible%3A94791370031&dc&crid=2XGAEHQ2DQU7B&qid=1766013889&rnid=94791345031&sprefix=nike+women%27s+athletic+shoes+size+8+black+4+star%2Caps%2C74&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AHcWRimgBrmVu3ktA3dQVLUNkzr%2FepJ1rlQcAgZ%2B6UsE",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          103
+        ]
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 50359
+    }
+  ],
+  "startedAt": "2025-12-17T23:21:08.010Z",
+  "finishedAt": "2025-12-17T23:32:09.912Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--296",
+        "group": null
+      }
+    }
+  }
+}

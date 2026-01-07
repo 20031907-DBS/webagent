@@ -1,0 +1,38 @@
+{
+  "task_id": "wv_ESPN--34",
+  "task": "Visit ESPN to view the Philadelphia 76ers' latest injuries.",
+  "start_url": "https://www.espn.com/",
+  "final_url": "https://www.espn.com/search/_/q/76ers%20injuries",
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 4,
+  "wall_clock_ms": 333133,
+  "action_history": [
+    "Step 1: click x=681 y=436",
+    "Step 2: click x=1216 y=87",
+    "Step 3: type text=\"76ers injuries\" press_enter=true delete_existing_text=false"
+  ],
+  "run": {
+    "run_id": "1765968931682-857328a6bc692",
+    "started_at": "2025-12-17T10:55:31.682Z",
+    "finished_at": "2025-12-17T11:01:04.815Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ESPN--34",
+          "group": null
+        }
+      }
+    }
+  }
+}

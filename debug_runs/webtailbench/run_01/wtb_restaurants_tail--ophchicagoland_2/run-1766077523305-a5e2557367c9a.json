@@ -1,0 +1,339 @@
+{
+  "runId": "1766077523305-a5e2557367c9a",
+  "task": "What are some famous pancakes on the menu at The Original Pancake House in Hyde Park.",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1603054
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=The+Original+Pancake+House+Hyde+Park+menu&ia=web",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://iloveoph.com/menu/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=The+Original+Pancake+House+Hyde+Park+menu&ia=web",
+    "https://www.theoriginalpancakehouse.com/menu/",
+    "https://www.theoriginalpancakehouse.com/menu/",
+    "https://www.theoriginalpancakehouse.com/menu/",
+    "https://www.theoriginalpancakehouse.com/menu/",
+    "https://www.theoriginalpancakehouse.com/menu/",
+    "https://www.theoriginalpancakehouse.com/menu/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "The Original Pancake House Hyde Park menu",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 75234
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=The+Original+Pancake+House+Hyde+Park+menu&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 16,
+        "reason": "Open the specific menu page for The Original Pancake House to find pancake items.",
+        "x": 424,
+        "y": 415
+      },
+      "result": "success",
+      "durationMs": 121446
+    },
+    {
+      "step": 3,
+      "url": "https://iloveoph.com/menu/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.iloveoph.com/menu/"
+      },
+      "result": "success",
+      "durationMs": 69963
+    },
+    {
+      "step": 4,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 39833
+    },
+    {
+      "step": 5,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 40181
+    },
+    {
+      "step": 6,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 37735
+    },
+    {
+      "step": 7,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 45347
+    },
+    {
+      "step": 8,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 59522
+    },
+    {
+      "step": 9,
+      "url": "https://iloveoph.com/menu/",
+      "action": "click",
+      "arguments": {
+        "label": 7,
+        "reason": "Open the location selection modal to pick Hyde Park for accurate menu",
+        "x": 972,
+        "y": 40
+      },
+      "result": "success",
+      "durationMs": 62001
+    },
+    {
+      "step": 10,
+      "url": "https://iloveoph.com/menu/",
+      "action": "click",
+      "arguments": {
+        "label": 7,
+        "x": 972,
+        "y": 40
+      },
+      "result": "success",
+      "durationMs": 53462
+    },
+    {
+      "step": 11,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8196
+      },
+      "result": "success",
+      "durationMs": 53459
+    },
+    {
+      "step": 12,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8196
+      },
+      "result": "success",
+      "durationMs": 65604
+    },
+    {
+      "step": 13,
+      "url": "https://iloveoph.com/menu/",
+      "action": "key",
+      "arguments": {
+        "key": "PageUp"
+      },
+      "result": "success",
+      "durationMs": 71524
+    },
+    {
+      "step": 14,
+      "url": "https://iloveoph.com/menu/",
+      "action": "visit",
+      "arguments": {
+        "url": "https://iloveoph.com/menu/"
+      },
+      "result": "success",
+      "durationMs": 64333
+    },
+    {
+      "step": 15,
+      "url": "https://iloveoph.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8196
+      },
+      "result": "success",
+      "durationMs": 70624
+    },
+    {
+      "step": 16,
+      "url": "https://iloveoph.com/menu/",
+      "action": "key",
+      "arguments": {
+        "key": "PageUp"
+      },
+      "result": "success",
+      "durationMs": 67957
+    },
+    {
+      "step": 17,
+      "url": "https://iloveoph.com/menu/",
+      "action": "history",
+      "arguments": {
+        "reason": "Return to previous page (Bing results) since this site is not useful"
+      },
+      "result": "success",
+      "durationMs": 69393
+    },
+    {
+      "step": 18,
+      "url": "https://iloveoph.com/menu/",
+      "action": "history",
+      "arguments": {
+        "reason": "Return to Bing results"
+      },
+      "result": "success",
+      "durationMs": 69754
+    },
+    {
+      "step": 19,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=The+Original+Pancake+House+Hyde+Park+menu&ia=web",
+      "action": "visit",
+      "arguments": {
+        "url": "https://www.theoriginalpancakehouse.com/menu/"
+      },
+      "result": "success",
+      "durationMs": 113969
+    },
+    {
+      "step": 20,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 60327
+    },
+    {
+      "step": 21,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8196
+      },
+      "result": "success",
+      "durationMs": 49705
+    },
+    {
+      "step": 22,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8196
+      },
+      "result": "success",
+      "durationMs": 64776
+    },
+    {
+      "step": 23,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "x": 657,
+        "y": 671
+      },
+      "result": "success",
+      "durationMs": 48464
+    },
+    {
+      "step": 24,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 62257
+    },
+    {
+      "step": 25,
+      "url": "https://www.theoriginalpancakehouse.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8196
+      },
+      "result": "success",
+      "durationMs": 62498
+    }
+  ],
+  "startedAt": "2025-12-18T17:05:23.305Z",
+  "finishedAt": "2025-12-18T17:32:06.359Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_restaurants_tail--ophchicagoland_2",
+        "group": null
+      }
+    }
+  }
+}

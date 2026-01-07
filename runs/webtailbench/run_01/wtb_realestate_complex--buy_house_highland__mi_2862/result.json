@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_realestate_complex--buy_house_highland__mi_2862",
+  "task": "Can you help me find homes for sale in Highland, MI with at least 3 bedrooms, 2+ bathrooms, and a large lot?",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1447437,
+  "action_history": [
+    "Step 1: type text=\"Highland MI homes for sale 3 bedrooms 2 bathrooms large lot\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=424 y=219",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=-846",
+    "Step 5: scroll deltaY=846",
+    "Step 6: scroll deltaY=-846",
+    "Step 7: scroll deltaY=846",
+    "Step 8: scroll deltaY=846",
+    "Step 9: scroll deltaY=-846",
+    "Step 10: scroll deltaY=846",
+    "Step 11: scroll deltaY=846",
+    "Step 12: scroll deltaY=-846",
+    "Step 13: scroll deltaY=-846",
+    "Step 14: scroll deltaY=-846",
+    "Step 15: scroll deltaY=-846",
+    "Step 16: scroll deltaY=846",
+    "Step 17: scroll deltaY=-846",
+    "Step 18: scroll deltaY=846",
+    "Step 19: scroll deltaY=846",
+    "Step 20: scroll deltaY=846",
+    "Step 21: scroll deltaY=-846",
+    "Step 22: scroll deltaY=-846",
+    "Step 23: scroll deltaY=846",
+    "Step 24: scroll deltaY=-846",
+    "Step 25: scroll deltaY=846"
+  ],
+  "run": {
+    "run_id": "1766100135990-13519ca527f88",
+    "started_at": "2025-12-18T23:22:15.990Z",
+    "finished_at": "2025-12-18T23:46:23.427Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_realestate_complex--buy_house_highland__mi_2862",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "runId": "1766089285098-80e1b0baa135d",
+  "task": "what are the first three \"essential functions\" of a driver with Fedex Freight as listed on one of their job postings?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 9,
+  "metrics": {
+    "steps": 8,
+    "successfulSteps": 8,
+    "failedSteps": 0,
+    "totalDurationMs": 673271
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=FedEx+Freight+driver+job+posting+essential+functions+site%3Afedex.com&ia=web",
+    "https://careers.fedex.com/",
+    "https://careers.fedex.com/",
+    "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+    "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+    "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+    "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "FedEx Freight driver job posting essential functions site:fedex.com",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 91450
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=FedEx+Freight+driver+job+posting+essential+functions+site%3Afedex.com&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 16,
+        "reason": "Navigate to the FedEx Careers site where driver job postings can be found",
+        "x": 227,
+        "y": 719
+      },
+      "result": "success",
+      "durationMs": 127582
+    },
+    {
+      "step": 3,
+      "url": "https://careers.fedex.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "FedEx Freight driver job posting essential functions site:fedex.com",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 97676
+    },
+    {
+      "step": 4,
+      "url": "https://careers.fedex.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight"
+      },
+      "result": "success",
+      "durationMs": 92697
+    },
+    {
+      "step": 5,
+      "url": "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 83053
+    },
+    {
+      "step": 6,
+      "url": "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 48620
+    },
+    {
+      "step": 7,
+      "url": "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 49555
+    },
+    {
+      "step": 8,
+      "url": "https://careers.fedex.com/career-search/results?keywords=FedEx%20Freight&location=United%20States&businessUnit=Freight",
+      "action": "click",
+      "arguments": {
+        "label": 7,
+        "reason": "Navigate to the job listings page from Career Search section",
+        "x": 1097,
+        "y": 95
+      },
+      "result": "success",
+      "durationMs": 79005
+    }
+  ],
+  "startedAt": "2025-12-18T20:21:25.098Z",
+  "finishedAt": "2025-12-18T20:32:38.369Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_jobs--responsibilities_responsibilities_1537",
+        "group": null
+      }
+    }
+  }
+}

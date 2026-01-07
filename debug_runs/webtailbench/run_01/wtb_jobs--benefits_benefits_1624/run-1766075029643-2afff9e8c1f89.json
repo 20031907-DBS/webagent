@@ -1,0 +1,335 @@
+{
+  "runId": "1766075029643-2afff9e8c1f89",
+  "task": "What some benefits are offered for positions listed on RL Carriers Careers?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1484194
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/culture/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/",
+    "https://careers.rlc.com/benefits/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits"
+      },
+      "result": "success",
+      "durationMs": 85886
+    },
+    {
+      "step": 2,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 94261
+    },
+    {
+      "step": 3,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "click",
+      "arguments": {
+        "label": 6,
+        "x": 538,
+        "y": 375
+      },
+      "result": "success",
+      "durationMs": 41729
+    },
+    {
+      "step": 4,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 44479
+    },
+    {
+      "step": 5,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 42855
+    },
+    {
+      "step": 6,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 51177
+    },
+    {
+      "step": 7,
+      "url": "https://www.bing.com/search?q=RL+Carriers+careers+benefits",
+      "action": "visit",
+      "arguments": {
+        "url": "https://careers.rlc.com/benefits"
+      },
+      "result": "success",
+      "durationMs": 116709
+    },
+    {
+      "step": 8,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 60535
+    },
+    {
+      "step": 9,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 53883
+    },
+    {
+      "step": 10,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "x": 636,
+        "y": 83
+      },
+      "result": "success",
+      "durationMs": 63155
+    },
+    {
+      "step": 11,
+      "url": "https://careers.rlc.com/culture/",
+      "action": "visit",
+      "arguments": {
+        "url": "https://careers.rlc.com/benefits"
+      },
+      "result": "success",
+      "durationMs": 71349
+    },
+    {
+      "step": 12,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 59062
+    },
+    {
+      "step": 13,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 50201
+    },
+    {
+      "step": 14,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 52753
+    },
+    {
+      "step": 15,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 52261
+    },
+    {
+      "step": 16,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 54568
+    },
+    {
+      "step": 17,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 52424
+    },
+    {
+      "step": 18,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 51033
+    },
+    {
+      "step": 19,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 50897
+    },
+    {
+      "step": 20,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 50938
+    },
+    {
+      "step": 21,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 51786
+    },
+    {
+      "step": 22,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 51789
+    },
+    {
+      "step": 23,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 51756
+    },
+    {
+      "step": 24,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -453
+      },
+      "result": "success",
+      "durationMs": 51475
+    },
+    {
+      "step": 25,
+      "url": "https://careers.rlc.com/benefits/",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "x": 636,
+        "y": 83
+      },
+      "result": "success",
+      "durationMs": 54748
+    }
+  ],
+  "startedAt": "2025-12-18T16:23:49.643Z",
+  "finishedAt": "2025-12-18T16:48:33.837Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_jobs--benefits_benefits_1624",
+        "group": null
+      }
+    }
+  }
+}

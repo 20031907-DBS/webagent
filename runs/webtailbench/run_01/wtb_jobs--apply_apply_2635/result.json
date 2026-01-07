@@ -1,0 +1,38 @@
+{
+  "task_id": "wtb_jobs--apply_apply_2635",
+  "task": "I'm looking for Home Infusion Nurse positions at the Cigna Group. How many open positions are there in California for this role?",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Cigna+Group+Home+Infusion+Nurse+jobs+California&ia=web",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 3,
+  "wall_clock_ms": 248335,
+  "action_history": [
+    "Step 1: type text=\"Cigna Group Home Infusion Nurse jobs California\" press_enter=false delete_existing_text=true",
+    "Step 2: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 3: visit args={\"label\":13}"
+  ],
+  "run": {
+    "run_id": "1766094306643-b84e95d8ea5d6",
+    "started_at": "2025-12-18T21:45:06.643Z",
+    "finished_at": "2025-12-18T21:49:14.978Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_jobs--apply_apply_2635",
+          "group": null
+        }
+      }
+    }
+  }
+}

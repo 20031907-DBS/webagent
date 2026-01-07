@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--68",
+  "task": "Find a wireless Bluetooth speaker with at least 20 hours of battery life, rated 4 stars or higher, and priced under $50.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=bluetooth+speaker+20+hour+battery+life+4+stars+under+%2450&crid=3K5VK4QDNLLIP&sprefix=bluetooth+speaker+20+hour+battery+life+4+stars+under+5%2Caps%2C77&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 484985,
+  "action_history": [
+    "Step 1: click label=148",
+    "Step 2: click x=171 y=673",
+    "Step 3: type text=\"bluetooth speaker 20 hour battery life 4 stars under $50\" press_enter=true delete_existing_text=false",
+    "Step 4: done status="
+  ],
+  "run": {
+    "run_id": "1766002280362-443bf8e15e7dc",
+    "started_at": "2025-12-17T20:11:20.362Z",
+    "finished_at": "2025-12-17T20:19:25.347Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--68",
+          "group": null
+        }
+      }
+    }
+  }
+}

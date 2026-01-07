@@ -1,0 +1,48 @@
+{
+  "task_id": "1fc28d91d25ccd1c6ba268101326a654",
+  "task": "Find the 5-day price chart for Bitcoin.",
+  "start_url": "https://www.google.com/finance/",
+  "final_url": "https://www.google.com/finance/charts?ts=5d&qu=BTC-USD",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 13,
+  "wall_clock_ms": 1008631,
+  "action_history": [
+    "Step 1: click x=745 y=503",
+    "Step 2: type text=\"Bitcoin\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=-816",
+    "Step 4: click label=207",
+    "Step 5: scroll deltaY=-816",
+    "Step 6: scroll deltaY=-816",
+    "Step 7: type text=\"BTC-USD\" press_enter=true delete_existing_text=true",
+    "Step 8: goto url=https://www.google.com/finance/quote/BTC-USD",
+    "Step 9: goto url=https://www.google.com/finance/quote/BTC-USD",
+    "Step 10: goto url=https://www.google.com/finance/quote/BTC-USD",
+    "Step 11: goto url=https://www.google.com/finance/charts?ts=1d&qu=BTC-USD",
+    "Step 12: goto url=https://www.google.com/finance/charts?ts=5d&qu=BTC-USD",
+    "Step 13: done status=success"
+  ],
+  "run": {
+    "run_id": "1765929153431-aa55bf627829",
+    "started_at": "2025-12-16T23:52:33.431Z",
+    "finished_at": "2025-12-17T00:09:22.062Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "1fc28d91d25ccd1c6ba268101326a654",
+          "group": null
+        }
+      }
+    }
+  }
+}

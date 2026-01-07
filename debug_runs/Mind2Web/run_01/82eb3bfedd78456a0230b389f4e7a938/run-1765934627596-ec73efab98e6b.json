@@ -1,0 +1,316 @@
+{
+  "runId": "1765934627596-ec73efab98e6b",
+  "task": "Open the XRP yearly chart.",
+  "startUrl": "https://coinmarketcap.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1893346
+  },
+  "urlHistory": [
+    "https://coinmarketcap.com/",
+    "https://coinmarketcap.com/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/",
+    "https://coinmarketcap.com/currencies/xrp/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://coinmarketcap.com/",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept cookies and continue to the site content",
+        "x": 1137,
+        "y": 518
+      },
+      "result": "success",
+      "durationMs": 86426
+    },
+    {
+      "step": 2,
+      "url": "https://coinmarketcap.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 90793
+    },
+    {
+      "step": 3,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 85638
+    },
+    {
+      "step": 4,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 65398
+    },
+    {
+      "step": 5,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 55483
+    },
+    {
+      "step": 6,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 66323
+    },
+    {
+      "step": 7,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 65161
+    },
+    {
+      "step": 8,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76874
+    },
+    {
+      "step": 9,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76352
+    },
+    {
+      "step": 10,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76885
+    },
+    {
+      "step": 11,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76051
+    },
+    {
+      "step": 12,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 77294
+    },
+    {
+      "step": 13,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76895
+    },
+    {
+      "step": 14,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 77507
+    },
+    {
+      "step": 15,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 77013
+    },
+    {
+      "step": 16,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 75499
+    },
+    {
+      "step": 17,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76643
+    },
+    {
+      "step": 18,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76697
+    },
+    {
+      "step": 19,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76843
+    },
+    {
+      "step": 20,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 74890
+    },
+    {
+      "step": 21,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 74183
+    },
+    {
+      "step": 22,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76996
+    },
+    {
+      "step": 23,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76561
+    },
+    {
+      "step": 24,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 77238
+    },
+    {
+      "step": 25,
+      "url": "https://coinmarketcap.com/currencies/xrp/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+      },
+      "result": "success",
+      "durationMs": 76303
+    }
+  ],
+  "startedAt": "2025-12-17T01:23:47.596Z",
+  "finishedAt": "2025-12-17T01:55:20.942Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "82eb3bfedd78456a0230b389f4e7a938",
+        "group": null
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "task_id": "ds_Amazon--18",
+  "task": "Locate a set of bamboo kitchen utensils, eco-friendly, with at least 4 stars and priced under $30 on Amazon.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=bamboo+kitchen+utensil+set&crid=1BVAOOSGKB76J&sprefix=bamboo+kitchen+utensil+set%2Caps%2C82&ref=nb_sb_noss_2",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 1286225,
+  "action_history": [
+    "Step 1: click x=625 y=30",
+    "Step 2: click x=625 y=30",
+    "Step 3: click x=625 y=30",
+    "Step 4: click x=625 y=30",
+    "Step 5: click x=625 y=30",
+    "Step 6: type text=\"bamboo kitchen utensil set\" press_enter=true delete_existing_text=false",
+    "Step 7: scroll deltaY=-1024",
+    "Step 8: scroll deltaY=-1024",
+    "Step 9: click x=519 y=685",
+    "Step 10: scroll deltaY=-1024",
+    "Step 11: scroll deltaY=-1024",
+    "Step 12: click x=835 y=560",
+    "Step 13: scroll deltaY=1024",
+    "Step 14: click label=159,267"
+  ],
+  "run": {
+    "run_id": "1766000109329-d89d62718a879",
+    "started_at": "2025-12-17T19:35:09.329Z",
+    "finished_at": "2025-12-17T19:56:35.554Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--18",
+          "group": null
+        }
+      }
+    }
+  }
+}

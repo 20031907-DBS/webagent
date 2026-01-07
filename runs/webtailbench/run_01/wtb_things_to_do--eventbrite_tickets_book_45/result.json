@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_things_to_do--eventbrite_tickets_book_45",
+  "task": "what are the upcoming events at pershing square, LA on bandsintown websites",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.bandsintown.com/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2125441,
+  "action_history": [
+    "Step 1: type text=\"Pershing Square Los Angeles Bandsintown events\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=252 y=316",
+    "Step 3: type text=\"Pershing Square Los Angeles Bandsintown events\" press_enter=true delete_existing_text=true",
+    "Step 4: goto url=https://www.bandsintown.com",
+    "Step 5: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 6: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 7: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 8: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 9: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 10: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 11: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 12: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 13: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 14: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 15: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 16: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 17: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 18: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 19: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 20: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 21: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 22: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 23: click x=476 y=37",
+    "Step 24: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true",
+    "Step 25: type text=\"Pershing Square Los Angeles\" press_enter=true delete_existing_text=true"
+  ],
+  "run": {
+    "run_id": "1766087157857-53192af2c546f",
+    "started_at": "2025-12-18T19:45:57.857Z",
+    "finished_at": "2025-12-18T20:21:23.298Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--eventbrite_tickets_book_45",
+          "group": null
+        }
+      }
+    }
+  }
+}

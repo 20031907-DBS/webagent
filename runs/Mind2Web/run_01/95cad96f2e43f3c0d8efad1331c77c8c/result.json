@@ -1,0 +1,57 @@
+{
+  "task_id": "95cad96f2e43f3c0d8efad1331c77c8c",
+  "task": "View the list of the Most Popular TV on rotten tomatoes.",
+  "start_url": "https://www.rottentomatoes.com/",
+  "final_url": "https://www.rottentomatoes.com/tv/fallout/s02",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 22,
+  "wall_clock_ms": 1747819,
+  "action_history": [
+    "Step 1: click x=1137 y=405",
+    "Step 2: scroll deltaY=-491",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: click x=729 y=167",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: visit args={\"url\":\"https://www.rottentomatoes.com/\"}",
+    "Step 9: scroll deltaY=-491",
+    "Step 10: click label=10",
+    "Step 11: click x=1137 y=405",
+    "Step 12: scroll deltaY=491",
+    "Step 13: scroll deltaY=491",
+    "Step 14: scroll deltaY=-491",
+    "Step 15: scroll deltaY=-491",
+    "Step 16: scroll deltaY=491",
+    "Step 17: scroll deltaY=491",
+    "Step 18: click x=195 y=297",
+    "Step 19: scroll deltaY=491",
+    "Step 20: click x=1047 y=115",
+    "Step 21: scroll deltaY=491",
+    "Step 22: click label=10"
+  ],
+  "run": {
+    "run_id": "1765936521507-155b9e4d8de92",
+    "started_at": "2025-12-17T01:55:21.507Z",
+    "finished_at": "2025-12-17T02:24:29.326Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "95cad96f2e43f3c0d8efad1331c77c8c",
+          "group": null
+        }
+      }
+    }
+  }
+}

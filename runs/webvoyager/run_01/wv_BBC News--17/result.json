@@ -1,0 +1,57 @@
+{
+  "task_id": "wv_BBC News--17",
+  "task": "How many War related sections are currently in BBC News.",
+  "start_url": "https://www.bbc.com/news/",
+  "final_url": "https://www.bbc.com/news",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 22,
+  "wall_clock_ms": 1111288,
+  "action_history": [
+    "Step 1: scroll deltaY=637",
+    "Step 2: scroll deltaY=-637",
+    "Step 3: scroll deltaY=-637",
+    "Step 4: scroll deltaY=-637",
+    "Step 5: scroll deltaY=637",
+    "Step 6: scroll deltaY=637",
+    "Step 7: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 8: scroll deltaY=-637",
+    "Step 9: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 10: scroll deltaY=-637",
+    "Step 11: scroll deltaY=637",
+    "Step 12: scroll deltaY=637",
+    "Step 13: scroll deltaY=637",
+    "Step 14: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 15: scroll deltaY=-637",
+    "Step 16: scroll deltaY=-637",
+    "Step 17: type text=\"BBC War News\" press_enter=true delete_existing_text=false",
+    "Step 18: scroll deltaY=637",
+    "Step 19: type text=\"BBC war news\" press_enter=true delete_existing_text=false",
+    "Step 20: scroll deltaY=-637",
+    "Step 21: type text=\"war\" press_enter=true delete_existing_text=false",
+    "Step 22: /goto args={\"url\":\"https://www.bbc.com/news\"}"
+  ],
+  "run": {
+    "run_id": "1765967196797-37c316f0a0b89",
+    "started_at": "2025-12-17T10:26:36.797Z",
+    "finished_at": "2025-12-17T10:45:08.085Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_BBC News--17",
+          "group": null
+        }
+      }
+    }
+  }
+}

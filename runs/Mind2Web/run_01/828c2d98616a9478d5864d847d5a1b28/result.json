@@ -1,0 +1,60 @@
+{
+  "task_id": "828c2d98616a9478d5864d847d5a1b28",
+  "task": "Browse the list of Civil Division forms.",
+  "start_url": "https://www.justice.gov/",
+  "final_url": "https://www.justice.gov/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1928143,
+  "action_history": [
+    "Step 1: type text=\"Civil Division forms\" press_enter=true delete_existing_text=false",
+    "Step 2: scroll deltaY=0",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: click x=733 y=326",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=616 y=257",
+    "Step 9: click x=616 y=257",
+    "Step 10: click x=616 y=257",
+    "Step 11: click x=616 y=257",
+    "Step 12: goto url=https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "Step 13: goto url=https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "Step 14: goto url=https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "Step 15: scroll deltaY=-491",
+    "Step 16: click x=500 y=185",
+    "Step 17: scroll deltaY=-491",
+    "Step 18: scroll deltaY=-491",
+    "Step 19: scroll deltaY=-491",
+    "Step 20: click x=500 y=185",
+    "Step 21: scroll deltaY=491",
+    "Step 22: scroll deltaY=491",
+    "Step 23: click x=236 y=73",
+    "Step 24: scroll deltaY=491",
+    "Step 25: scroll deltaY=-491"
+  ],
+  "run": {
+    "run_id": "1765942646328-02fa6e62439f5",
+    "started_at": "2025-12-17T03:37:26.328Z",
+    "finished_at": "2025-12-17T04:09:34.471Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "828c2d98616a9478d5864d847d5a1b28",
+          "group": null
+        }
+      }
+    }
+  }
+}

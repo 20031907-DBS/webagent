@@ -1,0 +1,56 @@
+{
+  "task_id": "wtb_jobs--salary_range_salary_range_1684",
+  "task": "What is the salary range for any job opening listed on the SSENSE Careers page requiring a Bachelor's degree, if available? Provide a URL for such a job if it exists.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.ssense.com/careers",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 21,
+  "wall_clock_ms": 1232136,
+  "action_history": [
+    "Step 1: type text=\"SSENSE careers\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=424 y=219",
+    "Step 3: click x=292 y=27",
+    "Step 4: click x=292 y=27",
+    "Step 5: scroll deltaY=0",
+    "Step 6: scroll deltaY=-816",
+    "Step 7: scroll deltaY=-816",
+    "Step 8: scroll deltaY=-816",
+    "Step 9: scroll deltaY=816",
+    "Step 10: scroll deltaY=-816",
+    "Step 11: click x=292 y=27",
+    "Step 12: click x=292 y=27",
+    "Step 13: click x=292 y=27",
+    "Step 14: goto url=https://www.ssense.com/careers",
+    "Step 15: scroll deltaY=-816",
+    "Step 16: scroll deltaY=-816",
+    "Step 17: scroll deltaY=-816",
+    "Step 18: scroll deltaY=-816",
+    "Step 19: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 20: scroll deltaY=-816",
+    "Step 21:  noop args={\"reason\":\"Attempt to open the filter panel by clicking its button\"}"
+  ],
+  "run": {
+    "run_id": "1766101785433-b81d548e6622a",
+    "started_at": "2025-12-18T23:49:45.433Z",
+    "finished_at": "2025-12-19T00:10:17.569Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_jobs--salary_range_salary_range_1684",
+          "group": null
+        }
+      }
+    }
+  }
+}

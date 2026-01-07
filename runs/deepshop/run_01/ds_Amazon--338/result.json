@@ -1,0 +1,49 @@
+{
+  "task_id": "ds_Amazon--338",
+  "task": "Locate an Amazon bird feeder specifically tailored for small birds, such as the Brome Squirrel Buster Mini, which includes an effective anti-squirrel mechanism, qualifies for free shipping, and ranks within the top 10 best sellers based on recent customer popularity reviews.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=Brome+Squirrel+Buster+Mini&rh=n%3A94832981031&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 14,
+  "wall_clock_ms": 1528698,
+  "action_history": [
+    "Step 1: click label=147",
+    "Step 2: click x=98 y=673",
+    "Step 3: type text=\"Brome Squirrel Buster Mini\" press_enter=false delete_existing_text=true",
+    "Step 4: click x=903 y=31",
+    "Step 5: click x=392 y=496",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: scroll deltaY=-491",
+    "Step 9: scroll deltaY=-491",
+    "Step 10: click x=125 y=198",
+    "Step 11: type text=\"Brome Squirrel Buster Mini\" press_enter=true delete_existing_text=true",
+    "Step 12: scroll deltaY=491",
+    "Step 13: click x=334 y=102",
+    "Step 14: done status=success"
+  ],
+  "run": {
+    "run_id": "1766014330784-5d6f3e1e117b",
+    "started_at": "2025-12-17T23:32:10.784Z",
+    "finished_at": "2025-12-17T23:57:39.483Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--338",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "fb7b4f784cfde003e2548fdf4e8d6b4f",
+  "task": "Open the page with an overview of the submission of releases on Discogs.",
+  "start_url": "https://www.discogs.com/",
+  "final_url": "https://www.discogs.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 208216,
+  "action_history": [
+    "Step 1: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 2: type text=\"release workflow\" press_enter=true delete_existing_text=true",
+    "Step 3: type text=\"Discogs release workflow\" press_enter=true delete_existing_text=true",
+    "Step 4: web_search args={\"query\":\"Discogs release workflow submission overview site:discogs.com\"}"
+  ],
+  "run": {
+    "run_id": "1765949648515-7db75350c9909",
+    "started_at": "2025-12-17T05:34:08.515Z",
+    "finished_at": "2025-12-17T05:37:36.731Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "fb7b4f784cfde003e2548fdf4e8d6b4f",
+          "group": null
+        }
+      }
+    }
+  }
+}

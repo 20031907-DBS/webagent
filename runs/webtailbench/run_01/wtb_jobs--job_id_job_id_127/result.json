@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_jobs--job_id_job_id_127",
+  "task": "What are the locations for the motorcoach driver positions listed in Iowa on GoWindstar according to GoWindstar's job listings?",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://gowindstar.com/about-us/careers",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1910450,
+  "action_history": [
+    "Step 1: goto url=https://gowindstar.com/careers",
+    "Step 2: scroll deltaY=-819",
+    "Step 3: scroll deltaY=-819",
+    "Step 4: scroll deltaY=-819",
+    "Step 5: scroll deltaY=-819",
+    "Step 6: click x=738 y=118",
+    "Step 7: scroll deltaY=-819",
+    "Step 8: scroll deltaY=-819",
+    "Step 9: click x=1107 y=31",
+    "Step 10: visit args={\"url\":\"https://gowindstar.com/careers\"}",
+    "Step 11: scroll deltaY=-819",
+    "Step 12: scroll deltaY=-819",
+    "Step 13: scroll deltaY=-819",
+    "Step 14: scroll deltaY=-819",
+    "Step 15: scroll deltaY=-819",
+    "Step 16: scroll deltaY=-819",
+    "Step 17: click x=1107 y=31",
+    "Step 18: scroll deltaY=819",
+    "Step 19: scroll deltaY=819",
+    "Step 20: click x=1107 y=31",
+    "Step 21: scroll deltaY=-819",
+    "Step 22: scroll deltaY=-819",
+    "Step 23: scroll deltaY=819",
+    "Step 24: scroll deltaY=819",
+    "Step 25: click x=1107 y=31"
+  ],
+  "run": {
+    "run_id": "1766092084580-d95e4794e325e",
+    "started_at": "2025-12-18T21:08:04.580Z",
+    "finished_at": "2025-12-18T21:39:55.030Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_jobs--job_id_job_id_127",
+          "group": null
+        }
+      }
+    }
+  }
+}

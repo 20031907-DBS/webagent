@@ -1,0 +1,65 @@
+{
+  "runId": "1765949479524-357a8486d96",
+  "task": "Find a walkthrough for the game \"The Legend of Zelda: Breath of the Wild\" on ign.",
+  "startUrl": "https://www.ign.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 2,
+  "metrics": {
+    "steps": 1,
+    "successfulSteps": 1,
+    "failedSteps": 1,
+    "totalDurationMs": 168557
+  },
+  "urlHistory": [
+    "https://www.ign.com/ie",
+    "https://www.ign.com/ie"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.ign.com/ie",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Dismiss cookie banner by accepting cookies",
+        "x": 715,
+        "y": 402
+      },
+      "result": "success",
+      "durationMs": 64622
+    },
+    {
+      "step": 2,
+      "url": "https://www.ign.com/ie",
+      "action": "left_click",
+      "arguments": {
+        "label": 135,
+        "reason": "Initiate a search on IGN's site for relevant walkthrough content."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 100323
+    }
+  ],
+  "startedAt": "2025-12-17T05:31:19.524Z",
+  "finishedAt": "2025-12-17T05:34:08.081Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "b320c68bffc1f3c7f2a8dc9d5478fb27",
+        "group": null
+      }
+    }
+  }
+}

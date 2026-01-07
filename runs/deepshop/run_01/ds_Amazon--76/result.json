@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--76",
+  "task": "Look for a stylish leather handbag on Amazon that is priced under $100. It should feature multiple compartments for organization and come in a variety of colors.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=stylish+leather+handbag+multiple+compartments+under+100&ref=nav_bb_sb",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 390264,
+  "action_history": [
+    "Step 1: click x=579 y=32",
+    "Step 2: type text=\"stylish leather handbag multiple compartments under 100\" press_enter=true delete_existing_text=false",
+    "Step 3: scroll deltaY=0",
+    "Step 4: done status=success"
+  ],
+  "run": {
+    "run_id": "1765993531440-c54fdec5b9746",
+    "started_at": "2025-12-17T17:45:31.440Z",
+    "finished_at": "2025-12-17T17:52:01.704Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--76",
+          "group": null
+        }
+      }
+    }
+  }
+}

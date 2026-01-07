@@ -1,0 +1,328 @@
+{
+  "runId": "1765932096537-841c499a93bc2",
+  "task": "Find the closing stock price for Tesla on March 17, 2023.",
+  "startUrl": "https://finance.yahoo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 2530682
+  },
+  "urlHistory": [
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f8efc7ee-a2b4-4e52-a53a-041070d0e365",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b8fdfbed-b610-4bdd-9817-6f6e3fd199fe",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_6d94b6cc-3f1f-4bc5-b4d1-8c916e1d7f2d",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b8fdfbed-b610-4bdd-9817-6f6e3fd199fe",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b9345b64-5a10-4dfc-93b6-59219be5075e",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f8efc7ee-a2b4-4e52-a53a-041070d0e365",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+    "about:blank",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_9326aa6d-2f0e-4508-8aab-f5802484d6c1",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_42aeebfe-de9d-44d3-8dba-4bf82c57404e",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_a957d42c-8787-41a8-a634-f4cf5e617ff1",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f31baa67-678c-4bca-ae80-880d10ff332b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_32df4a6e-8ade-4fd7-9ede-855e2c748364",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_54cde5af-f363-4f0d-8cf6-fa3f8ecd1fa6",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f04ac629-2c76-4847-936a-4dcbaf3b502d"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Reject all cookies to proceed to the normal Yahoo site",
+        "x": 567,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 76427
+    },
+    {
+      "step": 2,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?period_from=1678945200&period_to=1678945200"
+      },
+      "result": "success",
+      "durationMs": 73701
+    },
+    {
+      "step": 3,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f8efc7ee-a2b4-4e52-a53a-041070d0e365",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?period_type=month&period=3&merge=false&interval=1d"
+      },
+      "result": "success",
+      "durationMs": 85143
+    },
+    {
+      "step": 4,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?period_from=1678945200&period_to=1678945200"
+      },
+      "result": "success",
+      "durationMs": 103463
+    },
+    {
+      "step": 5,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b8fdfbed-b610-4bdd-9817-6f6e3fd199fe",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA"
+      },
+      "result": "success",
+      "durationMs": 91513
+    },
+    {
+      "step": 6,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_6d94b6cc-3f1f-4bc5-b4d1-8c916e1d7f2d",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one step in browser history to return to the prior page and try alternative actions"
+      },
+      "result": "success",
+      "durationMs": 97452
+    },
+    {
+      "step": 7,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b8fdfbed-b610-4bdd-9817-6f6e3fd199fe",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one step in browser history"
+      },
+      "result": "success",
+      "durationMs": 85932
+    },
+    {
+      "step": 8,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Reject all cookies to dismiss the consent overlay and continue to the Tesla price history page.",
+        "x": 567,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 102451
+    },
+    {
+      "step": 9,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Dismiss the consent overlay by rejecting all cookies so we can proceed to view Tesla's stock history.",
+        "x": 567,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 81871
+    },
+    {
+      "step": 10,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1d"
+      },
+      "result": "success",
+      "durationMs": 81810
+    },
+    {
+      "step": 11,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b9345b64-5a10-4dfc-93b6-59219be5075e",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one step in browser history to return to the prior page and continue from there."
+      },
+      "result": "success",
+      "durationMs": 104665
+    },
+    {
+      "step": 12,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_682488d0-23fb-4390-8c0a-ceea720da917",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one step in browser history to return to the Yahoo consent page and attempt a different action there."
+      },
+      "result": "success",
+      "durationMs": 103825
+    },
+    {
+      "step": 13,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f8efc7ee-a2b4-4e52-a53a-041070d0e365",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one more step in browser history to reach the Yahoo consent page and attempt a different action there."
+      },
+      "result": "success",
+      "durationMs": 109740
+    },
+    {
+      "step": 14,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b09c669e-63d3-4940-9aa6-a982649797dd",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back one more step in browser history to reach the Yahoo consent page and attempt a different action there."
+      },
+      "result": "success",
+      "durationMs": 116122
+    },
+    {
+      "step": 15,
+      "url": "about:blank",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1d"
+      },
+      "result": "success",
+      "durationMs": 100130
+    },
+    {
+      "step": 16,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_9326aa6d-2f0e-4508-8aab-f5802484d6c1",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=1678892800&interval=1d"
+      },
+      "result": "success",
+      "durationMs": 111947
+    },
+    {
+      "step": 17,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_42aeebfe-de9d-44d3-8dba-4bf82c57404e",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1d"
+      },
+      "result": "success",
+      "durationMs": 126413
+    },
+    {
+      "step": 18,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_a957d42c-8787-41a8-a634-f4cf5e617ff1",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/monthlyhistory?date=2023-03&interval=1M"
+      },
+      "result": "success",
+      "durationMs": 110798
+    },
+    {
+      "step": 19,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f31baa67-678c-4bca-ae80-880d10ff332b",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/monthlyhistory?date=2023-03&interval=1M"
+      },
+      "result": "success",
+      "durationMs": 112623
+    },
+    {
+      "step": 20,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_32df4a6e-8ade-4fd7-9ede-855e2c748364",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1D"
+      },
+      "result": "success",
+      "durationMs": 127660
+    },
+    {
+      "step": 21,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Dismiss the cookie consent overlay by accepting all cookies",
+        "x": 387,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 96904
+    },
+    {
+      "step": 22,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+      "action": "click",
+      "arguments": {
+        "label": 4,
+        "reason": "Click 'Go to end' to proceed past the consent overlay to the main content.",
+        "x": 654,
+        "y": 629
+      },
+      "result": "success",
+      "durationMs": 93071
+    },
+    {
+      "step": 23,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_d2e69423-ff78-4793-84ea-91f678c40680",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1D"
+      },
+      "result": "success",
+      "durationMs": 112343
+    },
+    {
+      "step": 24,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_54cde5af-f363-4f0d-8cf6-fa3f8ecd1fa6",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1D"
+      },
+      "result": "success",
+      "durationMs": 111076
+    },
+    {
+      "step": 25,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f04ac629-2c76-4847-936a-4dcbaf3b502d",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back to the previous page to choose an alternative navigation path"
+      },
+      "result": "success",
+      "durationMs": 112376
+    }
+  ],
+  "startedAt": "2025-12-17T00:41:36.537Z",
+  "finishedAt": "2025-12-17T01:23:47.219Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "a6f0434ce6aff5f9b03681241b03ad82",
+        "group": null
+      }
+    }
+  }
+}

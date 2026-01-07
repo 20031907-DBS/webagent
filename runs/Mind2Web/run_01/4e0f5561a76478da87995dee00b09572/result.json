@@ -1,0 +1,34 @@
+{
+  "task_id": "4e0f5561a76478da87995dee00b09572",
+  "task": "Show me the monthly weather forecast for Florida City.",
+  "start_url": "https://www.accuweather.com/",
+  "final_url": null,
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 0,
+  "wall_clock_ms": 351,
+  "action_history": [],
+  "run": {
+    "run_id": "1765929148394-48c697c0117a9",
+    "started_at": "2025-12-16T23:52:28.394Z",
+    "finished_at": "2025-12-16T23:52:28.745Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "4e0f5561a76478da87995dee00b09572",
+          "group": null
+        }
+      }
+    }
+  }
+}

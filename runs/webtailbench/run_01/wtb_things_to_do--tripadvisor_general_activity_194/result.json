@@ -1,0 +1,39 @@
+{
+  "task_id": "wtb_things_to_do--tripadvisor_general_activity_194",
+  "task": "Plan an airboat tour at Lake Trafford in Florida and check if alligator sightings are guaranteed",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://airboatsandalligators.com/home",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 309120,
+  "action_history": [
+    "Step 1: goto url=https://duckduckgo.com/?q=Lake+Trafford+airboat+tours",
+    "Step 2: click x=250 y=185",
+    "Step 3: click x=442 y=60",
+    "Step 4: visit args={}"
+  ],
+  "run": {
+    "run_id": "1766093996315-450def5490aa",
+    "started_at": "2025-12-18T21:39:56.315Z",
+    "finished_at": "2025-12-18T21:45:05.435Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--tripadvisor_general_activity_194",
+          "group": null
+        }
+      }
+    }
+  }
+}

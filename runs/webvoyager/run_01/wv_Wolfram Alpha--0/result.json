@@ -1,0 +1,39 @@
+{
+  "task_id": "wv_Wolfram Alpha--0",
+  "task": "derivative of x^2 when x=5.6",
+  "start_url": "https://www.wolframalpha.com/",
+  "final_url": "https://www.wolframalpha.com/input?i=derivative+of+x%5E2+when+x%3D5.6",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 356861,
+  "action_history": [
+    "Step 1: type text=\"derivative of x^2 when x=5.6\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=1012 y=391",
+    "Step 3: wait args={\"ms\":3000}",
+    "Step 4: done status=success"
+  ],
+  "run": {
+    "run_id": "1765956303670-dda98050c1553",
+    "started_at": "2025-12-17T07:25:03.670Z",
+    "finished_at": "2025-12-17T07:31:00.531Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Wolfram Alpha--0",
+          "group": null
+        }
+      }
+    }
+  }
+}

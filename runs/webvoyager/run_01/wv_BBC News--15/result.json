@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_BBC News--15",
+  "task": "What does the current headline in Natural Wonders tell about.",
+  "start_url": "https://www.bbc.com/news/",
+  "final_url": "https://www.bbc.co.uk/programmes/b010k3j3",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1701060,
+  "action_history": [
+    "Step 1: scroll deltaY=-491",
+    "Step 2: scroll deltaY=-491",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: goto url=https://www.bbc.com/news/natural-wonders",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: click x=88 y=702",
+    "Step 8: goto url=https://www.bbc.com/news/natural-wonders",
+    "Step 9: scroll deltaY=-491",
+    "Step 10: click x=88 y=702",
+    "Step 11: scroll deltaY=-491",
+    "Step 12: scroll deltaY=491",
+    "Step 13: scroll deltaY=491",
+    "Step 14: scroll deltaY=-491",
+    "Step 15: scroll deltaY=491",
+    "Step 16: scroll deltaY=0",
+    "Step 17: visit args={\"url\":\"https://www.bbc.com/nature\"}",
+    "Step 18: visit args={\"url\":\"https://www.bbc.co.uk/programmes/b010k3j3\"}",
+    "Step 19: scroll deltaY=-491",
+    "Step 20: visit args={\"url\":\"https://www.bbc.com/nature\"}",
+    "Step 21: scroll deltaY=-491",
+    "Step 22: scroll deltaY=-491",
+    "Step 23: visit args={\"url\":\"https://www.bbc.com/nature\"}",
+    "Step 24: scroll deltaY=-491",
+    "Step 25: click x=727 y=662"
+  ],
+  "run": {
+    "run_id": "1765970111174-3c33d7916034e",
+    "started_at": "2025-12-17T11:15:11.174Z",
+    "finished_at": "2025-12-17T11:43:32.234Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_BBC News--15",
+          "group": null
+        }
+      }
+    }
+  }
+}

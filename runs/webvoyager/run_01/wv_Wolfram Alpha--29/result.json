@@ -1,0 +1,37 @@
+{
+  "task_id": "wv_Wolfram Alpha--29",
+  "task": "Create a plot of cat curve using wolfram alpha.",
+  "start_url": "https://www.wolframalpha.com/",
+  "final_url": "https://www.wolframalpha.com/input?i=plot+cat+curve",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 2,
+  "wall_clock_ms": 185363,
+  "action_history": [
+    "Step 1: type text=\"plot cat curve\" press_enter=true delete_existing_text=true",
+    "Step 2: done status=success"
+  ],
+  "run": {
+    "run_id": "1765960601203-7d778f123a6d5",
+    "started_at": "2025-12-17T08:36:41.203Z",
+    "finished_at": "2025-12-17T08:39:46.566Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Wolfram Alpha--29",
+          "group": null
+        }
+      }
+    }
+  }
+}

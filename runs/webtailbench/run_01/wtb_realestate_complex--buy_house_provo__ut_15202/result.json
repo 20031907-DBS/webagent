@@ -1,0 +1,37 @@
+{
+  "task_id": "wtb_realestate_complex--buy_house_provo__ut_15202",
+  "task": "Can you help me find a house for sale in Provo, UT with 3 or more bedrooms, that's new to the market and has a mountain view?",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Provo+UT+homes+for+sale+3%2B+bedrooms+new+on+market+mountain+view&ia=web",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 2,
+  "wall_clock_ms": 199952,
+  "action_history": [
+    "Step 1: type text=\"Provo UT homes for sale 3+ bedrooms new on market mountain view\" press_enter=true delete_existing_text=false",
+    "Step 2: visit args={\"label\":14,\"reason\":\"Open Realtor.com page with relevant filters\"}"
+  ],
+  "run": {
+    "run_id": "1766101584442-0eb68ed430d1f",
+    "started_at": "2025-12-18T23:46:24.442Z",
+    "finished_at": "2025-12-18T23:49:44.394Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_realestate_complex--buy_house_provo__ut_15202",
+          "group": null
+        }
+      }
+    }
+  }
+}

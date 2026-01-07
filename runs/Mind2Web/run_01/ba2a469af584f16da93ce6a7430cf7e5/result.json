@@ -1,0 +1,60 @@
+{
+  "task_id": "ba2a469af584f16da93ce6a7430cf7e5",
+  "task": "Search for a beginner’s course in computer science that includes advertisement skills.",
+  "start_url": "https://www.coursera.org/",
+  "final_url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising&source=deprecated_spark_cdp",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2117793,
+  "action_history": [
+    "Step 1: click x=586 y=73",
+    "Step 2: click x=586 y=73",
+    "Step 3: type text=\"beginner computer science advertising\" press_enter=true delete_existing_text=false",
+    "Step 4: click x=225 y=73",
+    "Step 5: scroll deltaY=0",
+    "Step 6: scroll deltaY=0",
+    "Step 7: scroll deltaY=0",
+    "Step 8: click x=225 y=73",
+    "Step 9: scroll deltaY=0",
+    "Step 10: click x=451 y=147",
+    "Step 11: type text=\"beginner computer science advertising\" press_enter=true delete_existing_text=true",
+    "Step 12: scroll deltaY=0",
+    "Step 13: click x=235 y=524",
+    "Step 14: click x=236 y=522",
+    "Step 15: click x=236 y=522",
+    "Step 16: click x=236 y=522",
+    "Step 17: click x=640 y=524",
+    "Step 18: click x=235 y=524",
+    "Step 19: click x=236 y=522",
+    "Step 20: click x=236 y=522",
+    "Step 21: click x=236 y=522",
+    "Step 22: click x=236 y=522",
+    "Step 23: click x=236 y=522",
+    "Step 24: visit args={\"url\":\"https://www.coursera.org/course/microsoft-advertising-101\"}",
+    "Step 25: type text=\"beginner computer science advertising\" press_enter=true delete_existing_text=true"
+  ],
+  "run": {
+    "run_id": "1765952208761-1f9c5c93e6037",
+    "started_at": "2025-12-17T06:16:48.761Z",
+    "finished_at": "2025-12-17T06:52:06.554Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ba2a469af584f16da93ce6a7430cf7e5",
+          "group": null
+        }
+      }
+    }
+  }
+}

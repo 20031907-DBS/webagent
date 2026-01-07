@@ -1,0 +1,365 @@
+{
+  "runId": "1765939983475-95cbc70375e88",
+  "task": "Browse the page with event planning tips on Eventbrite.",
+  "startUrl": "https://www.eventbrite.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 2241543
+  },
+  "urlHistory": [
+    "https://www.eventbrite.com/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/",
+    "https://www.eventbrite.com/b/ireland--dublin/business/",
+    "https://www.eventbrite.com/",
+    "https://www.eventbrite.com/?_gl=1*1f370u5*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzAkdDE3NjU5NDA2NDkkajYwJGwwJGgw",
+    "https://www.eventbrite.com/?_gl=1*6zaytx*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzEkdDE3NjU5NDA4ODEkajYwJGwwJGgw",
+    "https://www.eventbrite.com/?_gl=1*ui5xi5*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzEkdDE3NjU5NDEwMDEkajYwJGwwJGgw",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/?_gl=1*1ywmntw*_up*MQ..*_ga*NzYwNTUzMzYyLjE3NjU5NDEyNDA.*_ga_TQVES5V6SH*czE3NjU5NDEyNDAkbzEkZzAkdDE3NjU5NDEyNDAkajYwJGwwJGgw",
+    "https://www.eventbrite.com/",
+    "https://www.eventbrite.com/",
+    "https://www.eventbrite.com/d/ireland--dublin/events/",
+    "https://www.eventbrite.com/blog/ireland",
+    "https://www.eventbrite.com/blog/ireland",
+    "https://www.eventbrite.com/blog/ireland",
+    "https://www.eventbrite.com/blog/ireland",
+    "https://www.eventbrite.com/blog/ireland",
+    "https://www.eventbrite.com/blog/ireland"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.eventbrite.com/",
+      "action": "click",
+      "arguments": {
+        "label": 4,
+        "reason": "Navigate to the events listing page where planning tips may be found",
+        "x": 676,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 90288
+    },
+    {
+      "step": 2,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 80187
+    },
+    {
+      "step": 3,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 74056
+    },
+    {
+      "step": 4,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491,
+        "reason": "Attempt to reveal more content such as event listings or planning tips sections."
+      },
+      "result": "success",
+      "durationMs": 71003
+    },
+    {
+      "step": 5,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491,
+        "reason": "Attempt to reveal additional sections such as event planning tips or related articles."
+      },
+      "result": "success",
+      "durationMs": 59013
+    },
+    {
+      "step": 6,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491,
+        "reason": "Attempt to reveal additional sections such as event planning tips or related articles."
+      },
+      "result": "success",
+      "durationMs": 57921
+    },
+    {
+      "step": 7,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491,
+        "reason": "Attempt to reveal additional sections such as event planning tips or related articles."
+      },
+      "result": "success",
+      "durationMs": 57727
+    },
+    {
+      "step": 8,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "click",
+      "arguments": {
+        "label": 11,
+        "x": 43,
+        "y": 133
+      },
+      "result": "success",
+      "durationMs": 65622
+    },
+    {
+      "step": 9,
+      "url": "https://www.eventbrite.com/",
+      "action": "click",
+      "arguments": {
+        "label": 11,
+        "reason": "Navigate to a section that might include business resources or planning tips",
+        "x": 1056,
+        "y": 593
+      },
+      "result": "success",
+      "durationMs": 111262
+    },
+    {
+      "step": 10,
+      "url": "https://www.eventbrite.com/b/ireland--dublin/business/",
+      "action": "click",
+      "arguments": {
+        "label": 11,
+        "reason": "Navigate to the Eventbrite homepage for broader site content and potential planning tips sections.",
+        "x": 43,
+        "y": 133
+      },
+      "result": "success",
+      "durationMs": 122774
+    },
+    {
+      "step": 11,
+      "url": "https://www.eventbrite.com/",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Navigate to the Eventbrite homepage for broader site content and potential planning tips sections.",
+        "x": 79,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 108705
+    },
+    {
+      "step": 12,
+      "url": "https://www.eventbrite.com/?_gl=1*1f370u5*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzAkdDE3NjU5NDA2NDkkajYwJGwwJGgw",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Return to Eventbrite homepage for broader content and potential event planning tips sections.",
+        "x": 79,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 120277
+    },
+    {
+      "step": 13,
+      "url": "https://www.eventbrite.com/?_gl=1*6zaytx*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzEkdDE3NjU5NDA4ODEkajYwJGwwJGgw",
+      "action": "left_click",
+      "arguments": {
+        "label": 3,
+        "reason": "Return to Eventbrite homepage for broader content and potential event planning tips sections.",
+        "x": 79,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 119086
+    },
+    {
+      "step": 14,
+      "url": "https://www.eventbrite.com/?_gl=1*ui5xi5*_up*MQ..*_ga*MTA3MjkyMDI3MC4xNzY1OTQwNjUw*_ga_TQVES5V6SH*czE3NjU5NDA2NDkkbzEkZzEkdDE3NjU5NDEwMDEkajYwJGwwJGgw",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "reason": "Navigate to the Find Events page for potential event planning tips and resources.",
+        "x": 676,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 119829
+    },
+    {
+      "step": 15,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Return to Eventbrite homepage for potential event planning tips sections.",
+        "x": 79,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 117201
+    },
+    {
+      "step": 16,
+      "url": "https://www.eventbrite.com/?_gl=1*1ywmntw*_up*MQ..*_ga*NzYwNTUzMzYyLjE3NjU5NDEyNDA.*_ga_TQVES5V6SH*czE3NjU5NDEyNDAkbzEkZzAkdDE3NjU5NDEyNDAkajYwJGwwJGgw",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.eventbrite.com"
+      },
+      "result": "success",
+      "durationMs": 114820
+    },
+    {
+      "step": 17,
+      "url": "https://www.eventbrite.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 91054
+    },
+    {
+      "step": 18,
+      "url": "https://www.eventbrite.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "reason": "Navigate to the Find Events page for potential event planning tips and resources.",
+        "x": 676,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 83601
+    },
+    {
+      "step": 19,
+      "url": "https://www.eventbrite.com/d/ireland--dublin/events/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.eventbrite.com/blog/ireland"
+      },
+      "result": "success",
+      "durationMs": 104741
+    },
+    {
+      "step": 20,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 88013
+    },
+    {
+      "step": 21,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55873
+    },
+    {
+      "step": 22,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "reason": "Open the Tips & Guides page for event planning tips and guides.",
+        "x": 382,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 71822
+    },
+    {
+      "step": 23,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "reason": "Open the Tips & Guides page for event planning tips and guides.",
+        "x": 382,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 105406
+    },
+    {
+      "step": 24,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 84585
+    },
+    {
+      "step": 25,
+      "url": "https://www.eventbrite.com/blog/ireland",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "reason": "Open the Tips & Guides page for event planning tips and guides.",
+        "x": 382,
+        "y": 30
+      },
+      "result": "success",
+      "durationMs": 65402
+    }
+  ],
+  "startedAt": "2025-12-17T02:53:03.475Z",
+  "finishedAt": "2025-12-17T03:30:25.018Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "c698ff3fc0f6cbce39947c597ab5749b",
+        "group": null
+      }
+    }
+  }
+}

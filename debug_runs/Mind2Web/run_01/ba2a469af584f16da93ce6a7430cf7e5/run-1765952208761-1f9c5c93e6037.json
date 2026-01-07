@@ -1,0 +1,365 @@
+{
+  "runId": "1765952208761-1f9c5c93e6037",
+  "task": "Search for a beginner’s course in computer science that includes advertisement skills.",
+  "startUrl": "https://www.coursera.org/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 2117793
+  },
+  "urlHistory": [
+    "https://www.coursera.org/",
+    "https://www.coursera.org/",
+    "https://www.coursera.org/",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/browse",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+    "https://www.coursera.org/browse?source=deprecated_spark_cdp"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.coursera.org/",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "x": 586,
+        "y": 73
+      },
+      "result": "success",
+      "durationMs": 95571
+    },
+    {
+      "step": 2,
+      "url": "https://www.coursera.org/",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Focus the search input field so we can type the query",
+        "x": 586,
+        "y": 73
+      },
+      "result": "success",
+      "durationMs": 94398
+    },
+    {
+      "step": 3,
+      "url": "https://www.coursera.org/",
+      "action": "type",
+      "arguments": {
+        "label": 2,
+        "text": "beginner computer science advertising",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 51140
+    },
+    {
+      "step": 4,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 7,
+        "reason": "Navigate to the search results page from the explore button",
+        "x": 225,
+        "y": 73
+      },
+      "result": "success",
+      "durationMs": 115225
+    },
+    {
+      "step": 5,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 182286
+    },
+    {
+      "step": 6,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -491
+      },
+      "result": "success",
+      "durationMs": 40503
+    },
+    {
+      "step": 7,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -491
+      },
+      "result": "success",
+      "durationMs": 38900
+    },
+    {
+      "step": 8,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 23,
+        "reason": "Navigate to the explore page for broader course categories and filtering options.",
+        "x": 225,
+        "y": 73
+      },
+      "result": "success",
+      "durationMs": 81578
+    },
+    {
+      "step": 9,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -491
+      },
+      "result": "success",
+      "durationMs": 49942
+    },
+    {
+      "step": 10,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 30,
+        "reason": "Open the categories page for more filtering options to find beginner computer science advertising courses.",
+        "x": 451,
+        "y": 147
+      },
+      "result": "success",
+      "durationMs": 81961
+    },
+    {
+      "step": 11,
+      "url": "https://www.coursera.org/browse",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "beginner computer science advertising",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 137558
+    },
+    {
+      "step": 12,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 104350
+    },
+    {
+      "step": 13,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details to confirm beginner level and relevance",
+        "x": 235,
+        "y": 524
+      },
+      "result": "success",
+      "durationMs": 108513
+    },
+    {
+      "step": 14,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 64604
+    },
+    {
+      "step": 15,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 64284
+    },
+    {
+      "step": 16,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 63847
+    },
+    {
+      "step": 17,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 14,
+        "reason": "Open the Introduction to HTML, CSS, & JavaScript course details page",
+        "x": 640,
+        "y": 524
+      },
+      "result": "success",
+      "durationMs": 79933
+    },
+    {
+      "step": 18,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 235,
+        "y": 524
+      },
+      "result": "success",
+      "durationMs": 64414
+    },
+    {
+      "step": 19,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 67375
+    },
+    {
+      "step": 20,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 67991
+    },
+    {
+      "step": 21,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 71347
+    },
+    {
+      "step": 22,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page to confirm beginner and advertising focus",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 73259
+    },
+    {
+      "step": 23,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Open the Microsoft Advertising Course details page to confirm beginner and advertising focus",
+        "x": 236,
+        "y": 522
+      },
+      "result": "success",
+      "durationMs": 76926
+    },
+    {
+      "step": 24,
+      "url": "https://www.coursera.org/search?query=beginner%20computer%20science%20advertising",
+      "action": "visit",
+      "arguments": {
+        "url": "https://www.coursera.org/course/microsoft-advertising-101"
+      },
+      "result": "success",
+      "durationMs": 78698
+    },
+    {
+      "step": 25,
+      "url": "https://www.coursera.org/browse?source=deprecated_spark_cdp",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "beginner computer science advertising",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 161712
+    }
+  ],
+  "startedAt": "2025-12-17T06:16:48.761Z",
+  "finishedAt": "2025-12-17T06:52:06.554Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ba2a469af584f16da93ce6a7430cf7e5",
+        "group": null
+      }
+    }
+  }
+}

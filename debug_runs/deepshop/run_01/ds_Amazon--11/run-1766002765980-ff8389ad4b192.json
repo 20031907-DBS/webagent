@@ -1,0 +1,354 @@
+{
+  "runId": "1766002765980-ff8389ad4b192",
+  "task": "Find a stainless steel kitchen sink with double bowls on Amazon. Sort the results and find the cheapest one with FREE delivery.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 2477070
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&crid=8I09MF5ICV26&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&crid=8I09MF5ICV26&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+    "https://www.amazon.ie/Multifunctional-Non-Scratch-Dishcloth-Dishwashing-Scrubbing/dp/B0DLST5HD2/ref=sr_1_1?crid=8I09MF5ICV26&dib=eyJ2IjoiMSJ9.YpK7z2Bow1cXKj7Mtj5D4Cdc1ooPm94E5goDr0vBzdXOyPvcyFo3DzdvNBaRSRW7C_uagtNZvGJ7RlaggfiK56JU0Irp7Ojq9uwoCSGNzaimD7ugdYgJpL-UqHwbQI_t5hOpgIu11hi5OFnhCiEDPLVYDr-T6VTD0h2cRPGw4T9i1mvsWIRgk_sd-308Iy8F1g8Fvttvh4oZwqkvHn4Vn9ccp1uTrFeI2kTT6cR_v3rqfhkZ0jXvoV3Qds743AM6K4rArLjXTRPOntxCoH-n9wg8PxwIPdYmpNE7PkXWwts.4DYa5mh0uvpkFhxvaIzBQLLp-gSqCcFZJxP1JfXfSW0&dib_tag=se&keywords=stainless%2Bsteel%2Bdouble%2Bbowl%2Bkitchen%2Bsink&qid=1766003884&refinements=p_n_free_shipping_eligible%3A94791370031&rnid=94791345031&sprefix=stainless%2Bsteel%2Bdouble%2Bbowl%2Bkitchen%2Bsink%2Caps%2C77&sr=8-1&th=1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+    "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.amazon.ie/",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "x": 98,
+        "y": 673
+      },
+      "result": "success",
+      "durationMs": 92888
+    },
+    {
+      "step": 2,
+      "url": "https://www.amazon.ie/",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "stainless steel double bowl kitchen sink",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 105751
+    },
+    {
+      "step": 3,
+      "url": "https://www.amazon.ie/",
+      "action": "left_click",
+      "arguments": {
+        "label": 6,
+        "x": 903,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 79220
+    },
+    {
+      "step": 4,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&crid=8I09MF5ICV26&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=nb_sb_noss",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          16
+        ],
+        "x": 1197,
+        "y": 120
+      },
+      "result": "success",
+      "durationMs": 173642
+    },
+    {
+      "step": 5,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&crid=8I09MF5ICV26&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=nb_sb_noss",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          16
+        ],
+        "x": 1197,
+        "y": 120
+      },
+      "result": "success",
+      "durationMs": 165791
+    },
+    {
+      "step": 6,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024,
+        "reason": "Reveal additional product listings to find the cheapest qualifying sink"
+      },
+      "result": "success",
+      "durationMs": 171543
+    },
+    {
+      "step": 7,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024,
+        "reason": "Reveal additional product listings"
+      },
+      "result": "success",
+      "durationMs": 60636
+    },
+    {
+      "step": 8,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 67925
+    },
+    {
+      "step": 9,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 66441
+    },
+    {
+      "step": 10,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 63754
+    },
+    {
+      "step": 11,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&s=price-asc-rank&crid=8I09MF5ICV26&qid=1766003043&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_st_price-asc-rank&ds=v1%3Aizf%2F12hWOgzsqRuu%2FOL2fQX0E5gMmph8O1QQXOKlP7Q",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          22
+        ],
+        "x": 135,
+        "y": 224
+      },
+      "result": "success",
+      "durationMs": 70664
+    },
+    {
+      "step": 12,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 178266
+    },
+    {
+      "step": 13,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 63385
+    },
+    {
+      "step": 14,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 69354
+    },
+    {
+      "step": 15,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 64546
+    },
+    {
+      "step": 16,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          18
+        ],
+        "x": 392,
+        "y": 496
+      },
+      "result": "success",
+      "durationMs": 67210
+    },
+    {
+      "step": 17,
+      "url": "https://www.amazon.ie/Multifunctional-Non-Scratch-Dishcloth-Dishwashing-Scrubbing/dp/B0DLST5HD2/ref=sr_1_1?crid=8I09MF5ICV26&dib=eyJ2IjoiMSJ9.YpK7z2Bow1cXKj7Mtj5D4Cdc1ooPm94E5goDr0vBzdXOyPvcyFo3DzdvNBaRSRW7C_uagtNZvGJ7RlaggfiK56JU0Irp7Ojq9uwoCSGNzaimD7ugdYgJpL-UqHwbQI_t5hOpgIu11hi5OFnhCiEDPLVYDr-T6VTD0h2cRPGw4T9i1mvsWIRgk_sd-308Iy8F1g8Fvttvh4oZwqkvHn4Vn9ccp1uTrFeI2kTT6cR_v3rqfhkZ0jXvoV3Qds743AM6K4rArLjXTRPOntxCoH-n9wg8PxwIPdYmpNE7PkXWwts.4DYa5mh0uvpkFhxvaIzBQLLp-gSqCcFZJxP1JfXfSW0&dib_tag=se&keywords=stainless%2Bsteel%2Bdouble%2Bbowl%2Bkitchen%2Bsink&qid=1766003884&refinements=p_n_free_shipping_eligible%3A94791370031&rnid=94791345031&sprefix=stainless%2Bsteel%2Bdouble%2Bbowl%2Bkitchen%2Bsink%2Caps%2C77&sr=8-1&th=1",
+      "action": "history_back",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 191492
+    },
+    {
+      "step": 18,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 176381
+    },
+    {
+      "step": 19,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 64742
+    },
+    {
+      "step": 20,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 64757
+    },
+    {
+      "step": 21,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 65348
+    },
+    {
+      "step": 22,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 66287
+    },
+    {
+      "step": 23,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 61288
+    },
+    {
+      "step": 24,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "left_click",
+      "arguments": {
+        "label": 16,
+        "x": 1174,
+        "y": 120
+      },
+      "result": "success",
+      "durationMs": 71411
+    },
+    {
+      "step": 25,
+      "url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 150533
+    }
+  ],
+  "startedAt": "2025-12-17T20:19:25.980Z",
+  "finishedAt": "2025-12-17T21:00:43.050Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--11",
+        "group": null
+      }
+    }
+  }
+}

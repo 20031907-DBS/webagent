@@ -1,0 +1,200 @@
+{
+  "runId": "1766008128640-000e497cd4292",
+  "task": "Find a surge protector that offers between 6 to 8 outlets, with a maximum price of $25, a minimum customer rating of 4.5 stars based on at least 300 reviews, includes free shipping, and has a return policy of at least 30 days.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 13,
+  "metrics": {
+    "steps": 12,
+    "successfulSteps": 11,
+    "failedSteps": 2,
+    "totalDurationMs": 1466182
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+    "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.amazon.ie/",
+      "action": "click",
+      "arguments": {
+        "label": 142,
+        "reason": "Dismiss the cookie notice by clicking 'Accept' so we can interact with the page."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 106480
+    },
+    {
+      "step": 2,
+      "url": "https://www.amazon.ie/",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept cookies to remove banner and enable further interaction",
+        "x": 98,
+        "y": 673
+      },
+      "result": "success",
+      "durationMs": 39869
+    },
+    {
+      "step": 3,
+      "url": "https://www.amazon.ie/",
+      "action": "type",
+      "arguments": {
+        "label": [
+          5
+        ],
+        "text": "surge protector",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 103822
+    },
+    {
+      "step": 4,
+      "url": "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 160063
+    },
+    {
+      "step": 5,
+      "url": "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 138881
+    },
+    {
+      "step": 6,
+      "url": "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 124904
+    },
+    {
+      "step": 7,
+      "url": "https://www.amazon.ie/s?k=surge+protector&crid=10A8FS8G14GKR&sprefix=surge+protector%2Caps%2C90&ref=nb_sb_noss_1",
+      "action": "click",
+      "arguments": {
+        "label": 16,
+        "reason": "Navigate to the Surge Protectors category page where filters can be applied more precisely to match user requirements.",
+        "x": 73,
+        "y": 145
+      },
+      "result": "success",
+      "durationMs": 136347
+    },
+    {
+      "step": 8,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 180775
+    },
+    {
+      "step": 9,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 61837
+    },
+    {
+      "step": 10,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 100
+      },
+      "result": "success",
+      "durationMs": 63582
+    },
+    {
+      "step": 11,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 121224
+    },
+    {
+      "step": 12,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -100
+      },
+      "result": "success",
+      "durationMs": 160228
+    },
+    {
+      "step": 13,
+      "url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+      "action": "left_click",
+      "arguments": {
+        "label": 438
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 65616
+    }
+  ],
+  "startedAt": "2025-12-17T21:48:48.640Z",
+  "finishedAt": "2025-12-17T22:13:14.822Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--242",
+        "group": null
+      }
+    }
+  }
+}

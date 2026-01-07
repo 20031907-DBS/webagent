@@ -1,0 +1,227 @@
+{
+  "runId": "1765954611509-63dda72a11eb1",
+  "task": "Find the address and phone of the Office of the Inspector General (OIG).",
+  "startUrl": "https://www.justice.gov/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 14,
+  "metrics": {
+    "steps": 13,
+    "successfulSteps": 13,
+    "failedSteps": 1,
+    "totalDurationMs": 1284555
+  },
+  "urlHistory": [
+    "https://www.justice.gov/",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart",
+    "https://www.justice.gov/agencies/chart",
+    "https://www.justice.gov/agencies/chart",
+    "https://www.justice.gov/agencies/chart",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart/grid",
+    "https://www.justice.gov/agencies/chart"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.justice.gov/",
+      "action": "click",
+      "arguments": {
+        "label": 13,
+        "reason": "Navigate to the 'Our Offices' page to find contact information for the Office of the Inspector General (OIG).",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 105895
+    },
+    {
+      "step": 2,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Navigate to the 'Our Offices' page to find contact information for the Office of the Inspector General (OIG).",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 124605
+    },
+    {
+      "step": 3,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Navigate to the 'Our Offices' page to find contact information for the Office of the Inspector General (OIG).",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 70800
+    },
+    {
+      "step": 4,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 17,
+        "reason": "Navigate to the Agencies section to locate the Office of the Inspector General (OIG) contact information.",
+        "x": 298,
+        "y": 246
+      },
+      "result": "success",
+      "durationMs": 65284
+    },
+    {
+      "step": 5,
+      "url": "https://www.justice.gov/agencies/chart",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 96524
+    },
+    {
+      "step": 6,
+      "url": "https://www.justice.gov/agencies/chart",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 43709
+    },
+    {
+      "step": 7,
+      "url": "https://www.justice.gov/agencies/chart",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 77434
+    },
+    {
+      "step": 8,
+      "url": "https://www.justice.gov/agencies/chart",
+      "action": "left_click",
+      "arguments": {
+        "label": 11,
+        "reason": "Navigate to the 'Our Offices' page to locate the Office of the Inspector General (OIG) contact information.",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 123782
+    },
+    {
+      "step": 9,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "Navigate to the 'Our Offices' page to find contact information for the Office of the Inspector General (OIG).",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 122981
+    },
+    {
+      "step": 10,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "To access the list of offices and locate the Office of the Inspector General (OIG) contact information.",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 76099
+    },
+    {
+      "step": 11,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "To access the list of offices and locate the Office of the Inspector General (OIG) contact information.",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 81314
+    },
+    {
+      "step": 12,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 13,
+        "reason": "To access the list of offices and locate the Office of the Inspector General (OIG) contact information.",
+        "x": 906,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 81406
+    },
+    {
+      "step": 13,
+      "url": "https://www.justice.gov/agencies/chart/grid",
+      "action": "left_click",
+      "arguments": {
+        "label": 17,
+        "reason": "To access the list of offices and find the OIG contact information, navigate to the Agencies page first.",
+        "x": 298,
+        "y": 246
+      },
+      "result": "success",
+      "durationMs": 89386
+    },
+    {
+      "step": 14,
+      "url": "https://www.justice.gov/agencies/chart",
+      "action": "left_click",
+      "arguments": {
+        "label": 137,
+        "reason": "Return to the main agencies chart page to locate a link for the Office of the Inspector General (OIG)."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 124055
+    }
+  ],
+  "startedAt": "2025-12-17T06:56:51.509Z",
+  "finishedAt": "2025-12-17T07:18:16.064Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "d9a8689393effeed75ea0866e44e1def",
+        "group": null
+      }
+    }
+  }
+}

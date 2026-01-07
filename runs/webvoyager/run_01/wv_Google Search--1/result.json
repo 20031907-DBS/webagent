@@ -1,0 +1,43 @@
+{
+  "task_id": "wv_Google Search--1",
+  "task": "Find Kevin Durant's bio",
+  "start_url": "https://www.google.com/",
+  "final_url": "https://www.google.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 8,
+  "wall_clock_ms": 406778,
+  "action_history": [
+    "Step 1: click x=742 y=708",
+    "Step 2: type text=\"Kevin Durant biography\" press_enter=true delete_existing_text=false",
+    "Step 3: click x=563 y=345",
+    "Step 4: click x=563 y=345",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click label=106"
+  ],
+  "run": {
+    "run_id": "1765955896495-037b27c2430f",
+    "started_at": "2025-12-17T07:18:16.495Z",
+    "finished_at": "2025-12-17T07:25:03.273Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Google Search--1",
+          "group": null
+        }
+      }
+    }
+  }
+}

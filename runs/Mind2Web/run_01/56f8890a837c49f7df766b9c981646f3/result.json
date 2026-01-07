@@ -1,0 +1,48 @@
+{
+  "task_id": "56f8890a837c49f7df766b9c981646f3",
+  "task": "Show crazy credits for the movie \" Prometheus\" on IMDb.",
+  "start_url": "https://www.imdb.com/",
+  "final_url": "https://www.imdb.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 13,
+  "wall_clock_ms": 831581,
+  "action_history": [
+    "Step 1: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 2: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 3: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 4: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 5: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 6: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 7: scroll deltaY=0",
+    "Step 8: scroll deltaY=-846",
+    "Step 9: scroll deltaY=-846",
+    "Step 10: scroll deltaY=846",
+    "Step 11: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 12: type text=\"Prometheus 2012\" press_enter=true delete_existing_text=true",
+    "Step 13: /goto args={\"url\":\"https://www.bing.com/search?q=Prometheus+2012+site%3Aimdb.com\"}"
+  ],
+  "run": {
+    "run_id": "1765948647551-ce59215108cee",
+    "started_at": "2025-12-17T05:17:27.551Z",
+    "finished_at": "2025-12-17T05:31:19.132Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "56f8890a837c49f7df766b9c981646f3",
+          "group": null
+        }
+      }
+    }
+  }
+}

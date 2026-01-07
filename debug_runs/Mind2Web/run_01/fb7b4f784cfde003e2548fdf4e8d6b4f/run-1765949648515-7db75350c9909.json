@@ -1,0 +1,89 @@
+{
+  "runId": "1765949648515-7db75350c9909",
+  "task": "Open the page with an overview of the submission of releases on Discogs.",
+  "startUrl": "https://www.discogs.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 4,
+  "metrics": {
+    "steps": 3,
+    "successfulSteps": 3,
+    "failedSteps": 1,
+    "totalDurationMs": 208216
+  },
+  "urlHistory": [
+    "https://www.discogs.com/",
+    "https://www.discogs.com/",
+    "https://www.discogs.com/",
+    "https://www.discogs.com/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.discogs.com/",
+      "action": "key",
+      "arguments": {
+        "key": "Home"
+      },
+      "result": "success",
+      "durationMs": 41605
+    },
+    {
+      "step": 2,
+      "url": "https://www.discogs.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "release workflow",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 53562
+    },
+    {
+      "step": 3,
+      "url": "https://www.discogs.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Discogs release workflow",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 60976
+    },
+    {
+      "step": 4,
+      "url": "https://www.discogs.com/",
+      "action": "web_search",
+      "arguments": {
+        "query": "Discogs release workflow submission overview site:discogs.com"
+      },
+      "result": "failure",
+      "error": "Unknown tool name: web_search",
+      "durationMs": 51696
+    }
+  ],
+  "startedAt": "2025-12-17T05:34:08.515Z",
+  "finishedAt": "2025-12-17T05:37:36.731Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "fb7b4f784cfde003e2548fdf4e8d6b4f",
+        "group": null
+      }
+    }
+  }
+}

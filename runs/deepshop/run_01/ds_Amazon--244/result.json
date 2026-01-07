@@ -1,0 +1,46 @@
+{
+  "task_id": "ds_Amazon--244",
+  "task": "Find a pair of men's running shoes in black, specifically size 7 extra wide, featuring advanced cushioning technology, with a minimum rating of 4 stars, priced no higher than $50, preferably from reputable brands like ASICS or New Balance.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=ASICS+men%27s+running+shoes+size+7+extra+wide+black+advanced+cushioning&crid=3515SYUG46OP5&sprefix=asics+men%27s+running+shoes+size+7+extra+wide+black+advanced+cushioning%2Caps%2C70&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 11,
+  "wall_clock_ms": 1239098,
+  "action_history": [
+    "Step 1: click label=147",
+    "Step 2: click x=98 y=673",
+    "Step 3: type text=\"ASICS men's running shoes size 7 extra wide cushioning\" press_enter=true delete_existing_text=true",
+    "Step 4: scroll deltaY=-480",
+    "Step 5: scroll deltaY=-480",
+    "Step 6: scroll deltaY=-480",
+    "Step 7: click x=892 y=484",
+    "Step 8: scroll deltaY=480",
+    "Step 9: type text=\"ASICS men's running shoes size 7 extra wide black advanced cushioning\" press_enter=true delete_existing_text=true",
+    "Step 10: scroll deltaY=480",
+    "Step 11: done status=success"
+  ],
+  "run": {
+    "run_id": "1766010414728-7b3f05efdcf8",
+    "started_at": "2025-12-17T22:26:54.728Z",
+    "finished_at": "2025-12-17T22:47:33.826Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--244",
+          "group": null
+        }
+      }
+    }
+  }
+}

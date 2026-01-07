@@ -1,0 +1,40 @@
+{
+  "task_id": "5e1b8254c123c80178cc28e0afdb14f0_110325",
+  "task": "Find a help page about “how presale works” on ticketmaster.",
+  "start_url": "https://ticketmaster.com/",
+  "final_url": "https://help.ticketmaster.com/hc/en-us",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 5,
+  "wall_clock_ms": 420507,
+  "action_history": [
+    "Step 1: click x=1037 y=22",
+    "Step 2: click x=651 y=587",
+    "Step 3: type text=\"how presale works\" press_enter=true delete_existing_text=true",
+    "Step 4: scroll deltaY=0",
+    "Step 5: click label=105"
+  ],
+  "run": {
+    "run_id": "1765942225405-aff356cb2a423",
+    "started_at": "2025-12-17T03:30:25.405Z",
+    "finished_at": "2025-12-17T03:37:25.912Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "5e1b8254c123c80178cc28e0afdb14f0_110325",
+          "group": null
+        }
+      }
+    }
+  }
+}

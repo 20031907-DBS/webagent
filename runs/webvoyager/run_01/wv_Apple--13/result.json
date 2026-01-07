@@ -1,0 +1,59 @@
+{
+  "task_id": "wv_Apple--13",
+  "task": "How many colors does the latest MacBook Air come in?",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/macbook-air/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 24,
+  "wall_clock_ms": 2071936,
+  "action_history": [
+    "Step 1: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 2: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 3: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 4: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 5: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 6: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 7: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 8: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 9: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 10: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 11: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 12: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 13: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 14: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 15: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 16: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 17: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 18: click x=1073 y=92",
+    "Step 19: type text=\"MacBook Air colors\" press_enter=true delete_existing_text=false",
+    "Step 20: click x=366 y=271",
+    "Step 21: scroll deltaY=-846",
+    "Step 22: scroll deltaY=846",
+    "Step 23: scroll deltaY=-846",
+    "Step 24: click label=120"
+  ],
+  "run": {
+    "run_id": "1765961523232-fc93c46c5d6eb",
+    "started_at": "2025-12-17T08:52:03.232Z",
+    "finished_at": "2025-12-17T09:26:35.168Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Apple--13",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_things_to_do--eventbrite_tickets_book_51",
+  "task": "help me plan a weekend going to events with my kids on discover baltimore county websites",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.bing.com/search?q=Baltimore%20County%20children%27s%20events%20this%20weekend%20site%3Addiscoverbaltimorecounty.org&qs=n&form=QBRE&sp=-1&lq=0&pq=&sc=0-0&sk=&cvid=7DE0E3EFE32347ACB016686C71EC58D6",
+  "status": "failure",
+  "stop_reason": "recoverable_navigation_error",
+  "steps": 25,
+  "wall_clock_ms": 1965286,
+  "action_history": [
+    "Step 1: type text=\"Baltimore County children’s events this weekend\" press_enter=false delete_existing_text=true",
+    "Step 2: type text=\"Baltimore County children’s events this weekend\" press_enter=true delete_existing_text=true",
+    "Step 3: goto url=https://www.bing.com/search?q=Baltimore%20County%20children%27s%20events%20this%20weekend%20site%3Addiscoverbaltimorecounty.org",
+    "Step 4: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 5: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 6: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 7: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 8: history args={\"reason\":\"Return to the Bing search results page to click a relevant result\"}",
+    "Step 9: click label=106",
+    "Step 10: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 11: history args={\"reason\":\"Return to the Bing search results page\"}",
+    "Step 12: click label=106",
+    "Step 13: click x=460 y=46",
+    "Step 14: goto url=https://www.discoverbaltimorecounty.org/",
+    "Step 15: click x=615 y=316",
+    "Step 16: history args={\"reason\":\"Return to the Bing search results page to choose a different Discover Baltimore County link\"}",
+    "Step 17: history args={\"reason\":\"Return to the Bing search results page\"}",
+    "Step 18: history args={\"reason\":\"Return to the Bing search results page\"}",
+    "Step 19: click x=184 y=46",
+    "Step 20: click x=442 y=46",
+    "Step 21: goto url=https://www.discoverbaltimorecounty.org",
+    "Step 22: history args={\"reason\":\"Return to the Bing search results page to choose another link\"}",
+    "Step 23: scroll deltaY=-491",
+    "Step 24: scroll deltaY=0",
+    "Step 25: scroll deltaY=491"
+  ],
+  "run": {
+    "run_id": "1766079127807-8e881e40c8284",
+    "started_at": "2025-12-18T17:32:07.807Z",
+    "finished_at": "2025-12-18T18:04:53.093Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--eventbrite_tickets_book_51",
+          "group": null
+        }
+      }
+    }
+  }
+}

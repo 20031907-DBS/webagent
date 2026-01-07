@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_Google Search--17",
+  "task": "Tell me the names of Trump's kids",
+  "start_url": "https://www.google.com/",
+  "final_url": "https://www.google.com/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1849074,
+  "action_history": [
+    "Step 1: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 2: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 3: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 4: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 5: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 6: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 7: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 8: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 9: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 10: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 11: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 12: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 13: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 14: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 15: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 16: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 17: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 18: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 19: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 20: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 21: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 22: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 23: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 24: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false",
+    "Step 25: type text=\"Donald Trump kids names\" press_enter=true delete_existing_text=false"
+  ],
+  "run": {
+    "run_id": "1765958751770-92a52a3babb15",
+    "started_at": "2025-12-17T08:05:51.770Z",
+    "finished_at": "2025-12-17T08:36:40.844Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Google Search--17",
+          "group": null
+        }
+      }
+    }
+  }
+}

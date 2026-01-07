@@ -1,0 +1,49 @@
+{
+  "task_id": "wtb_restaurants_tail--thekafeneo_1",
+  "task": "Find a vegetarian item on the menu for Kafe Neo in Bainbridge",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://thekafeneo.com/menu/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 1149778,
+  "action_history": [
+    "Step 1: type text=\"Kafe Neo Bainbridge menu\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=242 y=185",
+    "Step 3: scroll deltaY=-819",
+    "Step 4: scroll deltaY=-819",
+    "Step 5: click x=389 y=118",
+    "Step 6: scroll deltaY=-819",
+    "Step 7: click x=452 y=154",
+    "Step 8: scroll deltaY=-819",
+    "Step 9: scroll deltaY=819",
+    "Step 10: scroll deltaY=-819",
+    "Step 11: scroll deltaY=819",
+    "Step 12: click x=319 y=173",
+    "Step 13: scroll deltaY=-819",
+    "Step 14: click label=17"
+  ],
+  "run": {
+    "run_id": "1766072831950-2fb0cc8836d63",
+    "started_at": "2025-12-18T15:47:11.950Z",
+    "finished_at": "2025-12-18T16:06:21.728Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_restaurants_tail--thekafeneo_1",
+          "group": null
+        }
+      }
+    }
+  }
+}

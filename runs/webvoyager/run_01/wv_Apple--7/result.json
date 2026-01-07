@@ -1,0 +1,49 @@
+{
+  "task_id": "wv_Apple--7",
+  "task": "When and where the Apple Vision Pro will be released.",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/us/search/Apple-Vision-Pro-release-date%E5%92%8C%E5%9C%B0%E5%8C%BA?src=serp",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 1252955,
+  "action_history": [
+    "Step 1: type text=\"Apple Vision Pro release date\" press_enter=true delete_existing_text=false",
+    "Step 2: type text=\"Apple Vision Pro release date\" press_enter=true delete_existing_text=false",
+    "Step 3: click x=1073 y=92",
+    "Step 4: type text=\"Apple Vision Pro release date和地区\" press_enter=true delete_existing_text=false",
+    "Step 5: click x=176 y=113",
+    "Step 6: click x=176 y=113",
+    "Step 7: click x=176 y=113",
+    "Step 8: click x=176 y=113",
+    "Step 9: click x=176 y=113",
+    "Step 10: click x=176 y=113",
+    "Step 11: click x=176 y=113",
+    "Step 12: click x=176 y=113",
+    "Step 13: click x=176 y=113",
+    "Step 14: /goto args={\"url\":\"https://www.bing.com/search?q=Apple+Vision+Pro+release+date+and+where+to+buy\"}"
+  ],
+  "run": {
+    "run_id": "1765965382368-4638275316811",
+    "started_at": "2025-12-17T09:56:22.368Z",
+    "finished_at": "2025-12-17T10:17:15.323Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Apple--7",
+          "group": null
+        }
+      }
+    }
+  }
+}

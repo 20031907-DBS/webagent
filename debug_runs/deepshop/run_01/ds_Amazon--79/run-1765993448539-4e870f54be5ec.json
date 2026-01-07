@@ -1,0 +1,38 @@
+{
+  "runId": "1765993448539-4e870f54be5ec",
+  "task": "Search for a high-quality non-stick cookware set on Amazon that includes at least 10 pieces. The set should be oven-safe and priced below $100.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 1,
+  "metrics": {
+    "steps": 0,
+    "successfulSteps": 0,
+    "failedSteps": 0,
+    "totalDurationMs": 82245
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/"
+  ],
+  "executionLog": [],
+  "startedAt": "2025-12-17T17:44:08.539Z",
+  "finishedAt": "2025-12-17T17:45:30.784Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--79",
+        "group": null
+      }
+    }
+  }
+}

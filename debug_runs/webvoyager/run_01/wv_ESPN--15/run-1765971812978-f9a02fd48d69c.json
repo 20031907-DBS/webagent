@@ -1,0 +1,118 @@
+{
+  "runId": "1765971812978-f9a02fd48d69c",
+  "task": "Check the scores of the NBA games played on December 25, 2023.",
+  "startUrl": "https://www.espn.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 7,
+  "metrics": {
+    "steps": 6,
+    "successfulSteps": 6,
+    "failedSteps": 0,
+    "totalDurationMs": 536929
+  },
+  "urlHistory": [
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.espn.com/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.espn.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "x": 681,
+        "y": 436
+      },
+      "result": "success",
+      "durationMs": 70641
+    },
+    {
+      "step": 2,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 198,
+        "text": "NBA December 25 2023 scores",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 131218
+    },
+    {
+      "step": 3,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 198,
+        "text": "NBA December 25 2023 scores",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 126210
+    },
+    {
+      "step": 4,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 198,
+        "text": "NBA December 25 2023 scores",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 65656
+    },
+    {
+      "step": 5,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 198,
+        "text": "NBA December 25 2023 scores",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 71310
+    },
+    {
+      "step": 6,
+      "url": "https://www.espn.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.espn.com/nba/scoreboard/_/date/20231225"
+      },
+      "result": "success",
+      "durationMs": 65574
+    }
+  ],
+  "startedAt": "2025-12-17T11:43:32.978Z",
+  "finishedAt": "2025-12-17T11:52:29.907Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_ESPN--15",
+        "group": null
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "task_id": "wv_Google Search--9",
+  "task": "Show the rating of Prometheus movie on IMDb and Rotten Tomatoes.",
+  "start_url": "https://www.google.com/",
+  "final_url": "https://www.rottentomatoes.com/m/prometheus_2012",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 10,
+  "wall_clock_ms": 670003,
+  "action_history": [
+    "Step 1: type text=\"Prometheus movie IMDb rating site:imdb.com\" press_enter=true delete_existing_text=false",
+    "Step 2: type text=\"Prometheus movie IMDb rating\" press_enter=true delete_existing_text=true",
+    "Step 3: type text=\"Prometheus movie IMDb rating\" press_enter=true delete_existing_text=true",
+    "Step 4: type text=\"Prometheus movie IMDb rating site:imdb.com\" press_enter=true delete_existing_text=false",
+    "Step 5: type text=\"Prometheus movie IMDb rating\" press_enter=true delete_existing_text=true",
+    "Step 6: type text=\"Prometheus movie IMDb rating\" press_enter=true delete_existing_text=true",
+    "Step 7: goto url=https://www.imdb.com/title/tt1765839/",
+    "Step 8: goto url=https://www.rottentomatoes.com/m/prometheus_2012",
+    "Step 9: click x=1137 y=405",
+    "Step 10: store args={}"
+  ],
+  "run": {
+    "run_id": "1765978085650-d418f51d78d32",
+    "started_at": "2025-12-17T13:28:05.650Z",
+    "finished_at": "2025-12-17T13:39:15.653Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Google Search--9",
+          "group": null
+        }
+      }
+    }
+  }
+}

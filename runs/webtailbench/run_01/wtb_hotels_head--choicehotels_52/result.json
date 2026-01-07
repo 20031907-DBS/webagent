@@ -1,0 +1,39 @@
+{
+  "task_id": "wtb_hotels_head--choicehotels_52",
+  "task": "I need to get a room at Clarion Inn in Idaho Falls, Idaho with choicehotels.com from January 18 through January 31. If the hotel doesn't take reservations for that date or there are no available rooms for that time, please indicate that in your answer",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.choicehotels.com/",
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 5,
+  "wall_clock_ms": 316082,
+  "action_history": [
+    "Step 1: goto url=https://www.choicehotels.com",
+    "Step 2: click x=240 y=158",
+    "Step 3: click x=240 y=158",
+    "Step 4: click x=240 y=158"
+  ],
+  "run": {
+    "run_id": "1766098896932-27c03412ae5aa",
+    "started_at": "2025-12-18T23:01:36.932Z",
+    "finished_at": "2025-12-18T23:06:53.015Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_hotels_head--choicehotels_52",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "runId": "1766092084580-d95e4794e325e",
+  "task": "What are the locations for the motorcoach driver positions listed in Iowa on GoWindstar according to GoWindstar's job listings?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1910450
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers",
+    "https://gowindstar.com/about-us/careers"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://gowindstar.com/careers"
+      },
+      "result": "success",
+      "durationMs": 140997
+    },
+    {
+      "step": 2,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 90047
+    },
+    {
+      "step": 3,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 48822
+    },
+    {
+      "step": 4,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 48487
+    },
+    {
+      "step": 5,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 47135
+    },
+    {
+      "step": 6,
+      "url": "https://gowindstar.com/careers",
+      "action": "click",
+      "arguments": {
+        "label": 13,
+        "reason": "Click 'Open Fleet' to explore fleet details which might include motorcoach driver position locations or links to careers.",
+        "x": 738,
+        "y": 118
+      },
+      "result": "success",
+      "durationMs": 69125
+    },
+    {
+      "step": 7,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 104814
+    },
+    {
+      "step": 8,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 59611
+    },
+    {
+      "step": 9,
+      "url": "https://gowindstar.com/careers",
+      "action": "left_click",
+      "arguments": {
+        "label": 15,
+        "reason": "Navigate to the Careers page for job listings",
+        "x": 1107,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 73551
+    },
+    {
+      "step": 10,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "visit",
+      "arguments": {
+        "url": "https://gowindstar.com/careers"
+      },
+      "result": "success",
+      "durationMs": 111393
+    },
+    {
+      "step": 11,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 100755
+    },
+    {
+      "step": 12,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 60096
+    },
+    {
+      "step": 13,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 52364
+    },
+    {
+      "step": 14,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 55371
+    },
+    {
+      "step": 15,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 57506
+    },
+    {
+      "step": 16,
+      "url": "https://gowindstar.com/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 54066
+    },
+    {
+      "step": 17,
+      "url": "https://gowindstar.com/careers",
+      "action": "left_click",
+      "arguments": {
+        "label": 9,
+        "x": 1107,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 66960
+    },
+    {
+      "step": 18,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 94779
+    },
+    {
+      "step": 19,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 81886
+    },
+    {
+      "step": 20,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "left_click",
+      "arguments": {
+        "label": 9,
+        "reason": "Navigate to careers page to view motorcoach driver positions in Iowa",
+        "x": 1107,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 91833
+    },
+    {
+      "step": 21,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 95878
+    },
+    {
+      "step": 22,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 59758
+    },
+    {
+      "step": 23,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 63687
+    },
+    {
+      "step": 24,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 78139
+    },
+    {
+      "step": 25,
+      "url": "https://gowindstar.com/about-us/careers",
+      "action": "left_click",
+      "arguments": {
+        "label": 9,
+        "reason": "Navigate to the main careers page to access job listings and filters",
+        "x": 1107,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 99475
+    }
+  ],
+  "startedAt": "2025-12-18T21:08:04.580Z",
+  "finishedAt": "2025-12-18T21:39:55.030Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_jobs--job_id_job_id_127",
+        "group": null
+      }
+    }
+  }
+}

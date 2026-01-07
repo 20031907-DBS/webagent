@@ -1,0 +1,38 @@
+{
+  "task_id": "ds_Amazon--95",
+  "task": "Find a stylish pair of sneakers and a trendy backpack on Amazon that together have the lowest total price available.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=men%27s+sneakers+size+8&crid=2927XTUZVAXLI&sprefix=men%27s+sneakers+size+%2Caps%2C75&ref=nb_sb_noss_2",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 3,
+  "wall_clock_ms": 350170,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"men's sneakers size 8\" press_enter=true delete_existing_text=true",
+    "Step 3: click label=140"
+  ],
+  "run": {
+    "run_id": "1766001929584-7e5dfb2bb9b52",
+    "started_at": "2025-12-17T20:05:29.584Z",
+    "finished_at": "2025-12-17T20:11:19.754Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--95",
+          "group": null
+        }
+      }
+    }
+  }
+}

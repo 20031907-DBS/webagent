@@ -1,0 +1,80 @@
+{
+  "runId": "1765968931682-857328a6bc692",
+  "task": "Visit ESPN to view the Philadelphia 76ers' latest injuries.",
+  "startUrl": "https://www.espn.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 4,
+  "metrics": {
+    "steps": 3,
+    "successfulSteps": 3,
+    "failedSteps": 0,
+    "totalDurationMs": 333133
+  },
+  "urlHistory": [
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.espn.com/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.espn.com/",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Accept all cookies to remove the banner and proceed to explore the site for 76ers injuries.",
+        "x": 681,
+        "y": 436
+      },
+      "result": "success",
+      "durationMs": 76339
+    },
+    {
+      "step": 2,
+      "url": "https://www.espn.com/",
+      "action": "click",
+      "arguments": {
+        "label": 4,
+        "reason": "Click Open Search to bring up ESPN's search field",
+        "x": 1216,
+        "y": 87
+      },
+      "result": "success",
+      "durationMs": 125842
+    },
+    {
+      "step": 3,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 3,
+        "text": "76ers injuries",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 124722
+    }
+  ],
+  "startedAt": "2025-12-17T10:55:31.682Z",
+  "finishedAt": "2025-12-17T11:01:04.815Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_ESPN--34",
+        "group": null
+      }
+    }
+  }
+}

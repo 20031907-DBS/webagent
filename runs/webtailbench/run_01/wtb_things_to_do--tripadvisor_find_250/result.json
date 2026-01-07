@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_things_to_do--tripadvisor_find_250",
+  "task": "Locate and provide options for ziplining in Bavaria, Germany.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.tripadvisor.com/Attractions-g187293-Activities-c61-t245-Bavaria.html",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1598191,
+  "action_history": [
+    "Step 1: type text=\"ziplining Bavaria Germany\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=398 y=185",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=0",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: scroll deltaY=491",
+    "Step 9: scroll deltaY=491",
+    "Step 10: scroll deltaY=491",
+    "Step 11: scroll deltaY=491",
+    "Step 12: scroll deltaY=491",
+    "Step 13: scroll deltaY=491",
+    "Step 14: scroll deltaY=-491",
+    "Step 15: scroll deltaY=491",
+    "Step 16: click x=830 y=589",
+    "Step 17: scroll deltaY=491",
+    "Step 18: scroll deltaY=-491",
+    "Step 19: scroll deltaY=-491",
+    "Step 20: scroll deltaY=-491",
+    "Step 21: scroll deltaY=-491",
+    "Step 22: scroll deltaY=-491",
+    "Step 23: click x=646 y=577",
+    "Step 24: scroll deltaY=491",
+    "Step 25: scroll deltaY=491"
+  ],
+  "run": {
+    "run_id": "1766096406039-fbe572898083c",
+    "started_at": "2025-12-18T22:20:06.039Z",
+    "finished_at": "2025-12-18T22:46:44.230Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--tripadvisor_find_250",
+          "group": null
+        }
+      }
+    }
+  }
+}

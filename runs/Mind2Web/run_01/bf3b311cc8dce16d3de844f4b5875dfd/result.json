@@ -1,0 +1,48 @@
+{
+  "task_id": "bf3b311cc8dce16d3de844f4b5875dfd",
+  "task": "Compare Apple watches and  learn more about the ultra version on apple.",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/watch/comparison/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 13,
+  "wall_clock_ms": 1121633,
+  "action_history": [
+    "Step 1: click x=472 y=92",
+    "Step 2: click x=363 y=182",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=0",
+    "Step 8: goto url=https://www.apple.com/watch",
+    "Step 9: click x=660 y=168",
+    "Step 10: click x=976 y=693",
+    "Step 11: visit args={\"url\":\"https://www.apple.com/watch/comparison/\"}",
+    "Step 12: scroll deltaY=-491",
+    "Step 13: click label=1042,369"
+  ],
+  "run": {
+    "run_id": "1765938861495-68f2487e3fb8a",
+    "started_at": "2025-12-17T02:34:21.495Z",
+    "finished_at": "2025-12-17T02:53:03.128Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "bf3b311cc8dce16d3de844f4b5875dfd",
+          "group": null
+        }
+      }
+    }
+  }
+}

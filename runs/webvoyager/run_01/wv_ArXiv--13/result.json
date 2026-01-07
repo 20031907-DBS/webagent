@@ -1,0 +1,37 @@
+{
+  "task_id": "wv_ArXiv--13",
+  "task": "How many articles on ArXiv with 'SimCSE' in the title?",
+  "start_url": "https://arxiv.org/",
+  "final_url": "https://arxiv.org/list/physics.bio-ph/recent",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 2,
+  "wall_clock_ms": 273929,
+  "action_history": [
+    "Step 1: click x=944 y=662",
+    "Step 2: click label=18"
+  ],
+  "run": {
+    "run_id": "1765966635686-58aade6478a3c",
+    "started_at": "2025-12-17T10:17:15.686Z",
+    "finished_at": "2025-12-17T10:21:49.615Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ArXiv--13",
+          "group": null
+        }
+      }
+    }
+  }
+}

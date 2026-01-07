@@ -1,0 +1,142 @@
+{
+  "runId": "1765931510421-2a05f9174d7d6",
+  "task": "Show me historical data for EUR/USD.",
+  "startUrl": "https://finance.yahoo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 8,
+  "metrics": {
+    "steps": 7,
+    "successfulSteps": 7,
+    "failedSteps": 1,
+    "totalDurationMs": 585771
+  },
+  "urlHistory": [
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f33ca853-09c3-4118-8809-778e82837ca6",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_7bc3ee2a-f5cf-439e-862f-deacca0c5981"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept all cookies to proceed to the main site content",
+        "x": 387,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 77762
+    },
+    {
+      "step": 2,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept all cookies to proceed to the main site content",
+        "x": 387,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 51671
+    },
+    {
+      "step": 3,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept all cookies to proceed past the consent screen",
+        "x": 387,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 43420
+    },
+    {
+      "step": 4,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "reason": "Accept all cookies to proceed past the consent screen",
+        "x": 387,
+        "y": 674
+      },
+      "result": "success",
+      "durationMs": 49189
+    },
+    {
+      "step": 5,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "reason": "Bypass the consent loop by going to the end of the flow",
+        "x": 654,
+        "y": 629
+      },
+      "result": "success",
+      "durationMs": 59044
+    },
+    {
+      "step": 6,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_22e45e9e-1e18-4de1-8c54-93f2d076527b",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/historical-data/?symbol=EURUSD=X&interval=1d&frequency=1d&period=20y"
+      },
+      "result": "success",
+      "durationMs": 92682
+    },
+    {
+      "step": 7,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_f33ca853-09c3-4118-8809-778e82837ca6",
+      "action": "goto",
+      "arguments": {
+        "url": "https://finance.yahoo.com/historical-data/?symbol=EURUSD=X&interval=1d&frequency=1d&period=20y"
+      },
+      "result": "success",
+      "durationMs": 98544
+    },
+    {
+      "step": 8,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_7bc3ee2a-f5cf-439e-862f-deacca0c5981",
+      "action": "/goto",
+      "arguments": {
+        "url": "https://www.bing.com/search?q=historic+eur+usd+exchange+rate"
+      },
+      "result": "failure",
+      "error": "Unknown tool name: /goto",
+      "durationMs": 112543
+    }
+  ],
+  "startedAt": "2025-12-17T00:31:50.421Z",
+  "finishedAt": "2025-12-17T00:41:36.192Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "6b5be1764692d1dc8f17dc4375b2daa8",
+        "group": null
+      }
+    }
+  }
+}

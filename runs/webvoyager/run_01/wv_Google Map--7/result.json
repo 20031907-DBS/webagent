@@ -1,0 +1,58 @@
+{
+  "task_id": "wv_Google Map--7",
+  "task": "Find bus stops in Alanson, MI",
+  "start_url": "https://www.google.com/maps/",
+  "final_url": "https://www.google.com/maps/place/Alanson+(Alanson+EZ-Mart)/@45.4397489,-84.7934027,17z/data=!4m6!3m5!1s0x4d357efc7f0ab687:0x8a2ce3ad3d6149a8!8m2!3d45.4397489!4d-84.7908278!16s%2Fg%2F11g0hm_hg4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 23,
+  "wall_clock_ms": 1799010,
+  "action_history": [
+    "Step 1: click x=745 y=503",
+    "Step 2: type text=\"bus stops near Alanson, MI\" press_enter=true delete_existing_text=false",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=-4538",
+    "Step 5: scroll deltaY=0",
+    "Step 6: scroll deltaY=-4538",
+    "Step 7: scroll deltaY=-4538",
+    "Step 8: scroll deltaY=-4538",
+    "Step 9: scroll deltaY=4538",
+    "Step 10: scroll deltaY=4538",
+    "Step 11: scroll deltaY=4538",
+    "Step 12: scroll deltaY=4538",
+    "Step 13: scroll deltaY=-4538",
+    "Step 14: scroll deltaY=4538",
+    "Step 15: scroll deltaY=4538",
+    "Step 16: scroll deltaY=-4538",
+    "Step 17: scroll deltaY=-4538",
+    "Step 18: scroll deltaY=4538",
+    "Step 19: history args={\"reason\":\"Navigate back to the input screen to enter a refined search query\"}",
+    "Step 20: click label=13",
+    "Step 21: type text=\"bus stops Alanson, MI\" press_enter=true delete_existing_text=false",
+    "Step 22: type text=\"bus stops Alanson, MI\" press_enter=true delete_existing_text=false",
+    "Step 23: done status="
+  ],
+  "run": {
+    "run_id": "1765956660926-61d7ae9515c72",
+    "started_at": "2025-12-17T07:31:00.926Z",
+    "finished_at": "2025-12-17T08:00:59.936Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Google Map--7",
+          "group": null
+        }
+      }
+    }
+  }
+}

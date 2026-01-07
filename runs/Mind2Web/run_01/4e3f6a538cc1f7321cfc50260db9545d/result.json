@@ -1,0 +1,39 @@
+{
+  "task_id": "4e3f6a538cc1f7321cfc50260db9545d",
+  "task": "Look up the current temperature for zip code 10019.",
+  "start_url": "https://www.theweathernetwork.com/",
+  "final_url": "https://www.theweathernetwork.com/en",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 279764,
+  "action_history": [
+    "Step 1: click x=332 y=464",
+    "Step 2: type text=\"10019\" press_enter=false delete_existing_text=true",
+    "Step 3: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 4: done status="
+  ],
+  "run": {
+    "run_id": "1765927731672-b24a94e034c7d",
+    "started_at": "2025-12-16T23:28:51.672Z",
+    "finished_at": "2025-12-16T23:33:31.436Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "4e3f6a538cc1f7321cfc50260db9545d",
+          "group": null
+        }
+      }
+    }
+  }
+}

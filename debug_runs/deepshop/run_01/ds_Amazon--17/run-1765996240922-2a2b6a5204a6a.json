@@ -1,0 +1,270 @@
+{
+  "runId": "1765996240922-2a2b6a5204a6a",
+  "task": "Fine baby powder under 15 dollars with customer reviews above 4+ stars.",
+  "startUrl": "https://www.amazon.ie/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 18,
+  "metrics": {
+    "steps": 17,
+    "successfulSteps": 16,
+    "failedSteps": 2,
+    "totalDurationMs": 2130365
+  },
+  "urlHistory": [
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/",
+    "https://www.amazon.ie/s?k=baby+powder&crid=1E3I3JAGJ1V99&sprefix=baby+powder%2Caps%2C89&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/s?k=baby+powder&crid=1E3I3JAGJ1V99&sprefix=baby+powder%2Caps%2C89&ref=nb_sb_noss_1",
+    "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+    "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+    "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+    "https://www.amazon.ie/b/?ie=UTF8&node=94815029031&ref_=sv_IE_Health_%26_Personal_Care_2",
+    "https://www.amazon.ie/b/?ie=UTF8&node=94815029031&ref_=sv_IE_Health_%26_Personal_Care_2",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+    "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.amazon.ie/",
+      "action": "click",
+      "arguments": {
+        "label": 140,
+        "reason": "Accept cookies to remove the banner and proceed"
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 102803
+    },
+    {
+      "step": 2,
+      "url": "https://www.amazon.ie/",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "reason": "Decline cookies to remove the banner",
+        "x": 171,
+        "y": 673
+      },
+      "result": "success",
+      "durationMs": 86204
+    },
+    {
+      "step": 3,
+      "url": "https://www.amazon.ie/",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "baby powder",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 113583
+    },
+    {
+      "step": 4,
+      "url": "https://www.amazon.ie/",
+      "action": "left_click",
+      "arguments": {
+        "label": 5,
+        "reason": "Execute the search for baby powder",
+        "x": 903,
+        "y": 31
+      },
+      "result": "success",
+      "durationMs": 80634
+    },
+    {
+      "step": 5,
+      "url": "https://www.amazon.ie/s?k=baby+powder&crid=1E3I3JAGJ1V99&sprefix=baby+powder%2Caps%2C89&ref=nb_sb_noss_1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 166786
+    },
+    {
+      "step": 6,
+      "url": "https://www.amazon.ie/s?k=baby+powder&crid=1E3I3JAGJ1V99&sprefix=baby+powder%2Caps%2C89&ref=nb_sb_noss_1",
+      "action": "left_click",
+      "arguments": {
+        "label": 18,
+        "x": 392,
+        "y": 484
+      },
+      "result": "success",
+      "durationMs": 48805
+    },
+    {
+      "step": 7,
+      "url": "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 183041
+    },
+    {
+      "step": 8,
+      "url": "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 137295
+    },
+    {
+      "step": 9,
+      "url": "https://www.amazon.ie/Cotton-Tree-Essential-Powder-White/dp/B07NXYZWDQ/ref=sr_1_1?crid=1E3I3JAGJ1V99&dib=eyJ2IjoiMSJ9.NhQHHqeY1F9keF7eTO2WvIaZpEzft2q-ggW5hMabcHFtqyla2DYF9oQpJqwH0K3irtAaAooo1fqzp8Lfk8NW8mddBxi2I3Irz6CZ2mIcdoOcr0nyEZceKH9Ah8MCf66bR9Z3-nhqkFuer0urQnl1GRK3u0LbFYQBbp1ODRp096iv9AKZ5lDZKdcGQJ-o_wgG-Y6F0ItWA4ZZ4GASGrdacbC7gbpFaMAvkllJ8Ba4TG4JSyodWQAW-JJ6fSBlDD3zlQNTDMsp73qHwn-YEHkb6sloHObl68se5UdoIUE23Ck.Wa3Onhy60OdKFlKkEFAtDRPRB1_OMbfHENcTQH_XhTA&dib_tag=se&keywords=baby+powder&qid=1765996624&sprefix=baby+powder%2Caps%2C89&sr=8-1",
+      "action": "left_click",
+      "arguments": {
+        "label": 18,
+        "reason": "Open the first baby powder product to check price (<$15) and rating (>4 stars).",
+        "x": 319,
+        "y": 116
+      },
+      "result": "success",
+      "durationMs": 88179
+    },
+    {
+      "step": 10,
+      "url": "https://www.amazon.ie/b/?ie=UTF8&node=94815029031&ref_=sv_IE_Health_%26_Personal_Care_2",
+      "action": "left_click",
+      "arguments": {
+        "label": 18,
+        "reason": "Open the first baby powder product detail page",
+        "x": 319,
+        "y": 116
+      },
+      "result": "success",
+      "durationMs": 154234
+    },
+    {
+      "step": 11,
+      "url": "https://www.amazon.ie/b/?ie=UTF8&node=94815029031&ref_=sv_IE_Health_%26_Personal_Care_2",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "baby powder",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 79081
+    },
+    {
+      "step": 12,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 1024
+      },
+      "result": "success",
+      "durationMs": 178180
+    },
+    {
+      "step": 13,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "left_click",
+      "arguments": {
+        "label": 7,
+        "reason": "Open the product detail page via its review snippet click since previous ahref click did not navigate",
+        "x": 334,
+        "y": 165
+      },
+      "result": "success",
+      "durationMs": 125918
+    },
+    {
+      "step": 14,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 107472
+    },
+    {
+      "step": 15,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -1024
+      },
+      "result": "success",
+      "durationMs": 178404
+    },
+    {
+      "step": 16,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 1024
+      },
+      "result": "success",
+      "durationMs": 69812
+    },
+    {
+      "step": 17,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 1024
+      },
+      "result": "success",
+      "durationMs": 114839
+    },
+    {
+      "step": 18,
+      "url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+      "action": "left_click",
+      "arguments": {
+        "label": "j & j natural baby powder 200g"
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_A_NUMBER",
+      "durationMs": 111877
+    }
+  ],
+  "startedAt": "2025-12-17T18:30:40.922Z",
+  "finishedAt": "2025-12-17T19:06:11.287Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "ds_Amazon--17",
+        "group": null
+      }
+    }
+  }
+}

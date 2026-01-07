@@ -1,0 +1,60 @@
+{
+  "task_id": "a6f0434ce6aff5f9b03681241b03ad82",
+  "task": "Find the closing stock price for Tesla on March 17, 2023.",
+  "start_url": "https://finance.yahoo.com/",
+  "final_url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_54cde5af-f363-4f0d-8cf6-fa3f8ecd1fa6",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2530682,
+  "action_history": [
+    "Step 1: click x=567 y=674",
+    "Step 2: goto url=https://finance.yahoo.com/quote/TSLA/history?period_from=1678945200&period_to=1678945200",
+    "Step 3: goto url=https://finance.yahoo.com/quote/TSLA/history?period_type=month&period=3&merge=false&interval=1d",
+    "Step 4: goto url=https://finance.yahoo.com/quote/TSLA/history?period_from=1678945200&period_to=1678945200",
+    "Step 5: goto url=https://finance.yahoo.com/quote/TSLA",
+    "Step 6: history args={\"reason\":\"Go back one step in browser history to return to the prior page and try alternative actions\"}",
+    "Step 7: history args={\"reason\":\"Go back one step in browser history\"}",
+    "Step 8: click x=567 y=674",
+    "Step 9: click x=567 y=674",
+    "Step 10: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1d",
+    "Step 11: history args={\"reason\":\"Go back one step in browser history to return to the prior page and continue from there.\"}",
+    "Step 12: history args={\"reason\":\"Go back one step in browser history to return to the Yahoo consent page and attempt a different action there.\"}",
+    "Step 13: history args={\"reason\":\"Go back one more step in browser history to reach the Yahoo consent page and attempt a different action there.\"}",
+    "Step 14: history args={\"reason\":\"Go back one more step in browser history to reach the Yahoo consent page and attempt a different action there.\"}",
+    "Step 15: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1d",
+    "Step 16: goto url=https://finance.yahoo.com/quote/TSLA/history?date=1678892800&interval=1d",
+    "Step 17: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1d",
+    "Step 18: goto url=https://finance.yahoo.com/quote/TSLA/monthlyhistory?date=2023-03&interval=1M",
+    "Step 19: goto url=https://finance.yahoo.com/quote/TSLA/monthlyhistory?date=2023-03&interval=1M",
+    "Step 20: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03&interval=1D",
+    "Step 21: click x=387 y=674",
+    "Step 22: click x=654 y=629",
+    "Step 23: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1D",
+    "Step 24: goto url=https://finance.yahoo.com/quote/TSLA/history?date=2023-03-17&interval=1D",
+    "Step 25: history args={\"reason\":\"Go back to the previous page to choose an alternative navigation path\"}"
+  ],
+  "run": {
+    "run_id": "1765932096537-841c499a93bc2",
+    "started_at": "2025-12-17T00:41:36.537Z",
+    "finished_at": "2025-12-17T01:23:47.219Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "a6f0434ce6aff5f9b03681241b03ad82",
+          "group": null
+        }
+      }
+    }
+  }
+}

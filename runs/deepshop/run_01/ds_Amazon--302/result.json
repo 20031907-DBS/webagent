@@ -1,0 +1,45 @@
+{
+  "task_id": "ds_Amazon--302",
+  "task": "Find a gaming desktop featuring Windows 11 Home, highlighting a substantial disk capacity of 1TB, and prioritize locating the most competitively priced model from reputable brands such as Dell or HP, ideally with an NVIDIA GeForce RTX 3060 graphics card for enhanced gaming performance.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=Dell+gaming+desktop+Windows+11+Home+1TB&crid=3AYFZ8NRGRSHI&sprefix=dell+gaming+desktop+windows+%2Caps%2C816&ref=nb_sb_noss",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 10,
+  "wall_clock_ms": 1133393,
+  "action_history": [
+    "Step 1: type text=\"gaming desktop Windows 11 Home 1 TB RTX 3060 Dell HP\" press_enter=true delete_existing_text=true",
+    "Step 2: scroll deltaY=-819",
+    "Step 3: scroll deltaY=-819",
+    "Step 4: scroll deltaY=-819",
+    "Step 5: click x=98 y=673",
+    "Step 6: type text=\"Dell\" press_enter=true delete_existing_text=true",
+    "Step 7: scroll deltaY=819",
+    "Step 8: type text=\"Dell gaming desktop Windows 11 Home 1TB\" press_enter=true delete_existing_text=true",
+    "Step 9: scroll deltaY=-819",
+    "Step 10: click label=105"
+  ],
+  "run": {
+    "run_id": "1766015860397-68f6291ca0dd3",
+    "started_at": "2025-12-17T23:57:40.397Z",
+    "finished_at": "2025-12-18T00:16:33.790Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--302",
+          "group": null
+        }
+      }
+    }
+  }
+}

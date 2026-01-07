@@ -1,0 +1,34 @@
+{
+  "task_id": "26810ed9c123a62992e3eed31db3c5ee",
+  "task": "Show daily weather for New York City.",
+  "start_url": "https://www.accuweather.com/",
+  "final_url": null,
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 0,
+  "wall_clock_ms": 284,
+  "action_history": [],
+  "run": {
+    "run_id": "1765929151486-a6bc89a05205",
+    "started_at": "2025-12-16T23:52:31.486Z",
+    "finished_at": "2025-12-16T23:52:31.770Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "26810ed9c123a62992e3eed31db3c5ee",
+          "group": null
+        }
+      }
+    }
+  }
+}

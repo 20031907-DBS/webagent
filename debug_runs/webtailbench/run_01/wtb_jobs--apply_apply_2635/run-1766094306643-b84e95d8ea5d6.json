@@ -1,0 +1,75 @@
+{
+  "runId": "1766094306643-b84e95d8ea5d6",
+  "task": "I'm looking for Home Infusion Nurse positions at the Cigna Group. How many open positions are there in California for this role?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 3,
+  "metrics": {
+    "steps": 2,
+    "successfulSteps": 2,
+    "failedSteps": 1,
+    "totalDurationMs": 248335
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Cigna+Group+Home+Infusion+Nurse+jobs+California&ia=web"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Cigna Group Home Infusion Nurse jobs California",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 77336
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/",
+      "action": "key",
+      "arguments": {
+        "key": "Enter"
+      },
+      "result": "success",
+      "durationMs": 59123
+    },
+    {
+      "step": 3,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Cigna+Group+Home+Infusion+Nurse+jobs+California&ia=web",
+      "action": "visit",
+      "arguments": {
+        "label": 13
+      },
+      "result": "failure",
+      "error": "[goto] GOTO_WITHOUT_URL",
+      "durationMs": 110090
+    }
+  ],
+  "startedAt": "2025-12-18T21:45:06.643Z",
+  "finishedAt": "2025-12-18T21:49:14.978Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_jobs--apply_apply_2635",
+        "group": null
+      }
+    }
+  }
+}

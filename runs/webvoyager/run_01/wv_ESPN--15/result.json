@@ -1,0 +1,41 @@
+{
+  "task_id": "wv_ESPN--15",
+  "task": "Check the scores of the NBA games played on December 25, 2023.",
+  "start_url": "https://www.espn.com/",
+  "final_url": "https://www.espn.com/nba/scoreboard/_/date/20231225",
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 7,
+  "wall_clock_ms": 536929,
+  "action_history": [
+    "Step 1: click x=681 y=436",
+    "Step 2: type text=\"NBA December 25 2023 scores\" press_enter=true delete_existing_text=true",
+    "Step 3: type text=\"NBA December 25 2023 scores\" press_enter=true delete_existing_text=true",
+    "Step 4: type text=\"NBA December 25 2023 scores\" press_enter=true delete_existing_text=true",
+    "Step 5: type text=\"NBA December 25 2023 scores\" press_enter=true delete_existing_text=true",
+    "Step 6: goto url=https://www.espn.com/nba/scoreboard/_/date/20231225"
+  ],
+  "run": {
+    "run_id": "1765971812978-f9a02fd48d69c",
+    "started_at": "2025-12-17T11:43:32.978Z",
+    "finished_at": "2025-12-17T11:52:29.907Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ESPN--15",
+          "group": null
+        }
+      }
+    }
+  }
+}

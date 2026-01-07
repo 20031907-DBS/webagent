@@ -1,0 +1,39 @@
+{
+  "task_id": "wtb_flights--cathaypacific_59",
+  "task": "How much would it cost to upgrade from economy to business class on Cathay Pacific from Manila to Hong Kong November 17 - December 12? If there are no available flights for those dates, please indicate that in your answer",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.cathaypacific.com/cx/en_IE.html",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 285619,
+  "action_history": [
+    "Step 1: goto url=https://www.cathaypacific.com/",
+    "Step 2: click x=807 y=418",
+    "Step 3: click x=98 y=69",
+    "Step 4: click label=840"
+  ],
+  "run": {
+    "run_id": "1766098610253-79003cd60f6ec",
+    "started_at": "2025-12-18T22:56:50.253Z",
+    "finished_at": "2025-12-18T23:01:35.872Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_flights--cathaypacific_59",
+          "group": null
+        }
+      }
+    }
+  }
+}

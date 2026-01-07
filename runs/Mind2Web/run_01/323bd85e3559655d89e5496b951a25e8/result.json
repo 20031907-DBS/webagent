@@ -1,0 +1,43 @@
+{
+  "task_id": "323bd85e3559655d89e5496b951a25e8",
+  "task": "Tell me information about what identification I need to bring on my trip on Amtrak.",
+  "start_url": "https://www.amtrak.com/",
+  "final_url": "https://www.amtrak.com/home",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 8,
+  "wall_clock_ms": 640943,
+  "action_history": [
+    "Step 1: scroll deltaY=-8192",
+    "Step 2: scroll deltaY=-8192",
+    "Step 3: scroll deltaY=-8192",
+    "Step 4: click x=1024 y=654",
+    "Step 5: scroll deltaY=8192",
+    "Step 6: scroll deltaY=8192",
+    "Step 7: click x=1222 y=27",
+    "Step 8: done status="
+  ],
+  "run": {
+    "run_id": "1765945790051-a663d1e8f448b",
+    "started_at": "2025-12-17T04:29:50.051Z",
+    "finished_at": "2025-12-17T04:40:30.994Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "323bd85e3559655d89e5496b951a25e8",
+          "group": null
+        }
+      }
+    }
+  }
+}

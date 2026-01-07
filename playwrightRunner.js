@@ -5,6 +5,10 @@
  * - Launch browser and page
  * - Capture page context (DOM elements + screenshot)
  * - Execute actions (click/type/scroll/goto/back)
+ *
+ * Paper terminology:
+ * - Perception: extractClickableElements() + labeled screenshot (Set-of-Marks / SoM).
+ * - Execution: executeAction() normalizes and runs the tool call via Playwright.
  */
 
 const { chromium } = require("playwright");
@@ -38,8 +42,9 @@ async function launchBrowserAndPage(startUrl, options = {}) {
   return { browser, page };
 }
 
-// ---- Clickable elements extraction ----
+// ---- Clickable elements extraction (Perception) ----
 // Scan the DOM for visible interactive elements and return labeled targets.
+// This produces the "clickable-element list" (label, tag, short text snippet) used in the prompt.
 async function extractClickableElements(page) {
   console.log("[extractClickableElements] Scanning page...");
   const elements = await page.evaluate(() => {
@@ -91,6 +96,8 @@ async function extractClickableElements(page) {
       return maxZ;
     };
 
+    // On-top check: only keep elements that are actually clickable in the viewport
+    // (i.e., not fully covered by other overlays).
     const isOnTop = (el, rect) => {
       const centerX = rect.left + rect.width / 2;
       const centerY = rect.top + rect.height / 2;
@@ -221,7 +228,8 @@ async function extractClickableElements(page) {
       return 0;
     });
 
-    // Filter out noise (short nav labels etc.)
+    // Filter out noise (short nav labels etc.). Labels are re-assigned after filtering so
+    // the label map is contiguous for this step.
     const filtered = results.filter((el) => {
       const text = (el.text || "").toLowerCase();
 
@@ -309,8 +317,9 @@ async function extractClickableElements(page) {
   return elements;
 }
 
-// ---- Overlay labels on screenshot ----
+// ---- Overlay labels on screenshot (SoM) ----
 // Draw numeric labels on a screenshot for each clickable element.
+// This turns grounding from "predict exact coordinates" into "select label N".
 async function overlayLabels(screenshotBuffer, elements, viewport) {
   const usedPositions = [];
   const MIN_DIST = 28;
@@ -438,8 +447,9 @@ async function bringCookieButtonsIntoView(page) {
   }
 }
 
-// ---- Page context ----
+// ---- Page context (Perception output) ----
 // Capture URL, labeled screenshot, and clickable elements for the LLM.
+// Output is used by the model prompt: { url, screenshotBase64, clickableElements }.
 async function getPageContext(page, options = {}) {
   console.log("[getPageContext] Preparing page context...");
 
@@ -498,8 +508,9 @@ async function removeLiveOverlay(page) {
   } catch {}
 }
 
-// ---- Optional: refine coordinates to nearest clickable element ----
+// ---- Optional coordinate refinement ----
 // Snap approximate click coordinates to the nearest detected element.
+// Paper terminology: "coordinate refinement" (a controller-side heuristic).
 async function refineClickCoordinates(page, originalX, originalY) {
   try {
     const elements = await extractClickableElements(page);
@@ -529,8 +540,9 @@ async function refineClickCoordinates(page, originalX, originalY) {
   }
 }
 
-// ---- Execute Action ----
+// ---- Execute Action (Execution) ----
 // Normalize and execute a single tool call against the Playwright page.
+// This enforces a strict, finite tool interface (paper: fixed action space).
 async function executeAction(page, toolCall, clickableElements) {
   if (!toolCall || !toolCall.name) {
     throw new Error("Invalid tool call");
@@ -539,6 +551,8 @@ async function executeAction(page, toolCall, clickableElements) {
   let { name, arguments: args } = toolCall;
   args = args || {};
 
+  // Allowed tools form the harness's fixed action interface.
+  // Any out-of-schema tool name triggers an execution error.
   const ALLOWED_TOOLS = new Set([
     "goto",
     "click",

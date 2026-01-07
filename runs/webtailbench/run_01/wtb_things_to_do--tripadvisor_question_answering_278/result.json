@@ -1,0 +1,39 @@
+{
+  "task_id": "wtb_things_to_do--tripadvisor_question_answering_278",
+  "task": "which time slot in the next upcoming Saturday has the most availability at the denver museum of nature and science",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.dmns.org/purchase/tickets/#general-admission",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 388936,
+  "action_history": [
+    "Step 1: type text=\"Denver Museum of Nature and Science tickets Saturday\" press_enter=false delete_existing_text=true",
+    "Step 2: click x=918 y=58",
+    "Step 3: click x=275 y=185",
+    "Step 4: visit args={\"label\":21,\"reason\":\"Open the General Admission section to view ticket options and availability\"}"
+  ],
+  "run": {
+    "run_id": "1766098005603-554f536bfac85",
+    "started_at": "2025-12-18T22:46:45.603Z",
+    "finished_at": "2025-12-18T22:53:14.539Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--tripadvisor_question_answering_278",
+          "group": null
+        }
+      }
+    }
+  }
+}

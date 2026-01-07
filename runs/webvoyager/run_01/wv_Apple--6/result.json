@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_Apple--6",
+  "task": "Find AirPods on Apple and how many types are currently available.",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/airpods/compare/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2224791,
+  "action_history": [
+    "Step 1: click x=615 y=92",
+    "Step 2: scroll deltaY=-1024",
+    "Step 3: click x=688 y=172",
+    "Step 4: scroll deltaY=-1024",
+    "Step 5: scroll deltaY=-1024",
+    "Step 6: click x=304 y=708",
+    "Step 7: visit args={\"url\":\"https://www.apple.com/airpods/compare-airpods-models\"}",
+    "Step 8: scroll deltaY=-1024",
+    "Step 9: scroll deltaY=-1024",
+    "Step 10: click x=615 y=22",
+    "Step 11: visit args={\"url\":\"https://www.apple.com/airpods/compare-air-pods-models\"}",
+    "Step 12: scroll deltaY=-1024",
+    "Step 13: scroll deltaY=-1024",
+    "Step 14: click x=615 y=22",
+    "Step 15: visit args={\"url\":\"https://www.apple.com/airpods/compare-air-pods-models\"}",
+    "Step 16: scroll deltaY=-1024",
+    "Step 17: scroll deltaY=-1024",
+    "Step 18: scroll deltaY=-1024",
+    "Step 19: scroll deltaY=-1024",
+    "Step 20: click x=157 y=22",
+    "Step 21: click x=615 y=92",
+    "Step 22: scroll deltaY=-1024",
+    "Step 23: scroll deltaY=-1024",
+    "Step 24: click x=688 y=172",
+    "Step 25: scroll deltaY=1024"
+  ],
+  "run": {
+    "run_id": "1765978756334-2a9e776b9fa9f",
+    "started_at": "2025-12-17T13:39:16.334Z",
+    "finished_at": "2025-12-17T14:16:21.125Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Apple--6",
+          "group": null
+        }
+      }
+    }
+  }
+}

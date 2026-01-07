@@ -1,0 +1,42 @@
+{
+  "task_id": "ds_Amazon--223",
+  "task": "Look for a men's waterproof digital sports watch that includes a heart rate monitor, ensuring it has a minimum customer rating of 4.5 stars based on at least 300 reviews, is priced between $50 and $100, offers free shipping, and was released within the last 90 days.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/Pedometer-Activity-Trackers-Waterproof-Smartwatch/dp/B0CLGK7ZVN/ref=sr_1_1?crid=2ESMKPGNMCFVS&dib=eyJ2IjoiMSJ9.IGYP0x1W-jS2rRibppXKRDVtRINwGlNh3Z5MYG-NzACB6pgC3epFSfT2gYfBHRUVePG0HzvvTauCzK_N-As3v_gMnUifwS7qbKEQbF04bqKm3HIbXiAXqEE6SgojUDZRE-C2vp-PSlxzMTEMRabRtBxPcdMhIG1L743m3JoXAuo0D74bTXBJW9SeVhvF3Ocba7gm04fOsTYP0W7dj5V_x2tu1EeGKmhIvt_70cLazi5S6MRSQULLz2OoAEEqbI-mqJ0DdknNV34zuM_9jmUEq7WlSyxJ-ToBqr9PVrVzt-M.GgdksnQpw4PwW6oNmhCDKph-WEoNwCnxOGrOaIcHqt0&dib_tag=se&keywords=men%27s%2Bwaterproof%2Bdigital%2Bsports%2Bwatch%2Bheart%2Brate%2Bmonitor&qid=1766013124&sprefix=men%27s%2Bwaterproof%2Bdigital%2Bsports%2Bwatch%2Bheart%2Brate%2Bmonito%2Caps%2C76&sr=8-1&th=1",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 7,
+  "wall_clock_ms": 758173,
+  "action_history": [
+    "Step 1: click x=171 y=673",
+    "Step 2: type text=\"men's waterproof digital sports watch heart rate monitor\" press_enter=true delete_existing_text=false",
+    "Step 3: scroll deltaY=-4728",
+    "Step 4: scroll deltaY=-4728",
+    "Step 5: scroll deltaY=-4728",
+    "Step 6: click x=392 y=496",
+    "Step 7:  goto args={\"url\":\"https://www.amazon.ie/s?k=men%27s+waterproof+digital+sports+watch+heart+rate+monitor\"}"
+  ],
+  "run": {
+    "run_id": "1766012908642-82f7632d620fa",
+    "started_at": "2025-12-17T23:08:28.642Z",
+    "finished_at": "2025-12-17T23:21:06.815Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--223",
+          "group": null
+        }
+      }
+    }
+  }
+}

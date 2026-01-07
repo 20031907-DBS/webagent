@@ -1,0 +1,313 @@
+{
+  "runId": "1765972350731-8c8e668fe1acd",
+  "task": "Check the IMDb and Metacritic scores of the movie \"Inception.\"",
+  "startUrl": "https://www.google.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1619301
+  },
+  "urlHistory": [
+    "https://www.google.com/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.metacritic.com/movie/inception/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.metacritic.com/movie/inception/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/",
+    "https://www.imdb.com/title/tt1375266/",
+    "https://www.imdb.com/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.google.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 56010
+    },
+    {
+      "step": 2,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 59122
+    },
+    {
+      "step": 3,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.metacritic.com/movie/inception/"
+      },
+      "result": "success",
+      "durationMs": 53347
+    },
+    {
+      "step": 4,
+      "url": "https://www.metacritic.com/movie/inception/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 69722
+    },
+    {
+      "step": 5,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.metacritic.com/movie/inception/"
+      },
+      "result": "success",
+      "durationMs": 64974
+    },
+    {
+      "step": 6,
+      "url": "https://www.metacritic.com/movie/inception/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 75890
+    },
+    {
+      "step": 7,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 76830
+    },
+    {
+      "step": 8,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 62230
+    },
+    {
+      "step": 9,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 72284
+    },
+    {
+      "step": 10,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 62021
+    },
+    {
+      "step": 11,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 58685
+    },
+    {
+      "step": 12,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 63481
+    },
+    {
+      "step": 13,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 62532
+    },
+    {
+      "step": 14,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 68002
+    },
+    {
+      "step": 15,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 64544
+    },
+    {
+      "step": 16,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 67375
+    },
+    {
+      "step": 17,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 65829
+    },
+    {
+      "step": 18,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 67726
+    },
+    {
+      "step": 19,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 65815
+    },
+    {
+      "step": 20,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 51919
+    },
+    {
+      "step": 21,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 68297
+    },
+    {
+      "step": 22,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 65913
+    },
+    {
+      "step": 23,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 66081
+    },
+    {
+      "step": 24,
+      "url": "https://www.imdb.com/title/tt1375266/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/"
+      },
+      "result": "success",
+      "durationMs": 63628
+    },
+    {
+      "step": 25,
+      "url": "https://www.imdb.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1375266/"
+      },
+      "result": "success",
+      "durationMs": 64938
+    }
+  ],
+  "startedAt": "2025-12-17T11:52:30.731Z",
+  "finishedAt": "2025-12-17T12:19:30.032Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Google Search--28",
+        "group": null
+      }
+    }
+  }
+}

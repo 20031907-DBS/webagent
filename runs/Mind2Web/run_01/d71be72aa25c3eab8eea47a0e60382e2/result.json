@@ -1,0 +1,43 @@
+{
+  "task_id": "d71be72aa25c3eab8eea47a0e60382e2",
+  "task": "Find technical specs for the latest Macbook Air on Apple.",
+  "start_url": "https://www.apple.com/",
+  "final_url": "https://www.apple.com/macbook-air/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 8,
+  "wall_clock_ms": 591419,
+  "action_history": [
+    "Step 1: click x=1073 y=92",
+    "Step 2: type text=\"MacBook Air\" press_enter=true delete_existing_text=false",
+    "Step 3: click x=291 y=537",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: click label=23",
+    "Step 7: scroll deltaY=491",
+    "Step 8: click label=23"
+  ],
+  "run": {
+    "run_id": "1765938269724-fbd587426edc9",
+    "started_at": "2025-12-17T02:24:29.724Z",
+    "finished_at": "2025-12-17T02:34:21.143Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "d71be72aa25c3eab8eea47a0e60382e2",
+          "group": null
+        }
+      }
+    }
+  }
+}

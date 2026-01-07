@@ -1,0 +1,40 @@
+{
+  "task_id": "wv_BBC News--9",
+  "task": "Find out which musician made the headlines in Music News.",
+  "start_url": "https://www.bbc.com/news/",
+  "final_url": "https://www.bbc.com/news",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 5,
+  "wall_clock_ms": 217303,
+  "action_history": [
+    "Step 1: scroll deltaY=400",
+    "Step 2: scroll deltaY=-400",
+    "Step 3: scroll deltaY=-400",
+    "Step 4: scroll deltaY=-400",
+    "Step 5: /goto args={\"url\":\"https://www.bbc.com/bbc-music/news\"}"
+  ],
+  "run": {
+    "run_id": "1765968713997-a6aaeb6696055",
+    "started_at": "2025-12-17T10:51:53.997Z",
+    "finished_at": "2025-12-17T10:55:31.300Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_BBC News--9",
+          "group": null
+        }
+      }
+    }
+  }
+}

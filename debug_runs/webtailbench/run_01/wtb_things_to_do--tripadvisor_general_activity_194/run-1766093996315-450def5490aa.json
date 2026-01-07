@@ -1,0 +1,85 @@
+{
+  "runId": "1766093996315-450def5490aa",
+  "task": "Plan an airboat tour at Lake Trafford in Florida and check if alligator sightings are guaranteed",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 4,
+  "metrics": {
+    "steps": 3,
+    "successfulSteps": 3,
+    "failedSteps": 1,
+    "totalDurationMs": 309120
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?q=Lake+Trafford+airboat+tours&ia=web",
+    "https://airboatsandalligators.com/",
+    "https://airboatsandalligators.com/home"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://duckduckgo.com/?q=Lake+Trafford+airboat+tours"
+      },
+      "result": "success",
+      "durationMs": 73078
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?q=Lake+Trafford+airboat+tours&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 12,
+        "x": 250,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 104576
+    },
+    {
+      "step": 3,
+      "url": "https://airboatsandalligators.com/",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "x": 442,
+        "y": 60
+      },
+      "result": "success",
+      "durationMs": 64692
+    },
+    {
+      "step": 4,
+      "url": "https://airboatsandalligators.com/home",
+      "action": "visit",
+      "arguments": {},
+      "result": "failure",
+      "error": "[goto] GOTO_WITHOUT_URL",
+      "durationMs": 64595
+    }
+  ],
+  "startedAt": "2025-12-18T21:39:56.315Z",
+  "finishedAt": "2025-12-18T21:45:05.435Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_things_to_do--tripadvisor_general_activity_194",
+        "group": null
+      }
+    }
+  }
+}

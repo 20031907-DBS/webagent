@@ -1,0 +1,39 @@
+{
+  "task_id": "wtb_things_to_do--eventbrite_tickets_book_81",
+  "task": "tell me when daffodil day at the garden club of virginia is and add it to my calendar if you can",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://gcvirginia.org/?s=Daffodil+Day+Garden+Club+of+Virginia+date",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 399888,
+  "action_history": [
+    "Step 1: type text=\"Daffodil Day Garden Club of Virginia date\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=424 y=219",
+    "Step 3: type text=\"Daffodil Day Garden Club of Virginia date\" press_enter=true delete_existing_text=true",
+    "Step 4: done status=success"
+  ],
+  "run": {
+    "run_id": "1766094556242-d3aca75db3f08",
+    "started_at": "2025-12-18T21:49:16.242Z",
+    "finished_at": "2025-12-18T21:55:56.130Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--eventbrite_tickets_book_81",
+          "group": null
+        }
+      }
+    }
+  }
+}

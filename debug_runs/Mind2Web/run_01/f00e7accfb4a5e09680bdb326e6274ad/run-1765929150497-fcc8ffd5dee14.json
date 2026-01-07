@@ -1,0 +1,36 @@
+{
+  "runId": "1765929150497-fcc8ffd5dee14",
+  "task": "Check the hourly forecast for Boston.",
+  "startUrl": "https://www.accuweather.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 0,
+  "metrics": {
+    "steps": 0,
+    "successfulSteps": 0,
+    "failedSteps": 0,
+    "totalDurationMs": 271
+  },
+  "urlHistory": [],
+  "executionLog": [],
+  "startedAt": "2025-12-16T23:52:30.497Z",
+  "finishedAt": "2025-12-16T23:52:30.768Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "f00e7accfb4a5e09680bdb326e6274ad",
+        "group": null
+      }
+    }
+  }
+}

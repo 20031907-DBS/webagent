@@ -1,0 +1,49 @@
+{
+  "task_id": "ds_Amazon--343",
+  "task": "Please find the price and comprehensive details for Metformin 1000mg tablets on Amazon, making sure the product has a customer rating of at least 4.5 stars, a minimum of 300 reviews, includes free delivery options, and was released within the last 90 days.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=Metformin+1000mg&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 14,
+  "wall_clock_ms": 1252183,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: click x=625 y=30",
+    "Step 3: click x=625 y=30",
+    "Step 4: click x=625 y=30",
+    "Step 5: type text=\"Metformin 1000mg\" press_enter=true delete_existing_text=false",
+    "Step 6: scroll deltaY=-4080",
+    "Step 7: click x=913 y=31",
+    "Step 8: scroll deltaY=4080",
+    "Step 9: scroll deltaY=-4080",
+    "Step 10: scroll deltaY=-4080",
+    "Step 11: scroll deltaY=-4080",
+    "Step 12: scroll deltaY=-4080",
+    "Step 13: scroll deltaY=-4080",
+    "Step 14: done status=success"
+  ],
+  "run": {
+    "run_id": "1766011654681-c9ac5dc42311d",
+    "started_at": "2025-12-17T22:47:34.681Z",
+    "finished_at": "2025-12-17T23:08:26.864Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--343",
+          "group": null
+        }
+      }
+    }
+  }
+}

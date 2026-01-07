@@ -1,0 +1,36 @@
+{
+  "task_id": "wv_Wolfram Alpha--21",
+  "task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+  "start_url": "https://www.wolframalpha.com/",
+  "final_url": "https://www.wolframalpha.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 1,
+  "wall_clock_ms": 89803,
+  "action_history": [
+    "Step 1: click label=120"
+  ],
+  "run": {
+    "run_id": "1765981163678-0d740c6c7746e",
+    "started_at": "2025-12-17T14:19:23.678Z",
+    "finished_at": "2025-12-17T14:20:53.481Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Wolfram Alpha--21",
+          "group": null
+        }
+      }
+    }
+  }
+}

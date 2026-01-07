@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--31",
+  "task": "Find a compact digital camera on Amazon with a zoom capability of at least 10x, rated 4 stars or higher, and priced between $100 to $300.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=compact+digital+camera+10x+zoom&crid=1RRWSN6WRQLO9&sprefix=compact+digital+camera+10x+zoo%2Caps%2C96&ref=nb_sb_noss",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 505163,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"compact digital camera 10x zoom\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=0",
+    "Step 4: click label=165"
+  ],
+  "run": {
+    "run_id": "1766005244691-1fb30f6e01e5c",
+    "started_at": "2025-12-17T21:00:44.691Z",
+    "finished_at": "2025-12-17T21:09:09.854Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--31",
+          "group": null
+        }
+      }
+    }
+  }
+}

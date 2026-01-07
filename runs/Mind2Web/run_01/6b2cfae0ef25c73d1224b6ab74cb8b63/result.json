@@ -1,0 +1,60 @@
+{
+  "task_id": "6b2cfae0ef25c73d1224b6ab74cb8b63",
+  "task": "Find Devin Booker's highest-scoring points per game playoff run.",
+  "start_url": "https://www.nba.com/",
+  "final_url": "https://www.basketball-reference.com/search/search.fcgi?hint=Devin+Booker+2019+playoffs&search=Devin+Booker+2019+playoffs&pid=&idx=",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 25,
+  "wall_clock_ms": 2351224,
+  "action_history": [
+    "Step 1: goto url=https://www.nba.com/search?q=Devin%20Booker%20playoffs",
+    "Step 2: scroll deltaY=0",
+    "Step 3: scroll deltaY=-846",
+    "Step 4: scroll deltaY=-846",
+    "Step 5: type text=\"Devin Booker postseason\" press_enter=true delete_existing_text=true",
+    "Step 6: goto url=https://www.bing.com/search?q=Devin+Booker+postseason+leaders",
+    "Step 7: scroll deltaY=-846",
+    "Step 8: scroll deltaY=-846",
+    "Step 9: click x=442 y=46",
+    "Step 10: visit args={\"url\":\"https://www.basketball-reference.com/boxscores/2017-06-14/phx.html\"}",
+    "Step 11: visit args={\"url\":\"https://www.basketball-reference.com/players/b/devin_bbooker23.html\"}",
+    "Step 12: scroll deltaY=-846",
+    "Step 13: scroll deltaY=-846",
+    "Step 14: scroll deltaY=-846",
+    "Step 15: scroll deltaY=-846",
+    "Step 16: scroll deltaY=-846",
+    "Step 17: scroll deltaY=-846",
+    "Step 18: click x=231 y=110",
+    "Step 19: type text=\"Devin Booker\" press_enter=true delete_existing_text=false",
+    "Step 20: type text=\"Devin Booker 2019 playoffs\" press_enter=true delete_existing_text=true",
+    "Step 21: type text=\"Devin Booker 2019 playoffs\" press_enter=true delete_existing_text=true",
+    "Step 22: click x=824 y=55",
+    "Step 23: type text=\"Devin Booker 2019 playoffs\" press_enter=true delete_existing_text=true",
+    "Step 24: type text=\"Devin Booker 2019 playoffs\" press_enter=true delete_existing_text=true",
+    "Step 25: /goto args={\"url\":\"https://www.bing.com/search?q=Devin+Booker+2019+playoffs+PPG\"}"
+  ],
+  "run": {
+    "run_id": "1765949857150-6d46c0c5c69f",
+    "started_at": "2025-12-17T05:37:37.150Z",
+    "finished_at": "2025-12-17T06:16:48.374Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "6b2cfae0ef25c73d1224b6ab74cb8b63",
+          "group": null
+        }
+      }
+    }
+  }
+}

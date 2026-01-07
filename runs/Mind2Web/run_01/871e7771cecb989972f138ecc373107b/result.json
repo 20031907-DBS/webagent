@@ -1,0 +1,49 @@
+{
+  "task_id": "871e7771cecb989972f138ecc373107b",
+  "task": "Find the weather for Vancouver, British Columbia for the next seven days.",
+  "start_url": "https://www.theweathernetwork.com/",
+  "final_url": "https://www.theweathernetwork.com/en/city/ca/british-columbia/vancouver/7-days",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 1136044,
+  "action_history": [
+    "Step 1: type text=\"Vancouver, British Columbia\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=320 y=514",
+    "Step 3: click x=874 y=180",
+    "Step 4: click x=874 y=180",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: click x=874 y=180",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=874 y=180",
+    "Step 9: scroll deltaY=-491",
+    "Step 10: scroll deltaY=-491",
+    "Step 11: click x=954 y=540",
+    "Step 12: click x=69 y=540",
+    "Step 13: scroll deltaY=-491",
+    "Step 14: click label=69"
+  ],
+  "run": {
+    "run_id": "1765928011812-c9dda7694b26c",
+    "started_at": "2025-12-16T23:33:31.812Z",
+    "finished_at": "2025-12-16T23:52:27.856Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "871e7771cecb989972f138ecc373107b",
+          "group": null
+        }
+      }
+    }
+  }
+}

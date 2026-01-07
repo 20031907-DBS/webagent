@@ -1,0 +1,40 @@
+{
+  "task_id": "wv_ArXiv--17",
+  "task": "Find the paper 'GPT-4 Technical Report', when was v3 submitted?",
+  "start_url": "https://arxiv.org/",
+  "final_url": "https://arxiv.org/abs/2510.00143",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 5,
+  "wall_clock_ms": 604057,
+  "action_history": [
+    "Step 1: type text=\"GPT-4 Technical Report\" press_enter=false delete_existing_text=true",
+    "Step 2: click x=1236 y=118",
+    "Step 3: click x=285 y=417",
+    "Step 4: click x=136 y=567",
+    "Step 5: done status=success"
+  ],
+  "run": {
+    "run_id": "1765974145284-fe61d5d76931b",
+    "started_at": "2025-12-17T12:22:25.284Z",
+    "finished_at": "2025-12-17T12:32:29.341Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ArXiv--17",
+          "group": null
+        }
+      }
+    }
+  }
+}

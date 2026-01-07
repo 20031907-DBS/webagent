@@ -1,0 +1,195 @@
+{
+  "runId": "1765929153431-aa55bf627829",
+  "task": "Find the 5-day price chart for Bitcoin.",
+  "startUrl": "https://www.google.com/finance/",
+  "finalStatus": "success",
+  "stopReason": "terminate",
+  "stepsTaken": 13,
+  "metrics": {
+    "steps": 12,
+    "successfulSteps": 12,
+    "failedSteps": 1,
+    "totalDurationMs": 1008631
+  },
+  "urlHistory": [
+    "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/quote/BTC-USD",
+    "https://www.google.com/finance/quote/BTC-USD",
+    "https://www.google.com/finance/quote/BTC-USD",
+    "https://www.google.com/finance/charts?ts=1d&qu=BTC-USD",
+    "https://www.google.com/finance/charts?ts=5d&qu=BTC-USD"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Accept all cookies to proceed to the finance page",
+        "x": 745,
+        "y": 503
+      },
+      "result": "success",
+      "durationMs": 76993
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "Bitcoin",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 139404
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/finance/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -816
+      },
+      "result": "success",
+      "durationMs": 44006
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/finance/",
+      "action": "click",
+      "arguments": {
+        "label": 207
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 43053
+    },
+    {
+      "step": 5,
+      "url": "https://www.google.com/finance/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -816,
+        "reason": "Scroll further down to locate a direct link for Bitcoin price chart (e.g., BTC-USD) on Google Finance results"
+      },
+      "result": "success",
+      "durationMs": 65421
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/finance/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -816
+      },
+      "result": "success",
+      "durationMs": 82824
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "BTC-USD",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 55664
+    },
+    {
+      "step": 8,
+      "url": "https://www.google.com/finance/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance/quote/BTC-USD"
+      },
+      "result": "success",
+      "durationMs": 63025
+    },
+    {
+      "step": 9,
+      "url": "https://www.google.com/finance/quote/BTC-USD",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance/quote/BTC-USD"
+      },
+      "result": "success",
+      "durationMs": 122399
+    },
+    {
+      "step": 10,
+      "url": "https://www.google.com/finance/quote/BTC-USD",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance/quote/BTC-USD"
+      },
+      "result": "success",
+      "durationMs": 114065
+    },
+    {
+      "step": 11,
+      "url": "https://www.google.com/finance/quote/BTC-USD",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance/charts?ts=1d&qu=BTC-USD"
+      },
+      "result": "success",
+      "durationMs": 62652
+    },
+    {
+      "step": 12,
+      "url": "https://www.google.com/finance/charts?ts=1d&qu=BTC-USD",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance/charts?ts=5d&qu=BTC-USD"
+      },
+      "result": "success",
+      "durationMs": 73335
+    },
+    {
+      "step": 13,
+      "url": "https://www.google.com/finance/charts?ts=5d&qu=BTC-USD",
+      "action": "terminate",
+      "arguments": {
+        "status": "success"
+      },
+      "result": "success",
+      "durationMs": 64986
+    }
+  ],
+  "startedAt": "2025-12-16T23:52:33.431Z",
+  "finishedAt": "2025-12-17T00:09:22.062Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "1fc28d91d25ccd1c6ba268101326a654",
+        "group": null
+      }
+    }
+  }
+}

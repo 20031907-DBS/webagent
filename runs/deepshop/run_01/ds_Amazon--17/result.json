@@ -1,0 +1,53 @@
+{
+  "task_id": "ds_Amazon--17",
+  "task": "Fine baby powder under 15 dollars with customer reviews above 4+ stars.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=baby+powder&rh=n%3A94815029031&ref=nb_sb_noss",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 18,
+  "wall_clock_ms": 2130365,
+  "action_history": [
+    "Step 1: click label=140",
+    "Step 2: click x=171 y=673",
+    "Step 3: type text=\"baby powder\" press_enter=false delete_existing_text=true",
+    "Step 4: click x=903 y=31",
+    "Step 5: scroll deltaY=-1024",
+    "Step 6: click x=392 y=484",
+    "Step 7: scroll deltaY=-1024",
+    "Step 8: scroll deltaY=-1024",
+    "Step 9: click x=319 y=116",
+    "Step 10: click x=319 y=116",
+    "Step 11: type text=\"baby powder\" press_enter=true delete_existing_text=true",
+    "Step 12: scroll deltaY=1024",
+    "Step 13: click x=334 y=165",
+    "Step 14: scroll deltaY=-1024",
+    "Step 15: scroll deltaY=-1024",
+    "Step 16: scroll deltaY=1024",
+    "Step 17: scroll deltaY=1024",
+    "Step 18: click label=j & j natural baby powder 200g"
+  ],
+  "run": {
+    "run_id": "1765996240922-2a2b6a5204a6a",
+    "started_at": "2025-12-17T18:30:40.922Z",
+    "finished_at": "2025-12-17T19:06:11.287Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--17",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_id": "wtb_things_to_do--metmuseum_question_answering_49",
+  "task": "What are the current exhibits at the Metropolitan Museum of Art in New York City, New York?",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.metmuseum.org/exhibitions",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 17,
+  "wall_clock_ms": 1447364,
+  "action_history": [
+    "Step 1: type text=\"Metropolitan Museum of Art current exhibitions\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=424 y=219",
+    "Step 3: click x=306 y=56",
+    "Step 4: click x=306 y=106",
+    "Step 5: click x=306 y=106",
+    "Step 6: scroll deltaY=0",
+    "Step 7: scroll deltaY=-846",
+    "Step 8: scroll deltaY=846",
+    "Step 9: scroll deltaY=-846",
+    "Step 10: click x=306 y=56",
+    "Step 11: click x=306 y=56",
+    "Step 12: scroll deltaY=846",
+    "Step 13: scroll deltaY=-846",
+    "Step 14: scroll deltaY=846",
+    "Step 15: click x=1263 y=228",
+    "Step 16: click x=168 y=114",
+    "Step 17: click label=168"
+  ],
+  "run": {
+    "run_id": "1766094957352-02a4d1b8096ce",
+    "started_at": "2025-12-18T21:55:57.352Z",
+    "finished_at": "2025-12-18T22:20:04.716Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--metmuseum_question_answering_49",
+          "group": null
+        }
+      }
+    }
+  }
+}

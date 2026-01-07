@@ -1,0 +1,36 @@
+{
+  "runId": "1765929149503-afdadd6548019",
+  "task": "See the monthly forecast for Atlanta, GA.",
+  "startUrl": "https://www.accuweather.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 0,
+  "metrics": {
+    "steps": 0,
+    "successfulSteps": 0,
+    "failedSteps": 0,
+    "totalDurationMs": 254
+  },
+  "urlHistory": [],
+  "executionLog": [],
+  "startedAt": "2025-12-16T23:52:29.503Z",
+  "finishedAt": "2025-12-16T23:52:29.757Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "c521933dad9c0ef9f1dfa2f38b8e4405",
+        "group": null
+      }
+    }
+  }
+}

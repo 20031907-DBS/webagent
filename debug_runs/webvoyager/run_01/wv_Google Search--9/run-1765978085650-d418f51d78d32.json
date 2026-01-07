@@ -1,0 +1,164 @@
+{
+  "runId": "1765978085650-d418f51d78d32",
+  "task": "Show the rating of Prometheus movie on IMDb and Rotten Tomatoes.",
+  "startUrl": "https://www.google.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 10,
+  "metrics": {
+    "steps": 9,
+    "successfulSteps": 9,
+    "failedSteps": 1,
+    "totalDurationMs": 670003
+  },
+  "urlHistory": [
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.imdb.com/title/tt1765839/",
+    "https://www.rottentomatoes.com/m/prometheus_2012",
+    "https://www.rottentomatoes.com/m/prometheus_2012"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating site:imdb.com",
+        "is_password": false,
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 71624
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating",
+        "is_password": false,
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 66025
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating",
+        "is_password": false,
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 58774
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating site:imdb.com",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 61078
+    },
+    {
+      "step": 5,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 82364
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "text": "Prometheus movie IMDb rating",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 44966
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.imdb.com/title/tt1765839/"
+      },
+      "result": "success",
+      "durationMs": 53202
+    },
+    {
+      "step": 8,
+      "url": "https://www.imdb.com/title/tt1765839/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.rottentomatoes.com/m/prometheus_2012"
+      },
+      "result": "success",
+      "durationMs": 74039
+    },
+    {
+      "step": 9,
+      "url": "https://www.rottentomatoes.com/m/prometheus_2012",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "x": 1137,
+        "y": 405
+      },
+      "result": "success",
+      "durationMs": 74912
+    },
+    {
+      "step": 10,
+      "url": "https://www.rottentomatoes.com/m/prometheus_2012",
+      "action": "store",
+      "arguments": {},
+      "result": "failure",
+      "error": "Unknown tool name: store",
+      "durationMs": 81225
+    }
+  ],
+  "startedAt": "2025-12-17T13:28:05.650Z",
+  "finishedAt": "2025-12-17T13:39:15.653Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Google Search--9",
+        "group": null
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--89",
+  "task": "Find a stylish pair of women's ankle boots on Amazon, released in 2023, with at least 50 customer ratings.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=women%27s+ankle+boots+2023&crid=1URTVXBJ946PM&sprefix=women%27s+ankle+boots+2023%2Caps%2C89&ref=nb_sb_noss",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 518521,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"women's ankle boots 2023\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=0",
+    "Step 4: click label=149,187"
+  ],
+  "run": {
+    "run_id": "1765999589830-00d7fd35ecbb7",
+    "started_at": "2025-12-17T19:26:29.831Z",
+    "finished_at": "2025-12-17T19:35:08.352Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--89",
+          "group": null
+        }
+      }
+    }
+  }
+}

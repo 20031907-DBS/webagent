@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_Google Search--28",
+  "task": "Check the IMDb and Metacritic scores of the movie \"Inception.\"",
+  "start_url": "https://www.google.com/",
+  "final_url": "https://www.imdb.com/title/tt1375266/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1619301,
+  "action_history": [
+    "Step 1: goto url=https://www.imdb.com/",
+    "Step 2: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 3: goto url=https://www.metacritic.com/movie/inception/",
+    "Step 4: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 5: goto url=https://www.metacritic.com/movie/inception/",
+    "Step 6: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 7: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 8: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 9: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 10: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 11: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 12: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 13: goto url=https://www.imdb.com/",
+    "Step 14: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 15: goto url=https://www.imdb.com/",
+    "Step 16: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 17: goto url=https://www.imdb.com/",
+    "Step 18: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 19: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 20: goto url=https://www.imdb.com/",
+    "Step 21: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 22: goto url=https://www.imdb.com/",
+    "Step 23: goto url=https://www.imdb.com/title/tt1375266/",
+    "Step 24: goto url=https://www.imdb.com/",
+    "Step 25: goto url=https://www.imdb.com/title/tt1375266/"
+  ],
+  "run": {
+    "run_id": "1765972350731-8c8e668fe1acd",
+    "started_at": "2025-12-17T11:52:30.731Z",
+    "finished_at": "2025-12-17T12:19:30.032Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Google Search--28",
+          "group": null
+        }
+      }
+    }
+  }
+}

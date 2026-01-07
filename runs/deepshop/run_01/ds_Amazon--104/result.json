@@ -1,0 +1,38 @@
+{
+  "task_id": "ds_Amazon--104",
+  "task": "Locate a used Nintendo Switch Lite on Amazon, ensuring to filter by 'Used - Good', and identify the option with the lowest price among these listings.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 3,
+  "wall_clock_ms": 239884,
+  "action_history": [
+    "Step 1: click label=147",
+    "Step 2: click x=171 y=673",
+    "Step 3: done status="
+  ],
+  "run": {
+    "run_id": "1766006345808-d1e680c475135",
+    "started_at": "2025-12-17T21:19:05.808Z",
+    "finished_at": "2025-12-17T21:23:05.692Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--104",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -144,6 +144,8 @@ ${
 }
 
 // Condense recent execution steps into a short, LLM-friendly summary.
+// Paper terminology: the bounded interaction history (last N steps), represented as
+// action + arguments + result (not full DOM/screenshot observations) to control context size.
 function summarizeHistory(history, maxSteps = 6) {
   if (!history || history.length === 0) return "None.";
 
@@ -159,8 +161,15 @@ function summarizeHistory(history, maxSteps = 6) {
 }
 
 /**
- * Extract and repair tool call JSON from model text.
- * Returns: { name, arguments, reasoning }
+ * Extract and minimally repair a single `<tool_call>` JSON object from model text.
+ *
+ * Returns:
+ * - `{ name, arguments, reasoning }` when a usable tool call is extracted.
+ * - `null` for schema-invalid tool calls that should be re-asked (e.g., non-numeric label).
+ *
+ * Rationale (paper: "normalization and JSON repair"):
+ * Quantized models often produce minor schema drift (malformed JSON, label typed as string/array).
+ * This logic attempts to recover an executable action without expanding the tool/action interface.
  */
 // Parse and repair the model's <tool_call> JSON into a normalized tool object.
 function extractToolCall(text) {
@@ -177,7 +186,7 @@ function extractToolCall(text) {
     }
   }
 
-  // Normalize escaped angle brackets
+  // Normalize escaped angle brackets (common in JSON-escaped model outputs)
   const normalized = text.replace(/\\u003c/g, "<").replace(/\\u003e/g, ">");
 
   const startTag = "<tool_call>";
@@ -377,9 +386,11 @@ function extractToolCall(text) {
 }
 
 /**
- * Ask Fara-7B for the next action.
+ * Ask Fara-7B for the next action and return a single tool call.
+ *
+ * Paper terminology: "model inference (single tool call per step)".
+ * Transport: Ollama-style `/api/chat` endpoint with multimodal input (image + messages).
  */
-// Send context and screenshot to the model and return the next tool call.
 async function getNextStepFromLLM({
   task,
   url,
@@ -399,7 +410,7 @@ async function getNextStepFromLLM({
       stop: ["</tool_call>"],
     },
   };
-  //call to LLM over Azure
+  // Local model call (Ollama-style API). Response is newline-delimited JSON.
   const resp = await fetch(`${FARA_BASE_URL}/api/chat`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },

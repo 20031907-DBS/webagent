@@ -1,0 +1,314 @@
+{
+  "runId": "1765956660926-61d7ae9515c72",
+  "task": "Find bus stops in Alanson, MI",
+  "startUrl": "https://www.google.com/maps/",
+  "finalStatus": "success",
+  "stopReason": "terminate",
+  "stepsTaken": 23,
+  "metrics": {
+    "steps": 22,
+    "successfulSteps": 22,
+    "failedSteps": 1,
+    "totalDurationMs": 1799010
+  },
+  "urlHistory": [
+    "https://consent.google.com/m?continue=https://www.google.com/maps/&gl=IE&m=0&pc=m&uxe=eomtm&cm=2&hl=en&src=1",
+    "https://www.google.com/maps/@53.346304,-6.2816256,10z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/@45.4371875,-85.3748279,9z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/@45.4371875,-85.3748279,9z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/place/Alanson+(Alanson+EZ-Mart)/@45.4397489,-84.7934027,17z/data=!3m1!4b1!4m6!3m5!1s0x4d357efc7f0ab687:0x8a2ce3ad3d6149a8!8m2!3d45.4397489!4d-84.7908278!16s%2Fg%2F11g0hm_hg4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "https://www.google.com/maps/place/Alanson+(Alanson+EZ-Mart)/@45.4397489,-84.7934027,17z/data=!4m6!3m5!1s0x4d357efc7f0ab687:0x8a2ce3ad3d6149a8!8m2!3d45.4397489!4d-84.7908278!16s%2Fg%2F11g0hm_hg4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.google.com/m?continue=https://www.google.com/maps/&gl=IE&m=0&pc=m&uxe=eomtm&cm=2&hl=en&src=1",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Accept all cookies to dismiss the overlay",
+        "x": 745,
+        "y": 503
+      },
+      "result": "success",
+      "durationMs": 71452
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/maps/@53.346304,-6.2816256,10z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "bus stops near Alanson, MI",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 126557
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 124878
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 43646
+    },
+    {
+      "step": 5,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 51062
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 50052
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 51657
+    },
+    {
+      "step": 8,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 59823
+    },
+    {
+      "step": 9,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 60784
+    },
+    {
+      "step": 10,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 62034
+    },
+    {
+      "step": 11,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 63942
+    },
+    {
+      "step": 12,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 64172
+    },
+    {
+      "step": 13,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 59642
+    },
+    {
+      "step": 14,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 63650
+    },
+    {
+      "step": 15,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 59708
+    },
+    {
+      "step": 16,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 59829
+    },
+    {
+      "step": 17,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -4538
+      },
+      "result": "success",
+      "durationMs": 59569
+    },
+    {
+      "step": 18,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 4538
+      },
+      "result": "success",
+      "durationMs": 59687
+    },
+    {
+      "step": 19,
+      "url": "https://www.google.com/maps/search/bus+stops+near+Alanson,+MI/@45.4371875,-85.3748279,9z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "history",
+      "arguments": {
+        "reason": "Navigate back to the input screen to enter a refined search query"
+      },
+      "result": "success",
+      "durationMs": 70418
+    },
+    {
+      "step": 20,
+      "url": "https://www.google.com/maps/@45.4371875,-85.3748279,9z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "click",
+      "arguments": {
+        "label": 13
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 102770
+    },
+    {
+      "step": 21,
+      "url": "https://www.google.com/maps/@45.4371875,-85.3748279,9z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "type",
+      "arguments": {
+        "label": 13,
+        "text": "bus stops Alanson, MI",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 72616
+    },
+    {
+      "step": 22,
+      "url": "https://www.google.com/maps/place/Alanson+(Alanson+EZ-Mart)/@45.4397489,-84.7934027,17z/data=!3m1!4b1!4m6!3m5!1s0x4d357efc7f0ab687:0x8a2ce3ad3d6149a8!8m2!3d45.4397489!4d-84.7908278!16s%2Fg%2F11g0hm_hg4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "type",
+      "arguments": {
+        "label": 13,
+        "text": "bus stops Alanson, MI",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 181054
+    },
+    {
+      "step": 23,
+      "url": "https://www.google.com/maps/place/Alanson+(Alanson+EZ-Mart)/@45.4397489,-84.7934027,17z/data=!4m6!3m5!1s0x4d357efc7f0ab687:0x8a2ce3ad3d6149a8!8m2!3d45.4397489!4d-84.7908278!16s%2Fg%2F11g0hm_hg4?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+      "action": "terminate",
+      "arguments": {
+        "reason": "The 'Nearby' button is likely to provide a way to search for nearby places like bus stops. Clicking it aligns with our plan to find transit stops in Alanson, MI."
+      },
+      "result": "success",
+      "durationMs": 178898
+    }
+  ],
+  "startedAt": "2025-12-17T07:31:00.926Z",
+  "finishedAt": "2025-12-17T08:00:59.936Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Google Map--7",
+        "group": null
+      }
+    }
+  }
+}

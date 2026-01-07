@@ -1,0 +1,339 @@
+{
+  "runId": "1766100135990-13519ca527f88",
+  "task": "Can you help me find homes for sale in Highland, MI with at least 3 bedrooms, 2+ bathrooms, and a large lot?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1447437
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Highland+MI+homes+for+sale+3+bedrooms+2+bathrooms+large+lot&ia=web",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+    "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Highland MI homes for sale 3 bedrooms 2 bathrooms large lot",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 77104
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Highland+MI+homes+for+sale+3+bedrooms+2+bathrooms+large+lot&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 12,
+        "reason": "Open Realtor.com listing for 3 bedroom homes in Highland, MI",
+        "x": 424,
+        "y": 219
+      },
+      "result": "success",
+      "durationMs": 120250
+    },
+    {
+      "step": 3,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 63002
+    },
+    {
+      "step": 4,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 43052
+    },
+    {
+      "step": 5,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 40504
+    },
+    {
+      "step": 6,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 46524
+    },
+    {
+      "step": 7,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 45007
+    },
+    {
+      "step": 8,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 56831
+    },
+    {
+      "step": 9,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 56613
+    },
+    {
+      "step": 10,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 53585
+    },
+    {
+      "step": 11,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 55220
+    },
+    {
+      "step": 12,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 58473
+    },
+    {
+      "step": 13,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 53967
+    },
+    {
+      "step": 14,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 56682
+    },
+    {
+      "step": 15,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 56207
+    },
+    {
+      "step": 16,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 54676
+    },
+    {
+      "step": 17,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 59095
+    },
+    {
+      "step": 18,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 55112
+    },
+    {
+      "step": 19,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 54480
+    },
+    {
+      "step": 20,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 55111
+    },
+    {
+      "step": 21,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 58834
+    },
+    {
+      "step": 22,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 55668
+    },
+    {
+      "step": 23,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 54331
+    },
+    {
+      "step": 24,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 58897
+    },
+    {
+      "step": 25,
+      "url": "https://www.realtor.com/realestateandhomes-search/Highland_MI/beds-3-3",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 55906
+    }
+  ],
+  "startedAt": "2025-12-18T23:22:15.990Z",
+  "finishedAt": "2025-12-18T23:46:23.427Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_realestate_complex--buy_house_highland__mi_2862",
+        "group": null
+      }
+    }
+  }
+}

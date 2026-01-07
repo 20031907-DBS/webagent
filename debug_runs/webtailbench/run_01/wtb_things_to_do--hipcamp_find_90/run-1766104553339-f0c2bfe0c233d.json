@@ -1,0 +1,123 @@
+{
+  "runId": "1766104553339-f0c2bfe0c233d",
+  "task": "Locate the available campgrounds near Little Bighorn Battlefield National Monument in Montana and provide details about the amenities they offer.",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 7,
+  "metrics": {
+    "steps": 6,
+    "successfulSteps": 6,
+    "failedSteps": 1,
+    "totalDurationMs": 768075
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=campgrounds+near+Little+Bighorn+Battlefield+National+Monument+Montana+amenities&ia=web",
+    "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+    "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+    "https://www.hipcamp.com/en-US/search?lat=45.547195307658825&lng=-107.41684206830143&pinnedLandId=pw1hmyqz&pinnedImageId=d30e2fcb-4c8b-4638-ac76-c7b2dceb509c&searchSource=pinned-land&mapLayers=nationalParkSystem&mapLayers=nationalForests&mapLayers=publicCampgrounds",
+    "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=campgrounds+near+Little+Bighorn+Battlefield+National+Monument+Montana+amenities&ia=web"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "campgrounds near Little Bighorn Battlefield National Monument Montana amenities",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 90741
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=campgrounds+near+Little+Bighorn+Battlefield+National+Monument+Montana+amenities&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 12,
+        "x": 444,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 101263
+    },
+    {
+      "step": 3,
+      "url": "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 83134
+    },
+    {
+      "step": 4,
+      "url": "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+      "action": "click",
+      "arguments": {
+        "label": 6,
+        "reason": "Open the Medicine Tail Coulee Camp details page for amenities info",
+        "x": 316,
+        "y": 201
+      },
+      "result": "success",
+      "durationMs": 91424
+    },
+    {
+      "step": 5,
+      "url": "https://www.hipcamp.com/en-US/search?lat=45.547195307658825&lng=-107.41684206830143&pinnedLandId=pw1hmyqz&pinnedImageId=d30e2fcb-4c8b-4638-ac76-c7b2dceb509c&searchSource=pinned-land&mapLayers=nationalParkSystem&mapLayers=nationalForests&mapLayers=publicCampgrounds",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back to the search results list"
+      },
+      "result": "success",
+      "durationMs": 204981
+    },
+    {
+      "step": 6,
+      "url": "https://www.hipcamp.com/en-US/national-park/united-states/montana/little-bighorn-battlefield-national-monument/all",
+      "action": "history",
+      "arguments": {
+        "reason": "Go back to the search results list"
+      },
+      "result": "success",
+      "durationMs": 79106
+    },
+    {
+      "step": 7,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=campgrounds+near+Little+Bighorn+Battlefield+National+Monument+Montana+amenities&ia=web",
+      "action": "visit",
+      "arguments": {
+        "label": 165,
+        "reason": "Open Medicine Tail Coulee Campground details for amenities info"
+      },
+      "result": "failure",
+      "error": "[goto] GOTO_WITHOUT_URL",
+      "durationMs": 115348
+    }
+  ],
+  "startedAt": "2025-12-19T00:35:53.339Z",
+  "finishedAt": "2025-12-19T00:48:41.414Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_things_to_do--hipcamp_find_90",
+        "group": null
+      }
+    }
+  }
+}

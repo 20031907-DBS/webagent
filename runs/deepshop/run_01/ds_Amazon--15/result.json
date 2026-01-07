@@ -1,0 +1,46 @@
+{
+  "task_id": "ds_Amazon--15",
+  "task": "Find a pair of mens running shoes in black, size 7, 4+ stars and under $50 on Amazon.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=men%27s+running+shoes+black+size+7&rh=n%3A95014674031&ref=nb_sb_noss",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 11,
+  "wall_clock_ms": 1216228,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"mens running shoes size 7 black\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=0",
+    "Step 4: click x=392 y=54",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=214 y=170",
+    "Step 9: type text=\"men's running shoes black size 7\" press_enter=true delete_existing_text=true",
+    "Step 10: scroll deltaY=-491",
+    "Step 11: click label=268"
+  ],
+  "run": {
+    "run_id": "1765998372040-628ac4cce480b",
+    "started_at": "2025-12-17T19:06:12.040Z",
+    "finished_at": "2025-12-17T19:26:28.268Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--15",
+          "group": null
+        }
+      }
+    }
+  }
+}

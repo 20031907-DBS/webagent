@@ -1,0 +1,107 @@
+{
+  "runId": "1766081094568-405d1507d66f3",
+  "task": "Find some vegan options at Garden of Eatin in Sacramento, CA.",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "fatal_error",
+  "stepsTaken": 6,
+  "metrics": {
+    "steps": 5,
+    "successfulSteps": 5,
+    "failedSteps": 0,
+    "totalDurationMs": 586287
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Garden+of+Eatin+Sacramento+vegan+menu&ia=web",
+    "https://gardenofeatn.com/gardensacstate",
+    "https://gardenofeatn.com/menu",
+    "https://gardenofeatn.com/menu",
+    "https://gardenofeatn.com/menu"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Garden of Eatin Sacramento vegan menu",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 73402
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Garden+of+Eatin+Sacramento+vegan+menu&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 16,
+        "reason": "Open the official Garden of Eat'n site to find Sacramento vegan menu",
+        "x": 552,
+        "y": 407
+      },
+      "result": "success",
+      "durationMs": 123789
+    },
+    {
+      "step": 3,
+      "url": "https://gardenofeatn.com/gardensacstate",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Open the Menu page to look for vegan items",
+        "x": 406,
+        "y": 45
+      },
+      "result": "success",
+      "durationMs": 83657
+    },
+    {
+      "step": 4,
+      "url": "https://gardenofeatn.com/menu",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 122457
+    },
+    {
+      "step": 5,
+      "url": "https://gardenofeatn.com/menu",
+      "action": "click",
+      "arguments": {
+        "label": 18,
+        "reason": "Open Desserts | Chips section for vegan options",
+        "x": 136,
+        "y": 680
+      },
+      "result": "success",
+      "durationMs": 48386
+    }
+  ],
+  "startedAt": "2025-12-18T18:04:54.568Z",
+  "finishedAt": "2025-12-18T18:14:40.855Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_restaurants_tail--gardenofeatn_1",
+        "group": null
+      }
+    }
+  }
+}

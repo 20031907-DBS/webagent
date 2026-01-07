@@ -1,0 +1,113 @@
+{
+  "runId": "1765981255138-c29edf5f46098",
+  "task": "Check if there are trade-in offers for the latest model of iPhone.",
+  "startUrl": "https://www.apple.com/",
+  "finalStatus": "success",
+  "stopReason": "terminate",
+  "stepsTaken": 6,
+  "metrics": {
+    "steps": 5,
+    "successfulSteps": 6,
+    "failedSteps": 0,
+    "totalDurationMs": 455675
+  },
+  "urlHistory": [
+    "https://www.apple.com/",
+    "https://www.apple.com/iphone/",
+    "https://www.apple.com/iphone/",
+    "https://www.apple.com/iphone/",
+    "https://www.apple.com/iphone-17/",
+    "https://www.apple.com/iphone-17/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.apple.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 6,
+        "reason": "To access the iPhone section where trade-in options for the latest iPhone model are likely listed",
+        "x": 401,
+        "y": 92
+      },
+      "result": "success",
+      "durationMs": 95901
+    },
+    {
+      "step": 2,
+      "url": "https://www.apple.com/iphone/",
+      "action": "left_click",
+      "arguments": {
+        "label": 6,
+        "reason": "To access the iPhone product line where trade-in options are likely listed",
+        "x": 401,
+        "y": 92
+      },
+      "result": "success",
+      "durationMs": 114444
+    },
+    {
+      "step": 3,
+      "url": "https://www.apple.com/iphone/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 39798
+    },
+    {
+      "step": 4,
+      "url": "https://www.apple.com/iphone/",
+      "action": "left_click",
+      "arguments": {
+        "label": 18,
+        "reason": "To access the iPhone shopping page where trade-in offers for the latest model may be displayed",
+        "x": 400,
+        "y": 426
+      },
+      "result": "success",
+      "durationMs": 65550
+    },
+    {
+      "step": 5,
+      "url": "https://www.apple.com/iphone-17/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 95904
+    },
+    {
+      "step": 6,
+      "url": "https://www.apple.com/iphone-17/",
+      "action": "terminate",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 40584
+    }
+  ],
+  "startedAt": "2025-12-17T14:20:55.138Z",
+  "finishedAt": "2025-12-17T14:28:30.813Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Apple--18",
+        "group": null
+      }
+    }
+  }
+}

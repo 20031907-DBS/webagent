@@ -1,0 +1,34 @@
+{
+  "task_id": "853afd530c72f4b00ffc32ae854efaf8",
+  "task": "Show me the wind flow map for Belo Horizonte.",
+  "start_url": "https://www.accuweather.com/",
+  "final_url": null,
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 0,
+  "wall_clock_ms": 265,
+  "action_history": [],
+  "run": {
+    "run_id": "1765929152468-6de66b8571f7c",
+    "started_at": "2025-12-16T23:52:32.468Z",
+    "finished_at": "2025-12-16T23:52:32.733Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "853afd530c72f4b00ffc32ae854efaf8",
+          "group": null
+        }
+      }
+    }
+  }
+}

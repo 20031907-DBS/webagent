@@ -1,0 +1,38 @@
+{
+  "task_id": "wv_Amazon--10",
+  "task": "Find the cost of a 2-year protection for PS4 on Amazon.",
+  "start_url": "https://www.amazon.com/",
+  "final_url": "https://www.amazon.com/s?k=PS4+2-year+warranty+extension&crid=1H6K2KLCIQZIY&sprefix=ps4+2-year+warranty+extens%2Caps%2C230&ref=nb_sb_noss_2",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 3,
+  "wall_clock_ms": 286404,
+  "action_history": [
+    "Step 1: type text=\"PS4 2-year warranty extension\" press_enter=true delete_existing_text=false",
+    "Step 2: scroll deltaY=-491",
+    "Step 3: arguments args={}"
+  ],
+  "run": {
+    "run_id": "1765966910004-01e0c03293362",
+    "started_at": "2025-12-17T10:21:50.004Z",
+    "finished_at": "2025-12-17T10:26:36.408Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Amazon--10",
+          "group": null
+        }
+      }
+    }
+  }
+}

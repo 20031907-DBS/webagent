@@ -1,0 +1,48 @@
+{
+  "task_id": "ds_Amazon--242",
+  "task": "Find a surge protector that offers between 6 to 8 outlets, with a maximum price of $25, a minimum customer rating of 4.5 stars based on at least 300 reviews, includes free shipping, and has a return policy of at least 30 days.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=surge+protector&rh=n%3A94799375031&dc&ds=v1%3A3eBDuEt2Rn5poUC%2FfV47Ll9%2F8xlyCcnH5QKMsMYQdE8&crid=10A8FS8G14GKR&qid=1766008380&rnid=95173438031&sprefix=surge+protector%2Caps%2C90&ref=sr_nr_n_4",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 13,
+  "wall_clock_ms": 1466182,
+  "action_history": [
+    "Step 1: click label=142",
+    "Step 2: click x=98 y=673",
+    "Step 3: type text=\"surge protector\" press_enter=true delete_existing_text=false",
+    "Step 4: scroll deltaY=0",
+    "Step 5: scroll deltaY=-100",
+    "Step 6: scroll deltaY=-100",
+    "Step 7: click x=73 y=145",
+    "Step 8: scroll deltaY=-100",
+    "Step 9: scroll deltaY=-100",
+    "Step 10: scroll deltaY=100",
+    "Step 11: scroll deltaY=-100",
+    "Step 12: scroll deltaY=-100",
+    "Step 13: click label=438"
+  ],
+  "run": {
+    "run_id": "1766008128640-000e497cd4292",
+    "started_at": "2025-12-17T21:48:48.640Z",
+    "finished_at": "2025-12-17T22:13:14.822Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--242",
+          "group": null
+        }
+      }
+    }
+  }
+}

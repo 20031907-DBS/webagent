@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_restaurants_tail--ophchicagoland_2",
+  "task": "What are some famous pancakes on the menu at The Original Pancake House in Hyde Park.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.theoriginalpancakehouse.com/menu/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1603054,
+  "action_history": [
+    "Step 1: type text=\"The Original Pancake House Hyde Park menu\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=424 y=415",
+    "Step 3: goto url=https://www.iloveoph.com/menu/",
+    "Step 4: scroll deltaY=-8196",
+    "Step 5: scroll deltaY=-8196",
+    "Step 6: scroll deltaY=-8196",
+    "Step 7: scroll deltaY=-8196",
+    "Step 8: scroll deltaY=-8196",
+    "Step 9: click x=972 y=40",
+    "Step 10: click x=972 y=40",
+    "Step 11: scroll deltaY=8196",
+    "Step 12: scroll deltaY=8196",
+    "Step 13: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 14: visit args={\"url\":\"https://iloveoph.com/menu/\"}",
+    "Step 15: scroll deltaY=8196",
+    "Step 16: type text=\"\" press_enter=false delete_existing_text=false",
+    "Step 17: history args={\"reason\":\"Return to previous page (Bing results) since this site is not useful\"}",
+    "Step 18: history args={\"reason\":\"Return to Bing results\"}",
+    "Step 19: visit args={\"url\":\"https://www.theoriginalpancakehouse.com/menu/\"}",
+    "Step 20: scroll deltaY=-8196",
+    "Step 21: scroll deltaY=8196",
+    "Step 22: scroll deltaY=8196",
+    "Step 23: click x=657 y=671",
+    "Step 24: scroll deltaY=-8196",
+    "Step 25: scroll deltaY=-8196"
+  ],
+  "run": {
+    "run_id": "1766077523305-a5e2557367c9a",
+    "started_at": "2025-12-18T17:05:23.305Z",
+    "finished_at": "2025-12-18T17:32:06.359Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_restaurants_tail--ophchicagoland_2",
+          "group": null
+        }
+      }
+    }
+  }
+}

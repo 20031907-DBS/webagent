@@ -1,0 +1,333 @@
+{
+  "runId": "1766083527976-f6d633b0d1255",
+  "task": "Find the starting point and trail length for hiking Mount Oxford in New Zealand",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "recoverable_grounding_error",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 24,
+    "failedSteps": 1,
+    "totalDurationMs": 2008508
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Mount+Oxford+New+Zealand+hiking+start+point+trail+length&ia=web",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Mount+Oxford+New+Zealand+hiking+start+point+trail+length&ia=web",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+    "https://www.doc.govt.nz/search-results/?query=",
+    "https://www.doc.govt.nz/search-results/?query=",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+    "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Mount Oxford New Zealand hiking start point trail length",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 80623
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Mount+Oxford+New+Zealand+hiking+start+point+trail+length&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 13,
+        "reason": "Official DOC page likely contains authoritative information on the Mount Oxford track start points and length.",
+        "x": 424,
+        "y": 380
+      },
+      "result": "success",
+      "durationMs": 107694
+    },
+    {
+      "step": 3,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Mount+Oxford+New+Zealand+hiking+start+point+trail+length&ia=web",
+      "action": "visit",
+      "arguments": {
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area"
+      },
+      "result": "success",
+      "durationMs": 110220
+    },
+    {
+      "step": 4,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 94201
+    },
+    {
+      "step": 5,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 70872
+    },
+    {
+      "step": 6,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 97476
+    },
+    {
+      "step": 7,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "click",
+      "arguments": {
+        "label": 105,
+        "reason": "Navigate to the dedicated Oxford Forest Conservation Area page for detailed track info on Mount Oxford."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 63890
+    },
+    {
+      "step": 8,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 58991
+    },
+    {
+      "step": 9,
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area",
+      "action": "left_click",
+      "arguments": {
+        "label": 15,
+        "x": 1151,
+        "y": 63
+      },
+      "result": "success",
+      "durationMs": 65157
+    },
+    {
+      "step": 10,
+      "url": "https://www.doc.govt.nz/search-results/?query=",
+      "action": "type",
+      "arguments": {
+        "label": 2,
+        "text": "Mount Oxford track",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 114360
+    },
+    {
+      "step": 11,
+      "url": "https://www.doc.govt.nz/search-results/?query=",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 67991
+    },
+    {
+      "step": 12,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 92349
+    },
+    {
+      "step": 13,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 100651
+    },
+    {
+      "step": 14,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 96640
+    },
+    {
+      "step": 15,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 78971
+    },
+    {
+      "step": 16,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 59202
+    },
+    {
+      "step": 17,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 96652
+    },
+    {
+      "step": 18,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 83165
+    },
+    {
+      "step": 19,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 54480
+    },
+    {
+      "step": 20,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 55760
+    },
+    {
+      "step": 21,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -846
+      },
+      "result": "success",
+      "durationMs": 55824
+    },
+    {
+      "step": 22,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 100313
+    },
+    {
+      "step": 23,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 86243
+    },
+    {
+      "step": 24,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 57289
+    },
+    {
+      "step": 25,
+      "url": "https://www.doc.govt.nz/search-results/?query=Mount%20Oxford%20track",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 846
+      },
+      "result": "success",
+      "durationMs": 56153
+    }
+  ],
+  "startedAt": "2025-12-18T18:45:27.976Z",
+  "finishedAt": "2025-12-18T19:18:56.484Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_things_to_do--alltrails_find_237",
+        "group": null
+      }
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "runId": "1766082648000-8506bb808d87a",
+  "task": "What kinda chicken wings and drinks they got at Duffy's Tavern in Lake George.",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 14,
+  "metrics": {
+    "steps": 13,
+    "successfulSteps": 11,
+    "failedSteps": 3,
+    "totalDurationMs": 878943
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Duffy%27s+Tavern+Lake+George+menu&ia=web",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+    "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Duffy's Tavern Lake George menu",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 75708
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Duffy%27s+Tavern+Lake+George+menu&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 15,
+        "reason": "Open the zmenu.com online menu page for Duffy's Tavern Lake George to find wing and drink offerings.",
+        "x": 346,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 160958
+    },
+    {
+      "step": 3,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 63302
+    },
+    {
+      "step": 4,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 35267
+    },
+    {
+      "step": 5,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 41972
+    },
+    {
+      "step": 6,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "click",
+      "arguments": {
+        "label": 10,
+        "reason": "Click the 'Menu' button to view the menu items (wings and drinks)."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 55811
+    },
+    {
+      "step": 7,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 37969
+    },
+    {
+      "step": 8,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "click",
+      "arguments": {
+        "label": 10,
+        "reason": "Click the 'Menu' button to display the menu items."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 68677
+    },
+    {
+      "step": 9,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 59198
+    },
+    {
+      "step": 10,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55548
+    },
+    {
+      "step": 11,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55356
+    },
+    {
+      "step": 12,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 58163
+    },
+    {
+      "step": 13,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 54221
+    },
+    {
+      "step": 14,
+      "url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+      "action": "left_click",
+      "arguments": {
+        "label": 10
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 53875
+    }
+  ],
+  "startedAt": "2025-12-18T18:30:48.000Z",
+  "finishedAt": "2025-12-18T18:45:26.943Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_restaurants_tail--duffystavernlg_1",
+        "group": null
+      }
+    }
+  }
+}

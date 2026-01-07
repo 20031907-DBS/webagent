@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--363",
+  "task": "Delve into the range of women's summer dresses offered in sizes up to 3X, within the price bracket of $30 to $60, and pinpoint those that have garnered the highest user ratings, ensuring they are in stock on Amazon.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=women%27s+summer+dress+size+3X&crid=1SJI2EPXF0W2Q&sprefix=women%27s+summer+dress+size+3x%2Caps%2C92&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 4,
+  "wall_clock_ms": 411055,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"women's summer dress size 3X\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: done status=success"
+  ],
+  "run": {
+    "run_id": "1766007716719-912db84e3f029",
+    "started_at": "2025-12-17T21:41:56.719Z",
+    "finished_at": "2025-12-17T21:48:47.774Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--363",
+          "group": null
+        }
+      }
+    }
+  }
+}

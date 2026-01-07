@@ -1,0 +1,47 @@
+{
+  "task_id": "wv_ESPN--19",
+  "task": "Who has the highest salary in Boston Celtics Roster 2023-24?",
+  "start_url": "https://www.espn.com/",
+  "final_url": "https://www.nba.com/boston/celtics/roster",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 12,
+  "wall_clock_ms": 845103,
+  "action_history": [
+    "Step 1: type text=\"Boston Celtics roster 2023-24 salaries\" press_enter=true delete_existing_text=false",
+    "Step 2: goto url=https://www.bing.com/",
+    "Step 3: type text=\"Boston Celtics roster 2023-24 salaries\" press_enter=true delete_existing_text=false",
+    "Step 4: goto url=https://www.nba.com/boston/celtics/roster",
+    "Step 5: goto url=https://www.nba.com/boston/celtics/roster",
+    "Step 6: visit args={\"url\":\"https://www.nba.com/boston/celtics/roster\"}",
+    "Step 7: scroll deltaY=-8192",
+    "Step 8: scroll deltaY=8192",
+    "Step 9: type text=\"Boston Celtics roster salaries 2023-24\" press_enter=true delete_existing_text=false",
+    "Step 10: scroll deltaY=8192",
+    "Step 11: type text=\"Boston Celtics roster salaries 2023-24 site:nba.com\" press_enter=true delete_existing_text=false",
+    "Step 12: visit args={}"
+  ],
+  "run": {
+    "run_id": "1765969265300-0352cddca5236",
+    "started_at": "2025-12-17T11:01:05.300Z",
+    "finished_at": "2025-12-17T11:15:10.403Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ESPN--19",
+          "group": null
+        }
+      }
+    }
+  }
+}

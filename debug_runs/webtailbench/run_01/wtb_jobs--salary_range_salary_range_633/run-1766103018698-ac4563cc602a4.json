@@ -1,0 +1,312 @@
+{
+  "runId": "1766103018698-ac4563cc602a4",
+  "task": "What is the salary range for the first logistics coordinator job posting in Miami, FL on LinkedIn, if any exist? Does the job require full-time on-site? How many people does it indicate have already applied?",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1533439
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=site%3Alinkedin.com%2Fjobs+%22logistics+coordinator%22+%22Miami%2C+FL%22+&ia=web",
+    "https://www.linkedin.com/jobs/view/logistics-coordinator-at-michael-aaron-staffing-llc-4343569368",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+    "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "site:linkedin.com/jobs \"logistics coordinator\" \"Miami, FL\" ",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 80839
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=site%3Alinkedin.com%2Fjobs+%22logistics+coordinator%22+%22Miami%2C+FL%22+&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 11,
+        "x": 424,
+        "y": 262
+      },
+      "result": "success",
+      "durationMs": 111771
+    },
+    {
+      "step": 3,
+      "url": "https://www.linkedin.com/jobs/view/logistics-coordinator-at-michael-aaron-staffing-llc-4343569368",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true"
+      },
+      "result": "success",
+      "durationMs": 93230
+    },
+    {
+      "step": 4,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 71367
+    },
+    {
+      "step": 5,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 48143
+    },
+    {
+      "step": 6,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": 4032
+      },
+      "result": "success",
+      "durationMs": 52923
+    },
+    {
+      "step": 7,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 73608
+    },
+    {
+      "step": 8,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 56897
+    },
+    {
+      "step": 9,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 55108
+    },
+    {
+      "step": 10,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 56854
+    },
+    {
+      "step": 11,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 55659
+    },
+    {
+      "step": 12,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 56035
+    },
+    {
+      "step": 13,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 49873
+    },
+    {
+      "step": 14,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 52200
+    },
+    {
+      "step": 15,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 52032
+    },
+    {
+      "step": 16,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 55610
+    },
+    {
+      "step": 17,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 55294
+    },
+    {
+      "step": 18,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 56603
+    },
+    {
+      "step": 19,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 57157
+    },
+    {
+      "step": 20,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 57341
+    },
+    {
+      "step": 21,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 56666
+    },
+    {
+      "step": 22,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 57125
+    },
+    {
+      "step": 23,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 55924
+    },
+    {
+      "step": 24,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 56793
+    },
+    {
+      "step": 25,
+      "url": "https://www.linkedin.com/jobs/search/?keywords=Logistics%20Coordinator&location=Miami%2C%20Florida%2C%20United%20States&refresh=true",
+      "action": "scroll",
+      "arguments": {
+        "pixels": -4032
+      },
+      "result": "success",
+      "durationMs": 56580
+    }
+  ],
+  "startedAt": "2025-12-19T00:10:18.698Z",
+  "finishedAt": "2025-12-19T00:35:52.137Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_jobs--salary_range_salary_range_633",
+        "group": null
+      }
+    }
+  }
+}

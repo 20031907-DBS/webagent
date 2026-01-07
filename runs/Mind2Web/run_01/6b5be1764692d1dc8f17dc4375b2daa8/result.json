@@ -1,0 +1,43 @@
+{
+  "task_id": "6b5be1764692d1dc8f17dc4375b2daa8",
+  "task": "Show me historical data for EUR/USD.",
+  "start_url": "https://finance.yahoo.com/",
+  "final_url": "https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_7bc3ee2a-f5cf-439e-862f-deacca0c5981",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 8,
+  "wall_clock_ms": 585771,
+  "action_history": [
+    "Step 1: click x=387 y=674",
+    "Step 2: click x=387 y=674",
+    "Step 3: click x=387 y=674",
+    "Step 4: click x=387 y=674",
+    "Step 5: click x=654 y=629",
+    "Step 6: goto url=https://finance.yahoo.com/historical-data/?symbol=EURUSD=X&interval=1d&frequency=1d&period=20y",
+    "Step 7: goto url=https://finance.yahoo.com/historical-data/?symbol=EURUSD=X&interval=1d&frequency=1d&period=20y",
+    "Step 8: /goto args={\"url\":\"https://www.bing.com/search?q=historic+eur+usd+exchange+rate\"}"
+  ],
+  "run": {
+    "run_id": "1765931510421-2a05f9174d7d6",
+    "started_at": "2025-12-17T00:31:50.421Z",
+    "finished_at": "2025-12-17T00:41:36.192Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "6b5be1764692d1dc8f17dc4375b2daa8",
+          "group": null
+        }
+      }
+    }
+  }
+}

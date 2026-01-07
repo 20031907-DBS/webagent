@@ -1,0 +1,49 @@
+{
+  "task_id": "d9a8689393effeed75ea0866e44e1def",
+  "task": "Find the address and phone of the Office of the Inspector General (OIG).",
+  "start_url": "https://www.justice.gov/",
+  "final_url": "https://www.justice.gov/agencies/chart",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 1284555,
+  "action_history": [
+    "Step 1: click x=906 y=60",
+    "Step 2: click x=906 y=60",
+    "Step 3: click x=906 y=60",
+    "Step 4: click x=298 y=246",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=906 y=60",
+    "Step 9: click x=906 y=60",
+    "Step 10: click x=906 y=60",
+    "Step 11: click x=906 y=60",
+    "Step 12: click x=906 y=60",
+    "Step 13: click x=298 y=246",
+    "Step 14: click label=137"
+  ],
+  "run": {
+    "run_id": "1765954611509-63dda72a11eb1",
+    "started_at": "2025-12-17T06:56:51.509Z",
+    "finished_at": "2025-12-17T07:18:16.064Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "d9a8689393effeed75ea0866e44e1def",
+          "group": null
+        }
+      }
+    }
+  }
+}

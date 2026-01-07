@@ -1,0 +1,36 @@
+{
+  "task_id": "wtb_things_to_do--tripadvisor_plan_a_trip_162",
+  "task": "Plan a road trip itinerary with interesting places to stop between Glacier National Park and Red Lodge, Montana",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://duckduckgo.com/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 1,
+  "wall_clock_ms": 82226,
+  "action_history": [
+    "Step 1: /goto args={\"url\":\"https://www.bing.com/search?q=Glacier+National+Park+to+Red+Lodge+Montana+road+trip+itinerary+routes\"}"
+  ],
+  "run": {
+    "run_id": "1766105322622-9adad5b087c13",
+    "started_at": "2025-12-19T00:48:42.622Z",
+    "finished_at": "2025-12-19T00:50:04.848Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--tripadvisor_plan_a_trip_162",
+          "group": null
+        }
+      }
+    }
+  }
+}

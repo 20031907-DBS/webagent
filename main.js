@@ -225,6 +225,9 @@ async function runAgent() {
   console.log("RUN CONFIG:");
   console.log(JSON.stringify(RUN_CONFIG, null, 2));
 
+  // ---- Run artefacts (written to debug/ and runs/*/result.json) ----
+  // urlHistory: high-level navigation trace (per step URL capture).
+  // executionLog: step-level record of tool calls + outcomes (used for analysis).
   const urlHistory = [];
   const executionLog = [];
   const metrics = {
@@ -238,6 +241,7 @@ async function runAgent() {
   let finalStatus = "failure";
   let stopReason = "unknown";
 
+  // Fixed step budget for comparability across benchmark runs (paper: stopping rules).
   const MAX_STEPS = RUN_CONFIG.agent.maxSteps;
 
   let browser, page;
@@ -249,6 +253,10 @@ async function runAgent() {
     ));
     console.log("[main] Browser launched and navigated to:", startUrl);
 
+    // ---- Deterministic agent loop ----
+    // Per step: (1) state capture (URL + screenshot + clickable list),
+    // (2) model inference (one tool call), (3) controller-side normalization/execution,
+    // (4) logging. Repeats until termination or a stop condition.
     for (let step = 1; step <= MAX_STEPS; step++) {
       stepsTaken = step;
 
@@ -256,7 +264,9 @@ async function runAgent() {
       console.log(`STEP ${step}/${MAX_STEPS}`);
       console.log("=".repeat(80));
 
-      // Phase 1: capture page context
+      // Phase 1 (Perception): capture page context for the model.
+      // screenshotBase64 is a labeled (SoM) viewport screenshot; clickableElements is the
+      // DOM-derived label map used for label->(x,y) grounding at execution time.
       const t0 = Date.now();
       const { url, screenshotBase64, clickableElements } = await getPageContext(
         page,
@@ -285,7 +295,8 @@ async function runAgent() {
       // Save per-step benchmark trajectory screenshot as 0-based index
       await saveTrajectoryScreenshot(screenshotBase64, step - 1);
 
-      // Phase 2: ask LLM for action
+      // Phase 2 (Reasoning): ask the model to emit exactly one next action in the
+      // harness tool-call schema (paper: single tool call per step).
       const t1 = Date.now();
       const llmToolCall = await getNextStepFromLLM({
         task,
@@ -296,7 +307,8 @@ async function runAgent() {
       });
       const llmMs = Date.now() - t1;
 
-      // Phase 3: parse tool call
+      // Phase 3: parse/normalize tool call.
+      // getNextStepFromLLM returns a normalized { name, arguments } object or null.
       const toolCall = llmToolCall;
 
       if (!toolCall || !toolCall.name) {
@@ -307,7 +319,7 @@ async function runAgent() {
         continue;
       }
 
-      // Termination
+      // Termination (agent-declared completion): model emitted a completion tool.
       if (
         toolCall.name === "done" ||
         toolCall.name === "terminate" ||
@@ -327,7 +339,9 @@ async function runAgent() {
         break;
       }
 
-      // Phase 4: execute action
+      // Phase 4 (Execution): controller normalizes and executes the tool call.
+      // Some errors (e.g., label resolution failures) are treated as recoverable:
+      // the loop continues after re-capturing state on the next iteration.
       const t2 = Date.now();
       try {
         await executeAction(page, toolCall, clickableElements);
@@ -364,7 +378,8 @@ async function runAgent() {
           toolCall?.arguments &&
           typeof toolCall.arguments.label !== "undefined";
 
-        // 1) Recoverable grounding
+        // 1) Recoverable grounding errors (label-based click could not be grounded
+        // into a valid coordinate at this step).
         if (
           hadLabel &&
           (msg.includes("LABEL_NOT_FOUND") ||
@@ -390,7 +405,7 @@ async function runAgent() {
           continue;
         }
 
-        // 3) Everything else = fatal for this task
+        // 3) Everything else: treat as non-recoverable action-execution failure.
         stopReason = "action_execution_error";
         break;
       }
@@ -398,6 +413,7 @@ async function runAgent() {
       metrics.steps = step;
     }
 
+    // If the step budget is exhausted without a terminal tool call, classify as max_steps.
     if (finalStatus !== "success" && stopReason === "unknown") {
       stopReason = stepsTaken >= MAX_STEPS ? "max_steps" : stopReason;
     }

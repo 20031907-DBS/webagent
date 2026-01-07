@@ -1,0 +1,52 @@
+{
+  "task_id": "046138801a05ddf56ad94e8672942496",
+  "task": "Find discussions of the community and open one with the most replies on Flightaware.",
+  "start_url": "https://www.flightaware.com/",
+  "final_url": "https://www.flightaware.com/community/threads",
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 18,
+  "wall_clock_ms": 1214795,
+  "action_history": [
+    "Step 1: click x=1137 y=549",
+    "Step 2: goto url=https://flightaware.com/community/threads",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: click x=640 y=553",
+    "Step 5: click x=1119 y=32",
+    "Step 6: goto url=https://www.flightaware.com/community/threads",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=640 y=553",
+    "Step 9: goto url=https://www.flightaware.com/community/threads",
+    "Step 10: scroll deltaY=-491",
+    "Step 11: click x=640 y=553",
+    "Step 12: goto url=https://www.flightaware.com/community/threads",
+    "Step 13: scroll deltaY=-491",
+    "Step 14: scroll deltaY=-491",
+    "Step 15: click x=640 y=553",
+    "Step 16: goto url=https://www.flightaware.com/community/threads",
+    "Step 17: scroll deltaY=-491"
+  ],
+  "run": {
+    "run_id": "1765944574863-535a6bb68ea6c",
+    "started_at": "2025-12-17T04:09:34.863Z",
+    "finished_at": "2025-12-17T04:29:49.658Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "046138801a05ddf56ad94e8672942496",
+          "group": null
+        }
+      }
+    }
+  }
+}

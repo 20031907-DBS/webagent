@@ -1,0 +1,39 @@
+{
+  "task_id": "aa4b5cb7114fcc138ade82b4b9716d24",
+  "task": "Find an editor's choice review with a score of 10 in the boardgame category on ign.",
+  "start_url": "https://www.ign.com/",
+  "final_url": "https://www.ign.com/ie",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 284076,
+  "action_history": [
+    "Step 1: click x=715 y=402",
+    "Step 2: click x=48 y=232",
+    "Step 3: click label=145",
+    "Step 4: click label=145,Reviews"
+  ],
+  "run": {
+    "run_id": "1765954327005-1b51363a19be4",
+    "started_at": "2025-12-17T06:52:07.005Z",
+    "finished_at": "2025-12-17T06:56:51.081Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "aa4b5cb7114fcc138ade82b4b9716d24",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "runId": "1765980982789-b6919f3a38c25",
+  "task": "Find the art gallery that is nearest to Los Angeles Hindu Temple.",
+  "startUrl": "https://www.google.com/maps/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 2,
+  "metrics": {
+    "steps": 1,
+    "successfulSteps": 1,
+    "failedSteps": 1,
+    "totalDurationMs": 179265
+  },
+  "urlHistory": [
+    "https://consent.google.com/m?continue=https://www.google.com/maps/&gl=IE&m=0&pc=m&uxe=eomtm&cm=2&hl=en&src=1",
+    "https://www.google.com/maps/@53.346304,-6.2816256,11z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.google.com/m?continue=https://www.google.com/maps/&gl=IE&m=0&pc=m&uxe=eomtm&cm=2&hl=en&src=1",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Accept all cookies to dismiss the banner and proceed",
+        "x": 745,
+        "y": 503
+      },
+      "result": "success",
+      "durationMs": 73021
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/maps/@53.346304,-6.2816256,11z?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "action": "left_click",
+      "arguments": {
+        "label": 106
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 104820
+    }
+  ],
+  "startedAt": "2025-12-17T14:16:22.789Z",
+  "finishedAt": "2025-12-17T14:19:22.054Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Google Map--9",
+        "group": null
+      }
+    }
+  }
+}

@@ -5,9 +5,9 @@
   "license": "ISC",
   "author": "Viman",
   "type": "commonjs",
-  "main": "src/main.js",
+  "main": "main.js",
   "scripts": {
-    "start": "node src/main.js"
+    "start": "node main.js"
   },
   "dependencies": {
     "dotenv": "^17.2.3",

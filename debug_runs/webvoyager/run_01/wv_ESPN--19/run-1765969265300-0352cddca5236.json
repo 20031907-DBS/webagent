@@ -1,0 +1,184 @@
+{
+  "runId": "1765969265300-0352cddca5236",
+  "task": "Who has the highest salary in Boston Celtics Roster 2023-24?",
+  "startUrl": "https://www.espn.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 12,
+  "metrics": {
+    "steps": 11,
+    "successfulSteps": 11,
+    "failedSteps": 1,
+    "totalDurationMs": 845103
+  },
+  "urlHistory": [
+    "https://www.espn.com/",
+    "https://www.espn.com/",
+    "https://www.bing.com/",
+    "https://www.bing.com/search?q=Boston+Celtics+roster+2023-24+salaries&form=QBLH&rdr=1&rdrig=234FD4C5EF344D74A86C08D2BCF4D625",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster",
+    "https://www.nba.com/boston/celtics/roster"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.espn.com/",
+      "action": "type",
+      "arguments": {
+        "label": 157,
+        "text": "Boston Celtics roster 2023-24 salaries",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 83315
+    },
+    {
+      "step": 2,
+      "url": "https://www.espn.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.bing.com/"
+      },
+      "result": "success",
+      "durationMs": 54364
+    },
+    {
+      "step": 3,
+      "url": "https://www.bing.com/",
+      "action": "type",
+      "arguments": {
+        "label": 13,
+        "text": "Boston Celtics roster 2023-24 salaries",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 105210
+    },
+    {
+      "step": 4,
+      "url": "https://www.bing.com/search?q=Boston+Celtics+roster+2023-24+salaries&form=QBLH&rdr=1&rdrig=234FD4C5EF344D74A86C08D2BCF4D625",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.nba.com/boston/celtics/roster"
+      },
+      "result": "success",
+      "durationMs": 93374
+    },
+    {
+      "step": 5,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.nba.com/boston/celtics/roster"
+      },
+      "result": "success",
+      "durationMs": 61621
+    },
+    {
+      "step": 6,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "visit",
+      "arguments": {
+        "url": "https://www.nba.com/boston/celtics/roster"
+      },
+      "result": "success",
+      "durationMs": 51581
+    },
+    {
+      "step": 7,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -8192
+      },
+      "result": "success",
+      "durationMs": 43291
+    },
+    {
+      "step": 8,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8192
+      },
+      "result": "success",
+      "durationMs": 52982
+    },
+    {
+      "step": 9,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Boston Celtics roster salaries 2023-24",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 85638
+    },
+    {
+      "step": 10,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 8192
+      },
+      "result": "success",
+      "durationMs": 57873
+    },
+    {
+      "step": 11,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Boston Celtics roster salaries 2023-24 site:nba.com",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 85457
+    },
+    {
+      "step": 12,
+      "url": "https://www.nba.com/boston/celtics/roster",
+      "action": "visit",
+      "arguments": {},
+      "result": "failure",
+      "error": "[goto] GOTO_WITHOUT_URL",
+      "durationMs": 69124
+    }
+  ],
+  "startedAt": "2025-12-17T11:01:05.300Z",
+  "finishedAt": "2025-12-17T11:15:10.403Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_ESPN--19",
+        "group": null
+      }
+    }
+  }
+}

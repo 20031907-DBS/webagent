@@ -1,0 +1,39 @@
+{
+  "task_id": "ds_Amazon--49",
+  "task": "Find a smartwatch that is compatible with an iPhone in amazon",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=smartwatch+compatible+with+iPhone&crid=13KZ0IHRB5KH1&sprefix=smartwatch+compatible+with+iphone%2Caps%2C63&ref=nb_sb_noss_1",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 4,
+  "wall_clock_ms": 421937,
+  "action_history": [
+    "Step 1: click x=625 y=30",
+    "Step 2: type text=\"smartwatch compatible with iPhone\" press_enter=true delete_existing_text=false",
+    "Step 3: scroll deltaY=0",
+    "Step 4: click label=312,408"
+  ],
+  "run": {
+    "run_id": "1765990752024-be4864c9bcaca",
+    "started_at": "2025-12-17T16:59:12.024Z",
+    "finished_at": "2025-12-17T17:06:13.961Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--49",
+          "group": null
+        }
+      }
+    }
+  }
+}

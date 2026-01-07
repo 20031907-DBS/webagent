@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_Cambridge Dictionary--8",
+  "task": "Find three different meanings of \"dog\" in Cambridge Dictionary.",
+  "start_url": "https://dictionary.cambridge.org/",
+  "final_url": "https://dictionary.cambridge.org/dictionary/english/dog",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1357127,
+  "action_history": [
+    "Step 1: type text=\"dog\" press_enter=true delete_existing_text=true",
+    "Step 2: scroll deltaY=-491",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: click x=643 y=316",
+    "Step 6: scroll deltaY=491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: scroll deltaY=-491",
+    "Step 9: scroll deltaY=491",
+    "Step 10: scroll deltaY=-491",
+    "Step 11: scroll deltaY=-491",
+    "Step 12: scroll deltaY=491",
+    "Step 13: scroll deltaY=-491",
+    "Step 14: scroll deltaY=491",
+    "Step 15: scroll deltaY=-491",
+    "Step 16: scroll deltaY=491",
+    "Step 17: scroll deltaY=-491",
+    "Step 18: scroll deltaY=-491",
+    "Step 19: scroll deltaY=491",
+    "Step 20: scroll deltaY=-491",
+    "Step 21: scroll deltaY=491",
+    "Step 22: scroll deltaY=491",
+    "Step 23: scroll deltaY=491",
+    "Step 24: scroll deltaY=-491",
+    "Step 25: scroll deltaY=-491"
+  ],
+  "run": {
+    "run_id": "1765974750078-6631c16988799",
+    "started_at": "2025-12-17T12:32:30.078Z",
+    "finished_at": "2025-12-17T12:55:07.205Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_Cambridge Dictionary--8",
+          "group": null
+        }
+      }
+    }
+  }
+}

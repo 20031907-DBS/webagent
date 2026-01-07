@@ -1,0 +1,37 @@
+{
+  "task_id": "ds_Amazon--355",
+  "task": "Find a pair of Black Nike Air Max 270 running shoes in size 10, specifically the model with a minimum user rating of 4.5 stars and priced between $120 and $150.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 2,
+  "wall_clock_ms": 152066,
+  "action_history": [
+    "Step 1: click label=142",
+    "Step 2: press args={\"label\":1,\"reason\":\"Accept cookies to remove the banner\"}"
+  ],
+  "run": {
+    "run_id": "1766007563637-b242cc7a72bfb",
+    "started_at": "2025-12-17T21:39:23.637Z",
+    "finished_at": "2025-12-17T21:41:55.703Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--355",
+          "group": null
+        }
+      }
+    }
+  }
+}

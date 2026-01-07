@@ -1,0 +1,217 @@
+{
+  "runId": "1766072831950-2fb0cc8836d63",
+  "task": "Find a vegetarian item on the menu for Kafe Neo in Bainbridge",
+  "startUrl": "https://duckduckgo.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 14,
+  "metrics": {
+    "steps": 13,
+    "successfulSteps": 13,
+    "failedSteps": 1,
+    "totalDurationMs": 1149778
+  },
+  "urlHistory": [
+    "https://duckduckgo.com/",
+    "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Kafe+Neo+Bainbridge+menu&ia=web",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/#",
+    "https://thekafeneo.com/menu/#",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/",
+    "https://thekafeneo.com/menu/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://duckduckgo.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Kafe Neo Bainbridge menu",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 147829
+    },
+    {
+      "step": 2,
+      "url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=Kafe+Neo+Bainbridge+menu&ia=web",
+      "action": "click",
+      "arguments": {
+        "label": 11,
+        "reason": "Open Kafé Neo official site menu page",
+        "x": 242,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 106830
+    },
+    {
+      "step": 3,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 66744
+    },
+    {
+      "step": 4,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 42542
+    },
+    {
+      "step": 5,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Click MENU link to navigate to menu page",
+        "x": 389,
+        "y": 118
+      },
+      "result": "success",
+      "durationMs": 54263
+    },
+    {
+      "step": 6,
+      "url": "https://thekafeneo.com/menu/#",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 80624
+    },
+    {
+      "step": 7,
+      "url": "https://thekafeneo.com/menu/#",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Click MAIN MENU to access full menu list for finding vegetarian item",
+        "x": 452,
+        "y": 154
+      },
+      "result": "success",
+      "durationMs": 59136
+    },
+    {
+      "step": 8,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 81139
+    },
+    {
+      "step": 9,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 60344
+    },
+    {
+      "step": 10,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 107325
+    },
+    {
+      "step": 11,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 819
+      },
+      "result": "success",
+      "durationMs": 78704
+    },
+    {
+      "step": 12,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "click",
+      "arguments": {
+        "label": 17,
+        "reason": "Open the Burritos category to inspect its menu items for a vegetarian option.",
+        "x": 319,
+        "y": 173
+      },
+      "result": "success",
+      "durationMs": 120115
+    },
+    {
+      "step": 13,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -819
+      },
+      "result": "success",
+      "durationMs": 55179
+    },
+    {
+      "step": 14,
+      "url": "https://thekafeneo.com/menu/",
+      "action": "left_click",
+      "arguments": {
+        "label": 17,
+        "reason": "Open the Burritos category page to inspect its menu items for a vegetarian option."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 85579
+    }
+  ],
+  "startedAt": "2025-12-18T15:47:11.950Z",
+  "finishedAt": "2025-12-18T16:06:21.728Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": false,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wtb_restaurants_tail--thekafeneo_1",
+        "group": null
+      }
+    }
+  }
+}

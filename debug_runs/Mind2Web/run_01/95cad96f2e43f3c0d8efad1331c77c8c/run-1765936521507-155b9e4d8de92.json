@@ -1,0 +1,316 @@
+{
+  "runId": "1765936521507-155b9e4d8de92",
+  "task": "View the list of the Most Popular TV on rotten tomatoes.",
+  "startUrl": "https://www.rottentomatoes.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 22,
+  "metrics": {
+    "steps": 21,
+    "successfulSteps": 20,
+    "failedSteps": 2,
+    "totalDurationMs": 1747819
+  },
+  "urlHistory": [
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/",
+    "https://www.rottentomatoes.com/tv/fallout/s02",
+    "https://www.rottentomatoes.com/tv/fallout/s02"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "click",
+      "arguments": {
+        "label": 2,
+        "reason": "Accept cookies to dismiss banner and enable navigation",
+        "x": 1137,
+        "y": 405
+      },
+      "result": "success",
+      "durationMs": 63967
+    },
+    {
+      "step": 2,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 75599
+    },
+    {
+      "step": 3,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 66577
+    },
+    {
+      "step": 4,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 74628
+    },
+    {
+      "step": 5,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "click",
+      "arguments": {
+        "label": 10,
+        "reason": "Click 'Open aRTi' to reach the main Rotten Tomatoes page where navigation to Popular TV should be possible.",
+        "x": 729,
+        "y": 167
+      },
+      "result": "success",
+      "durationMs": 103883
+    },
+    {
+      "step": 6,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 69589
+    },
+    {
+      "step": 7,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491,
+        "reason": "Scroll further down to look for 'Most Popular TV' section or navigation link."
+      },
+      "result": "success",
+      "durationMs": 68098
+    },
+    {
+      "step": 8,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "visit",
+      "arguments": {
+        "url": "https://www.rottentomatoes.com/"
+      },
+      "result": "success",
+      "durationMs": 75163
+    },
+    {
+      "step": 9,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 58751
+    },
+    {
+      "step": 10,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "click",
+      "arguments": {
+        "label": 10,
+        "reason": "Click the navigation button to reach the main Rotten Tomatoes site for easier access to 'Most Popular TV'."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 83466
+    },
+    {
+      "step": 11,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          2
+        ],
+        "reason": "Click 'I Accept' on the cookie notice to close it and proceed.",
+        "x": 1137,
+        "y": 405
+      },
+      "result": "success",
+      "durationMs": 66550
+    },
+    {
+      "step": 12,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491,
+        "reason": "Scroll up towards the top of the page to reveal the main navigation bar."
+      },
+      "result": "success",
+      "durationMs": 109618
+    },
+    {
+      "step": 13,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 92931
+    },
+    {
+      "step": 14,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 87965
+    },
+    {
+      "step": 15,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 92999
+    },
+    {
+      "step": 16,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 94485
+    },
+    {
+      "step": 17,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 90595
+    },
+    {
+      "step": 18,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 3,
+        "x": 195,
+        "y": 297
+      },
+      "result": "success",
+      "durationMs": 79497
+    },
+    {
+      "step": 19,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 63828
+    },
+    {
+      "step": 20,
+      "url": "https://www.rottentomatoes.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 1,
+        "reason": "Open the TV show's details page for accessing its Most Popular list on Rotten Tomatoes.",
+        "x": 1047,
+        "y": 115
+      },
+      "result": "success",
+      "durationMs": 71723
+    },
+    {
+      "step": 21,
+      "url": "https://www.rottentomatoes.com/tv/fallout/s02",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 76183
+    },
+    {
+      "step": 22,
+      "url": "https://www.rottentomatoes.com/tv/fallout/s02",
+      "action": "left_click",
+      "arguments": {
+        "label": 10,
+        "reason": "Navigate to the TV category page to find the Most Popular TV list."
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 80051
+    }
+  ],
+  "startedAt": "2025-12-17T01:55:21.507Z",
+  "finishedAt": "2025-12-17T02:24:29.326Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "95cad96f2e43f3c0d8efad1331c77c8c",
+        "group": null
+      }
+    }
+  }
+}

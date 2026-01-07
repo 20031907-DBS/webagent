@@ -1,0 +1,40 @@
+{
+  "task_id": "ds_Amazon--64",
+  "task": "Discover a captivating novel on Amazon priced under $15 that has received at least 100 customer reviews with an average rating of 4 stars or higher.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=book+price+less+than+15+dollars+at+least+100+reviews+4+stars&crid=3U90XSEI7XYBX&sprefix=book+price+less+than+15+dollars+at+least+100+reviews+4+star%2Caps%2C76&ref=nb_sb_noss",
+  "status": "success",
+  "stop_reason": "terminate",
+  "steps": 5,
+  "wall_clock_ms": 593786,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"book price less than 15 dollars at least 100 reviews 4 stars\" press_enter=true delete_existing_text=true",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=-846",
+    "Step 5: done status="
+  ],
+  "run": {
+    "run_id": "1766005750991-f88c8d95d5db4",
+    "started_at": "2025-12-17T21:09:10.991Z",
+    "finished_at": "2025-12-17T21:19:04.777Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--64",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "82eb3bfedd78456a0230b389f4e7a938",
+  "task": "Open the XRP yearly chart.",
+  "start_url": "https://coinmarketcap.com/",
+  "final_url": "https://coinmarketcap.com/currencies/xrp/",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1893346,
+  "action_history": [
+    "Step 1: click x=1137 y=518",
+    "Step 2: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 3: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 4: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 5: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 6: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 7: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 8: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 9: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 10: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 11: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 12: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 13: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 14: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 15: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 16: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 17: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 18: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 19: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 20: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 21: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 22: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 23: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 24: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/",
+    "Step 25: goto url=https://coinmarketcap.com/currencies/xrp/chart/yearly/"
+  ],
+  "run": {
+    "run_id": "1765934627596-ec73efab98e6b",
+    "started_at": "2025-12-17T01:23:47.596Z",
+    "finished_at": "2025-12-17T01:55:20.942Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "82eb3bfedd78456a0230b389f4e7a938",
+          "group": null
+        }
+      }
+    }
+  }
+}

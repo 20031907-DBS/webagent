@@ -1,0 +1,60 @@
+{
+  "task_id": "ds_Amazon--11",
+  "task": "Find a stainless steel kitchen sink with double bowls on Amazon. Sort the results and find the cheapest one with FREE delivery.",
+  "start_url": "https://www.amazon.ie/",
+  "final_url": "https://www.amazon.ie/s?k=stainless+steel+double+bowl+kitchen+sink&rh=p_n_free_shipping_eligible%3A94791370031&s=price-asc-rank&dc&ds=v1%3AGUP0gewghd7rseUFcA%2BzoJT9d%2B4b8Vg8MF%2B34wg2%2Fhc&crid=8I09MF5ICV26&qid=1766003383&rnid=94791345031&sprefix=stainless+steel+double+bowl+kitchen+sink%2Caps%2C77&ref=sr_nr_p_n_free_shipping_eligible_1",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2477070,
+  "action_history": [
+    "Step 1: click x=98 y=673",
+    "Step 2: type text=\"stainless steel double bowl kitchen sink\" press_enter=false delete_existing_text=true",
+    "Step 3: click x=903 y=31",
+    "Step 4: click x=1197 y=120",
+    "Step 5: click x=1197 y=120",
+    "Step 6: scroll deltaY=-1024",
+    "Step 7: scroll deltaY=-1024",
+    "Step 8: scroll deltaY=-1024",
+    "Step 9: scroll deltaY=-1024",
+    "Step 10: scroll deltaY=-1024",
+    "Step 11: click x=135 y=224",
+    "Step 12: scroll deltaY=-1024",
+    "Step 13: scroll deltaY=-1024",
+    "Step 14: scroll deltaY=-1024",
+    "Step 15: scroll deltaY=-1024",
+    "Step 16: click x=392 y=496",
+    "Step 17: history_back args={}",
+    "Step 18: scroll deltaY=-1024",
+    "Step 19: scroll deltaY=-1024",
+    "Step 20: scroll deltaY=-1024",
+    "Step 21: scroll deltaY=-1024",
+    "Step 22: scroll deltaY=-1024",
+    "Step 23: scroll deltaY=-1024",
+    "Step 24: click x=1174 y=120",
+    "Step 25: scroll deltaY=-1024"
+  ],
+  "run": {
+    "run_id": "1766002765980-ff8389ad4b192",
+    "started_at": "2025-12-17T20:19:25.980Z",
+    "finished_at": "2025-12-17T21:00:43.050Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "ds_Amazon--11",
+          "group": null
+        }
+      }
+    }
+  }
+}

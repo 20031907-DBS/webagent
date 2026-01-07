@@ -1,0 +1,141 @@
+{
+  "runId": "1765930772480-bb9baadee7597",
+  "task": "Browse the first top news of Microsoft stock on Google Finance.",
+  "startUrl": "https://www.google.com/finance/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 8,
+  "metrics": {
+    "steps": 7,
+    "successfulSteps": 7,
+    "failedSteps": 1,
+    "totalDurationMs": 737543
+  },
+  "urlHistory": [
+    "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.bing.com/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/quote/MSFT:NASDAQ"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Reject all cookies to proceed",
+        "x": 542,
+        "y": 503
+      },
+      "result": "success",
+      "durationMs": 61088
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "Microsoft",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 141370
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "Microsoft",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 51181
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/finance/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.bing.com/"
+      },
+      "result": "success",
+      "durationMs": 47284
+    },
+    {
+      "step": 5,
+      "url": "https://www.bing.com/",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.google.com/finance"
+      },
+      "result": "success",
+      "durationMs": 81859
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/finance/",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "x": 667,
+        "y": 212
+      },
+      "result": "success",
+      "durationMs": 129683
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 5,
+        "text": "Microsoft",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 111325
+    },
+    {
+      "step": 8,
+      "url": "https://www.google.com/finance/quote/MSFT:NASDAQ",
+      "action": "left_click",
+      "arguments": {
+        "label": 105
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 113099
+    }
+  ],
+  "startedAt": "2025-12-17T00:19:32.480Z",
+  "finishedAt": "2025-12-17T00:31:50.023Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "29b7372d5a3884a2ba831af2d117af3c",
+        "group": null
+      }
+    }
+  }
+}

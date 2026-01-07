@@ -1,0 +1,342 @@
+{
+  "runId": "1765974750078-6631c16988799",
+  "task": "Find three different meanings of \"dog\" in Cambridge Dictionary.",
+  "startUrl": "https://dictionary.cambridge.org/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1357127
+  },
+  "urlHistory": [
+    "https://dictionary.cambridge.org/",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog",
+    "https://dictionary.cambridge.org/dictionary/english/dog"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://dictionary.cambridge.org/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "dog",
+        "press_enter": true,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 67463
+    },
+    {
+      "step": 2,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55414
+    },
+    {
+      "step": 3,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 44993
+    },
+    {
+      "step": 4,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 49919
+    },
+    {
+      "step": 5,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "click",
+      "arguments": {
+        "label": 1,
+        "reason": "Click the 'dog' link to open its dictionary entry page.",
+        "x": 643,
+        "y": 316
+      },
+      "result": "success",
+      "durationMs": 57445
+    },
+    {
+      "step": 6,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 39749
+    },
+    {
+      "step": 7,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 43776
+    },
+    {
+      "step": 8,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 56463
+    },
+    {
+      "step": 9,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 70956
+    },
+    {
+      "step": 10,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 54209
+    },
+    {
+      "step": 11,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 54387
+    },
+    {
+      "step": 12,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 53920
+    },
+    {
+      "step": 13,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 60148
+    },
+    {
+      "step": 14,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 52702
+    },
+    {
+      "step": 15,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55334
+    },
+    {
+      "step": 16,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 53394
+    },
+    {
+      "step": 17,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55098
+    },
+    {
+      "step": 18,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55148
+    },
+    {
+      "step": 19,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 53440
+    },
+    {
+      "step": 20,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 53224
+    },
+    {
+      "step": 21,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 53398
+    },
+    {
+      "step": 22,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 52393
+    },
+    {
+      "step": 23,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 53573
+    },
+    {
+      "step": 24,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 55166
+    },
+    {
+      "step": 25,
+      "url": "https://dictionary.cambridge.org/dictionary/english/dog",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 52707
+    }
+  ],
+  "startedAt": "2025-12-17T12:32:30.078Z",
+  "finishedAt": "2025-12-17T12:55:07.205Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Cambridge Dictionary--8",
+        "group": null
+      }
+    }
+  }
+}

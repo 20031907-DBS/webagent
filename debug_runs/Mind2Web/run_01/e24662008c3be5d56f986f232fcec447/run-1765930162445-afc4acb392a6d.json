@@ -1,0 +1,157 @@
+{
+  "runId": "1765930162445-afc4acb392a6d",
+  "task": "Find the stock price for WWE over the last month.",
+  "startUrl": "https://www.google.com/finance/",
+  "finalStatus": "success",
+  "stopReason": "terminate",
+  "stepsTaken": 9,
+  "metrics": {
+    "steps": 8,
+    "successfulSteps": 9,
+    "failedSteps": 0,
+    "totalDurationMs": 609664
+  },
+  "urlHistory": [
+    "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/",
+    "https://www.google.com/finance/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://consent.google.com/m?continue=https://www.google.com/finance/&gl=IE&m=0&pc=fgc&cm=2&hl=en-US&src=1",
+      "action": "click",
+      "arguments": {
+        "label": 3,
+        "reason": "Reject all cookies to proceed",
+        "x": 542,
+        "y": 503
+      },
+      "result": "success",
+      "durationMs": 61563
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "WWE",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 133127
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/finance/",
+      "action": "key",
+      "arguments": {
+        "key": "Enter"
+      },
+      "result": "success",
+      "durationMs": 50172
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "WWE",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 50915
+    },
+    {
+      "step": 5,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "WWE",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 46369
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "WWE",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 46785
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/finance/",
+      "action": "type",
+      "arguments": {
+        "label": 4,
+        "text": "WWE",
+        "press_enter": false,
+        "delete_existing_text": true
+      },
+      "result": "success",
+      "durationMs": 50115
+    },
+    {
+      "step": 8,
+      "url": "https://www.google.com/finance/",
+      "action": "click",
+      "arguments": {
+        "label": 4,
+        "x": 667,
+        "y": 212
+      },
+      "result": "success",
+      "durationMs": 53747
+    },
+    {
+      "step": 9,
+      "url": "https://www.google.com/finance/",
+      "action": "terminate",
+      "arguments": {
+        "reason": "Navigated to WWE stock quote page."
+      },
+      "result": "success",
+      "durationMs": 116138
+    }
+  ],
+  "startedAt": "2025-12-17T00:09:22.445Z",
+  "finishedAt": "2025-12-17T00:19:32.109Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "e24662008c3be5d56f986f232fcec447",
+        "group": null
+      }
+    }
+  }
+}

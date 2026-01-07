@@ -1,0 +1,60 @@
+{
+  "task_id": "c698ff3fc0f6cbce39947c597ab5749b",
+  "task": "Browse the page with event planning tips on Eventbrite.",
+  "start_url": "https://www.eventbrite.com/",
+  "final_url": "https://www.eventbrite.com/blog/ireland",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 2241543,
+  "action_history": [
+    "Step 1: click x=676 y=30",
+    "Step 2: scroll deltaY=-491",
+    "Step 3: scroll deltaY=-491",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: scroll deltaY=-491",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click x=43 y=133",
+    "Step 9: click x=1056 y=593",
+    "Step 10: click x=43 y=133",
+    "Step 11: click x=79 y=30",
+    "Step 12: click x=79 y=30",
+    "Step 13: click x=79 y=30",
+    "Step 14: click x=676 y=30",
+    "Step 15: click x=79 y=30",
+    "Step 16: goto url=https://www.eventbrite.com",
+    "Step 17: scroll deltaY=-491",
+    "Step 18: click x=676 y=30",
+    "Step 19: goto url=https://www.eventbrite.com/blog/ireland",
+    "Step 20: scroll deltaY=-491",
+    "Step 21: scroll deltaY=-491",
+    "Step 22: click x=382 y=30",
+    "Step 23: click x=382 y=30",
+    "Step 24: scroll deltaY=-491",
+    "Step 25: click x=382 y=30"
+  ],
+  "run": {
+    "run_id": "1765939983475-95cbc70375e88",
+    "started_at": "2025-12-17T02:53:03.475Z",
+    "finished_at": "2025-12-17T03:30:25.018Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "c698ff3fc0f6cbce39947c597ab5749b",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_id": "wtb_things_to_do--eventbrite_tickets_book_71",
+  "task": "what are the next three events happening at miami beach convention center",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.miamibeachconvention.com/events",
+  "status": "failure",
+  "stop_reason": "fatal_error",
+  "steps": 14,
+  "wall_clock_ms": 1046072,
+  "action_history": [
+    "Step 1: type text=\"Miami Beach Convention Center events calendar\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=424 y=219",
+    "Step 3: click x=1095 y=604",
+    "Step 4: scroll deltaY=0",
+    "Step 5: scroll deltaY=0",
+    "Step 6: scroll deltaY=-846",
+    "Step 7: scroll deltaY=-846",
+    "Step 8: scroll deltaY=846",
+    "Step 9: click x=385 y=642",
+    "Step 10: scroll deltaY=-846",
+    "Step 11: scroll deltaY=-846",
+    "Step 12: click x=1196 y=55",
+    "Step 13: scroll deltaY=-846"
+  ],
+  "run": {
+    "run_id": "1766073982633-f988ca4608477",
+    "started_at": "2025-12-18T16:06:22.633Z",
+    "finished_at": "2025-12-18T16:23:48.705Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--eventbrite_tickets_book_71",
+          "group": null
+        }
+      }
+    }
+  }
+}

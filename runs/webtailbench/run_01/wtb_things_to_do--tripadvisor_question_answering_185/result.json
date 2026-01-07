@@ -1,0 +1,60 @@
+{
+  "task_id": "wtb_things_to_do--tripadvisor_question_answering_185",
+  "task": "Write a review on tripadvisor giving the NCL excursion to Volcano Winery on the Island of Hawaii a 4 start review",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.tripadvisor.com/ShowUserReviews-g60607-d131527-r994488673-Volcano_Winery-Volcano_Island_of_Hawaii_Hawaii.html",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1618796,
+  "action_history": [
+    "Step 1: type text=\"Volcano Winery NCL TripAdvisor\" press_enter=true delete_existing_text=false",
+    "Step 2: click x=373 y=606",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=0",
+    "Step 5: scroll deltaY=0",
+    "Step 6: scroll deltaY=0",
+    "Step 7: scroll deltaY=0",
+    "Step 8: scroll deltaY=0",
+    "Step 9: scroll deltaY=0",
+    "Step 10: scroll deltaY=0",
+    "Step 11: scroll deltaY=0",
+    "Step 12: scroll deltaY=0",
+    "Step 13: scroll deltaY=0",
+    "Step 14: scroll deltaY=0",
+    "Step 15: scroll deltaY=0",
+    "Step 16: scroll deltaY=0",
+    "Step 17: scroll deltaY=0",
+    "Step 18: scroll deltaY=0",
+    "Step 19: scroll deltaY=0",
+    "Step 20: scroll deltaY=0",
+    "Step 21: scroll deltaY=0",
+    "Step 22: scroll deltaY=0",
+    "Step 23: scroll deltaY=0",
+    "Step 24: scroll deltaY=0",
+    "Step 25: scroll deltaY=0"
+  ],
+  "run": {
+    "run_id": "1766085537928-ad1bacc55659a",
+    "started_at": "2025-12-18T19:18:57.928Z",
+    "finished_at": "2025-12-18T19:45:56.724Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--tripadvisor_question_answering_185",
+          "group": null
+        }
+      }
+    }
+  }
+}

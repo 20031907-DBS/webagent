@@ -1,0 +1,42 @@
+{
+  "task_id": "wtb_things_to_do--hipcamp_find_90",
+  "task": "Locate the available campgrounds near Little Bighorn Battlefield National Monument in Montana and provide details about the amenities they offer.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=campgrounds+near+Little+Bighorn+Battlefield+National+Monument+Montana+amenities&ia=web",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 7,
+  "wall_clock_ms": 768075,
+  "action_history": [
+    "Step 1: type text=\"campgrounds near Little Bighorn Battlefield National Monument Montana amenities\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=444 y=185",
+    "Step 3: scroll deltaY=0",
+    "Step 4: click x=316 y=201",
+    "Step 5: history args={\"reason\":\"Go back to the search results list\"}",
+    "Step 6: history args={\"reason\":\"Go back to the search results list\"}",
+    "Step 7: visit args={\"label\":165,\"reason\":\"Open Medicine Tail Coulee Campground details for amenities info\"}"
+  ],
+  "run": {
+    "run_id": "1766104553339-f0c2bfe0c233d",
+    "started_at": "2025-12-19T00:35:53.339Z",
+    "finished_at": "2025-12-19T00:48:41.414Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_things_to_do--hipcamp_find_90",
+          "group": null
+        }
+      }
+    }
+  }
+}

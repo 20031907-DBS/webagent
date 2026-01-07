@@ -1,0 +1,64 @@
+{
+  "runId": "1765966635686-58aade6478a3c",
+  "task": "How many articles on ArXiv with 'SimCSE' in the title?",
+  "startUrl": "https://arxiv.org/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 2,
+  "metrics": {
+    "steps": 1,
+    "successfulSteps": 1,
+    "failedSteps": 1,
+    "totalDurationMs": 273929
+  },
+  "urlHistory": [
+    "https://arxiv.org/",
+    "https://arxiv.org/list/physics.bio-ph/recent"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://arxiv.org/",
+      "action": "click",
+      "arguments": {
+        "label": 46,
+        "reason": "Open the Advanced Search page for detailed filtering by keyword/title",
+        "x": 944,
+        "y": 662
+      },
+      "result": "success",
+      "durationMs": 178148
+    },
+    {
+      "step": 2,
+      "url": "https://arxiv.org/list/physics.bio-ph/recent",
+      "action": "left_click",
+      "arguments": {
+        "label": 18
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 95086
+    }
+  ],
+  "startedAt": "2025-12-17T10:17:15.686Z",
+  "finishedAt": "2025-12-17T10:21:49.615Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_ArXiv--13",
+        "group": null
+      }
+    }
+  }
+}

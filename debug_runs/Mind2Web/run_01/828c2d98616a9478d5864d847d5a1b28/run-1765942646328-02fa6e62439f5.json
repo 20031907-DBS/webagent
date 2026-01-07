@@ -1,0 +1,350 @@
+{
+  "runId": "1765942646328-02fa6e62439f5",
+  "task": "Browse the list of Civil Division forms.",
+  "startUrl": "https://www.justice.gov/",
+  "finalStatus": "failure",
+  "stopReason": "max_steps",
+  "stepsTaken": 25,
+  "metrics": {
+    "steps": 25,
+    "successfulSteps": 25,
+    "failedSteps": 0,
+    "totalDurationMs": 1928143
+  },
+  "urlHistory": [
+    "https://www.justice.gov/",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+    "https://www.justice.gov/",
+    "https://www.justice.gov/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.justice.gov/",
+      "action": "type",
+      "arguments": {
+        "label": 10,
+        "text": "Civil Division forms",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 86977
+    },
+    {
+      "step": 2,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "scroll",
+      "arguments": {},
+      "result": "success",
+      "durationMs": 77644
+    },
+    {
+      "step": 3,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 58774
+    },
+    {
+      "step": 4,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 81632
+    },
+    {
+      "step": 5,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "click",
+      "arguments": {
+        "label": 16,
+        "reason": "Run the search for Civil Division forms by clicking the Search a DOJ site button",
+        "x": 733,
+        "y": 326
+      },
+      "result": "success",
+      "durationMs": 102309
+    },
+    {
+      "step": 6,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 100984
+    },
+    {
+      "step": 7,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 40561
+    },
+    {
+      "step": 8,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "left_click",
+      "arguments": {
+        "label": 10,
+        "reason": "Open the Civil Division forms page",
+        "x": 616,
+        "y": 257
+      },
+      "result": "success",
+      "durationMs": 62705
+    },
+    {
+      "step": 9,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "reason": "Open the Civil Division forms page",
+        "x": 616,
+        "y": 257
+      },
+      "result": "success",
+      "durationMs": 98558
+    },
+    {
+      "step": 10,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "reason": "Open the Civil Division forms page",
+        "x": 616,
+        "y": 257
+      },
+      "result": "success",
+      "durationMs": 65628
+    },
+    {
+      "step": 11,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "reason": "Open the Civil Division forms page from search results",
+        "x": 616,
+        "y": 257
+      },
+      "result": "success",
+      "durationMs": 72487
+    },
+    {
+      "step": 12,
+      "url": "https://search.justice.gov/search?utf8=%E2%9C%93&affiliate=justice&query=Civil+Division+forms",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms"
+      },
+      "result": "success",
+      "durationMs": 74611
+    },
+    {
+      "step": 13,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms"
+      },
+      "result": "success",
+      "durationMs": 103593
+    },
+    {
+      "step": 14,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "goto",
+      "arguments": {
+        "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms"
+      },
+      "result": "success",
+      "durationMs": 67442
+    },
+    {
+      "step": 15,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 69547
+    },
+    {
+      "step": 16,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "left_click",
+      "arguments": {
+        "label": 4,
+        "reason": "Click Resources to look for Civil Division forms section",
+        "x": 500,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 71233
+    },
+    {
+      "step": 17,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 92582
+    },
+    {
+      "step": 18,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 52470
+    },
+    {
+      "step": 19,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 59818
+    },
+    {
+      "step": 20,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "click",
+      "arguments": {
+        "label": 6,
+        "reason": "Click Resources to access potential Civil Division forms section",
+        "x": 500,
+        "y": 185
+      },
+      "result": "success",
+      "durationMs": 70064
+    },
+    {
+      "step": 21,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 81132
+    },
+    {
+      "step": 22,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 73948
+    },
+    {
+      "step": 23,
+      "url": "https://www.justice.gov/criminal-civil-rights/enforcement/forms",
+      "action": "click",
+      "arguments": {
+        "label": 6,
+        "reason": "Click Resources to access potential Civil Division forms section",
+        "x": 236,
+        "y": 73
+      },
+      "result": "success",
+      "durationMs": 91104
+    },
+    {
+      "step": 24,
+      "url": "https://www.justice.gov/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": 491
+      },
+      "result": "success",
+      "durationMs": 91912
+    },
+    {
+      "step": 25,
+      "url": "https://www.justice.gov/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 78806
+    }
+  ],
+  "startedAt": "2025-12-17T03:37:26.328Z",
+  "finishedAt": "2025-12-17T04:09:34.471Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "828c2d98616a9478d5864d847d5a1b28",
+        "group": null
+      }
+    }
+  }
+}

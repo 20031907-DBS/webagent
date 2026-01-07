@@ -1,0 +1,37 @@
+{
+  "task_id": "wtb_flights--airasia_88",
+  "task": "How much does it cost to select a window seat on a direct AirAsia flight from Singapore to Langkawi from November 24 to November 27? If there are no available flights for those dates, please indicate that in your answer",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://duckduckgo.com/?origin=funnel_home_website&t=h_&q=AirAsia+select+window+seat+fee+November+Singapore+to+Langkawi&ia=web",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 2,
+  "wall_clock_ms": 213376,
+  "action_history": [
+    "Step 1: type text=\"AirAsia select window seat fee November Singapore to Langkawi\" press_enter=true delete_existing_text=true",
+    "Step 2: visit args={\"label\":12,\"reason\":\"Open the AirAsia seat fees and charges page for official pricing details\"}"
+  ],
+  "run": {
+    "run_id": "1766098395880-0cc6ede1102c3",
+    "started_at": "2025-12-18T22:53:15.880Z",
+    "finished_at": "2025-12-18T22:56:49.256Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_flights--airasia_88",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "wv_ArXiv--37",
+  "task": "Find the names of people in ArXiv's Leadership Team.",
+  "start_url": "https://arxiv.org/",
+  "final_url": "https://arxiv.org/leadership",
+  "status": "failure",
+  "stop_reason": "max_steps",
+  "steps": 25,
+  "wall_clock_ms": 1786287,
+  "action_history": [
+    "Step 1: type text=\"Leadership Team\" press_enter=true delete_existing_text=true",
+    "Step 2: goto url=https://arxiv.org/",
+    "Step 3: type text=\"Leadership Team\" press_enter=true delete_existing_text=true",
+    "Step 4: goto url=https://arxiv.org/",
+    "Step 5: goto url=https://arxiv.org/leadership",
+    "Step 6: goto url=https://arxiv.org/leadership",
+    "Step 7: goto url=https://arxiv.org/leadership",
+    "Step 8: goto url=https://arxiv.org/leadership",
+    "Step 9: scroll deltaY=0",
+    "Step 10: click x=1133 y=415",
+    "Step 11: scroll deltaY=0",
+    "Step 12: scroll deltaY=0",
+    "Step 13: scroll deltaY=0",
+    "Step 14: scroll deltaY=0",
+    "Step 15: scroll deltaY=0",
+    "Step 16: scroll deltaY=0",
+    "Step 17: scroll deltaY=0",
+    "Step 18: scroll deltaY=0",
+    "Step 19: scroll deltaY=0",
+    "Step 20: scroll deltaY=0",
+    "Step 21: scroll deltaY=0",
+    "Step 22: scroll deltaY=0",
+    "Step 23: scroll deltaY=0",
+    "Step 24: scroll deltaY=0",
+    "Step 25: scroll deltaY=0"
+  ],
+  "run": {
+    "run_id": "1765963595542-088fa5c9532ba",
+    "started_at": "2025-12-17T09:26:35.542Z",
+    "finished_at": "2025-12-17T09:56:21.829Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wv_ArXiv--37",
+          "group": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "task_id": "wtb_restaurants_tail--eatleven_2",
+  "task": "Find me a deli in Downtown Denver and its most meat-filled option at the deli.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.yelp.com/search?find_desc=deli&find_loc=Downtown%20Denver%2C%20CO",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 964343,
+  "action_history": [
+    "Step 1: type text=\"deli Downtown Denver\" press_enter=false delete_existing_text=true",
+    "Step 2: click x=918 y=58",
+    "Step 3: click x=1037 y=436",
+    "Step 4: click x=373 y=457",
+    "Step 5: type text=\"deli Downtown Denver\" press_enter=false delete_existing_text=true",
+    "Step 6: scroll deltaY=0",
+    "Step 7: scroll deltaY=0",
+    "Step 8: scroll deltaY=-491",
+    "Step 9: scroll deltaY=491",
+    "Step 10: click x=505 y=32",
+    "Step 11: click x=469 y=32",
+    "Step 12: goto url=https://www.yelp.com/search?find_desc=deli&find_loc=Downtown%20Denver%2C%20CO",
+    "Step 13: scroll deltaY=-491",
+    "Step 14: visit args={\"label\":107,\"reason\":\"Open the Yelp business page for the first deli listing to review menu items\"}"
+  ],
+  "run": {
+    "run_id": "1766081682387-ecc5c141ca764",
+    "started_at": "2025-12-18T18:14:42.387Z",
+    "finished_at": "2025-12-18T18:30:46.730Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_restaurants_tail--eatleven_2",
+          "group": null
+        }
+      }
+    }
+  }
+}

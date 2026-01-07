@@ -1,0 +1,49 @@
+{
+  "task_id": "wtb_restaurants_tail--duffystavernlg_1",
+  "task": "What kinda chicken wings and drinks they got at Duffy's Tavern in Lake George.",
+  "start_url": "https://duckduckgo.com/",
+  "final_url": "https://www.zmenu.com/duffys-tavern-lake-george-online-menu/",
+  "status": "failure",
+  "stop_reason": "action_execution_error",
+  "steps": 14,
+  "wall_clock_ms": 878943,
+  "action_history": [
+    "Step 1: type text=\"Duffy's Tavern Lake George menu\" press_enter=true delete_existing_text=true",
+    "Step 2: click x=346 y=185",
+    "Step 3: scroll deltaY=0",
+    "Step 4: scroll deltaY=-491",
+    "Step 5: scroll deltaY=-491",
+    "Step 6: click label=10",
+    "Step 7: scroll deltaY=-491",
+    "Step 8: click label=10",
+    "Step 9: scroll deltaY=491",
+    "Step 10: scroll deltaY=-491",
+    "Step 11: scroll deltaY=-491",
+    "Step 12: scroll deltaY=-491",
+    "Step 13: scroll deltaY=-491",
+    "Step 14: click label=10"
+  ],
+  "run": {
+    "run_id": "1766082648000-8506bb808d87a",
+    "started_at": "2025-12-18T18:30:48.000Z",
+    "finished_at": "2025-12-18T18:45:26.943Z",
+    "config": {
+      "agent": {
+        "maxSteps": 25,
+        "headless": false,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "screenshot": {
+          "type": "jpeg",
+          "quality": 80
+        },
+        "task": {
+          "id": "wtb_restaurants_tail--duffystavernlg_1",
+          "group": null
+        }
+      }
+    }
+  }
+}

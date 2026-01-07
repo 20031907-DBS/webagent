@@ -1,0 +1,143 @@
+{
+  "runId": "1765955896495-037b27c2430f",
+  "task": "Find Kevin Durant's bio",
+  "startUrl": "https://www.google.com/",
+  "finalStatus": "failure",
+  "stopReason": "action_execution_error",
+  "stepsTaken": 8,
+  "metrics": {
+    "steps": 7,
+    "successfulSteps": 7,
+    "failedSteps": 1,
+    "totalDurationMs": 406778
+  },
+  "urlHistory": [
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/",
+    "https://www.google.com/"
+  ],
+  "executionLog": [
+    {
+      "step": 1,
+      "url": "https://www.google.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 2,
+        "x": 742,
+        "y": 708
+      },
+      "result": "success",
+      "durationMs": 54399
+    },
+    {
+      "step": 2,
+      "url": "https://www.google.com/",
+      "action": "type",
+      "arguments": {
+        "label": 1,
+        "text": "Kevin Durant biography",
+        "press_enter": true,
+        "delete_existing_text": false
+      },
+      "result": "success",
+      "durationMs": 81884
+    },
+    {
+      "step": 3,
+      "url": "https://www.google.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": 3,
+        "x": 563,
+        "y": 345
+      },
+      "result": "success",
+      "durationMs": 41043
+    },
+    {
+      "step": 4,
+      "url": "https://www.google.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          3
+        ],
+        "x": 563,
+        "y": 345
+      },
+      "result": "success",
+      "durationMs": 41187
+    },
+    {
+      "step": 5,
+      "url": "https://www.google.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 39084
+    },
+    {
+      "step": 6,
+      "url": "https://www.google.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 47341
+    },
+    {
+      "step": 7,
+      "url": "https://www.google.com/",
+      "action": "scroll",
+      "arguments": {
+        "deltaX": 0,
+        "deltaY": -491
+      },
+      "result": "success",
+      "durationMs": 43507
+    },
+    {
+      "step": 8,
+      "url": "https://www.google.com/",
+      "action": "left_click",
+      "arguments": {
+        "label": [
+          106
+        ]
+      },
+      "result": "failure",
+      "error": "[click] LABEL_NOT_FOUND",
+      "durationMs": 55935
+    }
+  ],
+  "startedAt": "2025-12-17T07:18:16.495Z",
+  "finishedAt": "2025-12-17T07:25:03.273Z",
+  "config": {
+    "agent": {
+      "maxSteps": 25,
+      "headless": true,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "screenshot": {
+        "type": "jpeg",
+        "quality": 80
+      },
+      "task": {
+        "id": "wv_Google Search--1",
+        "group": null
+      }
+    }
+  }
+}
